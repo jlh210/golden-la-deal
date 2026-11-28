@@ -83,7 +83,7 @@ function AboutPage() {
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Business &amp; Asset Valuations
+                  Restaurant Business Sale Valuations
                 </h3>
                 <p>
                   When selling a Restaurant Business, we perform valuations based off the Gross
