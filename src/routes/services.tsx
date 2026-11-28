@@ -5,8 +5,9 @@ import { SiteLayout, PHONE, PHONE_HREF } from "@/components/site/Layout";
 import { PageHero } from "@/components/site/PageHero";
 import { CTASection } from "@/components/site/CTASection";
 import { services } from "@/lib/services";
+import { BuyerSellerDetails, buyerSellerFaqs } from "@/components/site/BuyerSellerDetails";
 
-import { breadcrumbScript } from "@/lib/seo";
+import { breadcrumbScript, faqScript } from "@/lib/seo";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
@@ -29,6 +30,7 @@ export const Route = createFileRoute("/services")({
         { name: "Home", path: "/" },
         { name: "Services", path: "/services" },
       ]),
+      faqScript(buyerSellerFaqs),
     ],
   }),
   component: ServicesPage,
@@ -151,6 +153,8 @@ function ServicesPage() {
             Supervising Project Manager - $2,990 <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
+
+        <BuyerSellerDetails />
 
         <div className="mt-12 flex flex-wrap gap-3">
           <Link to="/contact" className="pa-button">
