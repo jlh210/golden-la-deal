@@ -74,6 +74,12 @@ function AboutPage() {
                   “existing and proposed” with equipment schedules and scope of work for Health
                   Dept. Plan-Check review and permit issuance.
                 </p>
+                <p className="pt-2">
+                  <Link to="/alcohol-licensing" className="pa-text-link">
+                    Restaurant Alcohol Licensing in Los Angeles
+                    <ArrowUpRight size={17} aria-hidden="true" />
+                  </Link>
+                </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
