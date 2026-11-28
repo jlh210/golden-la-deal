@@ -35,6 +35,8 @@ export interface ServiceLandingProps {
   ctaBody?: string;
   /** Optional content rendered at the very bottom of the page, after the CTA. */
   footerSection?: ReactNode;
+  /** Optional content rendered at the top of the page, directly under the hero. */
+  topSection?: ReactNode;
   /** When true, the Related Services links render directly under the hero's consultation button. */
   relatedAtTop?: boolean;
   /** Optional box button rendered next to the hero's consultation button. */
@@ -88,6 +90,8 @@ export function ServiceLanding(props: ServiceLandingProps) {
       ) : (
         <PageHero eyebrow={eyebrow} title={h1} subtitle={subtitle} />
       )}
+
+      {props.topSection}
 
       {relatedAtTop && <section className="container-x py-12 md:py-16">{relatedLinks}</section>}
 

@@ -124,8 +124,8 @@ function BuyARestaurantPage() {
       serviceNeeded="Buying a restaurant"
       ctaTitle="Ready to buy your next restaurant?"
       ctaBody="Tell us your buy box. We'll come back with real opportunities — on- and off-market."
-      footerSection={
-        <section className="container-x py-12 md:py-16 border-t border-border">
+      topSection={
+        <section className="container-x pt-12 md:pt-16">
           <Link
             to="/restaurants-for-sale"
             className="group block rounded-2xl border border-gold/40 bg-card p-8 md:p-10 shadow-elegant hover:border-gold transition"
