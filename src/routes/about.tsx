@@ -91,11 +91,16 @@ function AboutPage() {
                   Health Department Permit pre-inspections for non-compliance, Menu, Cooks and
                   Servers dress and attitudes, shifts, location and parking.
                 </p>
-                <p className="pt-2">
-                  Restaurant Asset sale valuations are based off the condition of the attached
-                  equipment and Non Attached Furniture, Fixtures, Equipment (FF&amp;E), Health
-                  Department Permit compliance, location and parking. The existing Buildout and
-                  decorations are exempt from the valuation.
+              </li>
+              <li>
+                <h3 className="font-display text-lg font-semibold italic leading-snug">
+                  Restaurant Asset Sale Valuations
+                </h3>
+                <p>
+                  The valuation is created upon the condition of the attached equipment and Non
+                  Attached Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit
+                  compliance, the location and parking. The existing previous funds for the
+                  Buildout and Decorations are exempt from the valuation.
                 </p>
               </li>
               <li>
