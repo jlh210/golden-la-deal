@@ -99,7 +99,7 @@ function AboutPage() {
                 <p>
                   The valuation is created upon the condition of the attached equipment and Non
                   Attached Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit
-                  compliance, the location and parking. The existing previous funds for the
+                  compliance, the location and parking. The previous funds for the existing
                   Buildout and Decorations are exempt from the valuation.
                 </p>
               </li>
