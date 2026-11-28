@@ -123,6 +123,33 @@ function SearchDoorKnockingPage() {
             One-Time Fee per Script, good for one (1) year,{" "}
             <strong className="font-semibold text-foreground">$2,990</strong>
           </p>
+          <h3 className="mt-6 text-lg font-display font-bold">Research the Location</h3>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-muted-foreground leading-relaxed">
+            <li>
+              First we need to understand the significance of the required locations in the film
+              followed by negotiating with the Retail Owner or Landlord a suitable Location fee for
+              both parties with a shooting schedule that involves, dressing the set, wardrobe,
+              rehearsals, shoot days, breakdown and clean up.
+            </li>
+            <li>
+              Familiarize ourselves with any filming history or notable scenes associated with
+              the site.
+            </li>
+            <li>
+              Choose the appropriate times to go door knocking, avoiding early mornings or late
+              evenings.
+            </li>
+            <li>
+              Always ready to answer questions about the interest in the location and share any
+              relevant details about the film project.
+            </li>
+            <li>
+              Check if there are any regulations regarding filming or photography in the area.
+            </li>
+            <li>
+              If the above is clear, we set up a Location Tour for the Director and Producer.
+            </li>
+          </ul>
         </div>
       </section>
     </SiteLayout>
