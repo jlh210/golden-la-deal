@@ -42,7 +42,7 @@ export const services: Service[] = [
   {
     slug: "equipment-review",
     to: "/restaurant-equipment-review",
-    title: "Health Department Plan-Check Restaurant Equipment Review - $2,990 Flat Fee",
+    title: "Adding Commercial Equipment to the Cook Line",
     short: "Adding Commercial equipment to your cook line",
     icon: ClipboardCheck,
   },
