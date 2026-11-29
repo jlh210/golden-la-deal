@@ -74,6 +74,35 @@ function ServicesPage() {
 
         <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
           <h2 className="text-xl font-display font-bold">
+            Door Knocking for Restaurants and Retail Businesses for Lease, for Sale, Throughout
+            Los Angeles County
+          </h2>
+          <p className="mt-1 text-sm font-semibold text-gold">
+            One-Time Fee per Signed Lease, good for one year, $2,990
+          </p>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+            <li>
+              Restaurant Asset Sales leased by the Landlord cannot require Key Money. This is a
+              lease-only deal; therefore, the new tenant must supply us with a bank statement
+              showing liquidity, with the account number crossed out for security.
+            </li>
+            <li>
+              Under Restaurant Business Sales, the Buyer must supply a bank statement showing
+              liquidity and a credit report, along with a synopsis of their work-related
+              experience.
+            </li>
+          </ul>
+          <Link
+            to="/contact"
+            className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
+          >
+            Restaurant &amp; Retail Door Knocking - $2,990 per Signed Lease{" "}
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
+
+        <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
+          <h2 className="text-xl font-display font-bold">
             Door Knocking for Retail Film Locations Throughout Los Angeles County
           </h2>
           <p className="mt-1 text-sm font-semibold text-gold">One-Time Fee per Script, good for one year, $2,990</p>
@@ -109,35 +138,6 @@ function ServicesPage() {
             className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
           >
             Film Location Door Knocking - $2,990 per Script <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </div>
-
-        <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
-          <h2 className="text-xl font-display font-bold">
-            Door Knocking for Restaurants and Retail Businesses for Lease, for Sale, Throughout
-            Los Angeles County
-          </h2>
-          <p className="mt-1 text-sm font-semibold text-gold">
-            One-Time Fee per Signed Lease, good for one year, $2,990
-          </p>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
-            <li>
-              Restaurant Asset Sales leased by the Landlord cannot require Key Money. This is a
-              lease-only deal; therefore, the new tenant must supply us with a bank statement
-              showing liquidity, with the account number crossed out for security.
-            </li>
-            <li>
-              Under Restaurant Business Sales, the Buyer must supply a bank statement showing
-              liquidity and a credit report, along with a synopsis of their work-related
-              experience.
-            </li>
-          </ul>
-          <Link
-            to="/contact"
-            className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
-          >
-            Restaurant &amp; Retail Door Knocking - $2,990 per Signed Lease{" "}
-            <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
