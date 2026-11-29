@@ -114,6 +114,31 @@ function SearchDoorKnockingPage() {
       <section className="container-x pb-12 md:pb-20">
         <div className="rounded-2xl border border-border bg-card p-8 shadow-elegant">
           <div className="grid h-12 w-12 place-items-center rounded-md bg-gold/10 text-gold border border-gold/30">
+            <DoorOpen className="h-6 w-6" />
+          </div>
+          <h2 className="mt-5 text-2xl font-display font-bold">
+            Door Knocking for Restaurants and Retail Businesses for Lease, for Sale, Throughout
+            Los Angeles County
+          </h2>
+          <p className="mt-4 text-muted-foreground leading-relaxed">
+            One-Time Fee per Signed Lease, good for one year,{" "}
+            <strong className="font-semibold text-foreground">$2,990</strong>
+          </p>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground leading-relaxed">
+            <li>
+              Restaurant Asset Sales leased by the Landlord cannot require Key Money. This is a
+              lease-only deal; therefore, the new tenant must supply us with a bank statement
+              showing liquidity, with the account number crossed out for security.
+            </li>
+            <li>
+              Under Restaurant Business Sales, the Buyer must supply a bank statement showing
+              liquidity and a credit report, along with a synopsis of their work-related
+              experience.
+            </li>
+          </ul>
+        </div>
+        <div className="mt-8 rounded-2xl border border-border bg-card p-8 shadow-elegant">
+          <div className="grid h-12 w-12 place-items-center rounded-md bg-gold/10 text-gold border border-gold/30">
             <Clapperboard className="h-6 w-6" />
           </div>
           <h2 className="mt-5 text-2xl font-display font-bold">
@@ -152,31 +177,6 @@ function SearchDoorKnockingPage() {
           </ul>
         </div>
 
-        <div className="mt-8 rounded-2xl border border-border bg-card p-8 shadow-elegant">
-          <div className="grid h-12 w-12 place-items-center rounded-md bg-gold/10 text-gold border border-gold/30">
-            <DoorOpen className="h-6 w-6" />
-          </div>
-          <h2 className="mt-5 text-2xl font-display font-bold">
-            Door Knocking for Restaurants and Retail Businesses for Lease, for Sale, Throughout
-            Los Angeles County
-          </h2>
-          <p className="mt-4 text-muted-foreground leading-relaxed">
-            One-Time Fee per Signed Lease, good for one year,{" "}
-            <strong className="font-semibold text-foreground">$2,990</strong>
-          </p>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground leading-relaxed">
-            <li>
-              Restaurant Asset Sales leased by the Landlord cannot require Key Money. This is a
-              lease-only deal; therefore, the new tenant must supply us with a bank statement
-              showing liquidity, with the account number crossed out for security.
-            </li>
-            <li>
-              Under Restaurant Business Sales, the Buyer must supply a bank statement showing
-              liquidity and a credit report, along with a synopsis of their work-related
-              experience.
-            </li>
-          </ul>
-        </div>
       </section>
     </SiteLayout>
   );
