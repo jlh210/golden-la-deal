@@ -134,6 +134,10 @@ const recentPermits = [
     addr: "La Cienega, Japanese Restaurant",
     status: "Change of Use followed by ABC 41 License Pending",
   },
+  {
+    addr: "Melrose Ave, Hollywood",
+    status: "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE",
+  },
 ];
 
 const statusStyle: Record<string, string> = {
@@ -156,6 +160,8 @@ const statusStyle: Record<string, string> = {
   "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE":
     "bg-foreground/10 text-foreground/85 border-border",
   "Change of Use followed by ABC 41 License Pending":
+    "bg-foreground/10 text-foreground/85 border-border",
+  "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE":
     "bg-foreground/10 text-foreground/85 border-border",
 };
 
