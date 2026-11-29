@@ -43,7 +43,7 @@ export const services: Service[] = [
     slug: "equipment-review",
     to: "/restaurant-equipment-review",
     title: "Health Department Plan-Check Restaurant Equipment Review - $2,990 Flat Fee",
-    short: "Permitting Newly Installed Gas Equipment Under The Hood",
+    short: "Adding Commercial equipment to your cook line",
     icon: ClipboardCheck,
   },
   {
