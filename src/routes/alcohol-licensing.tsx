@@ -95,7 +95,7 @@ const recent = [
   {
     addr: "14120 Ventura Blvd. Unit E, Sherman Oaks",
     type: "Type 41",
-    status: "Issuance Activated",
+    status: "Issuance Pending",
   },
   { addr: "6015 W. Third Street", type: "Type 41", status: "Issuance Activated" },
   { addr: "6136 Venice Blvd", type: "Type 41", status: "Issuance Activated" },
@@ -116,6 +116,7 @@ const statusStyle: Record<string, string> = {
   "Issuance Completed": "bg-gold/15 text-gold border-gold/40",
   "Approved-Active": "bg-gold/15 text-gold border-gold/40",
   Pending: "bg-foreground/10 text-foreground/85 border-border",
+  "Issuance Pending": "bg-foreground/10 text-foreground/85 border-border",
   "Sale Pending": "bg-foreground/10 text-foreground/85 border-border",
   "For Sale": "bg-gold/15 text-gold border-gold/40",
   "Acquisition Canceled": "bg-foreground/10 text-foreground/85 border-border",
