@@ -1,13 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
-import {
-  SiteLayout,
-  PHONE,
-  PHONE_HREF,
-  EMAIL,
-  EMAIL_HREF,
-  HOURS,
-} from "@/components/site/Layout";
+import { SiteLayout, PHONE, PHONE_HREF, EMAIL, EMAIL_HREF, HOURS } from "@/components/site/Layout";
 import { CONSULTATION_LABEL } from "@/lib/consultation";
 import { SITE_URL, ORG_ID, WEBSITE_ID } from "@/lib/seo";
 
@@ -15,18 +8,6 @@ const title = "Restaurant Business Broker Los Angeles, CA | Penthouse Advisors I
 const description =
   "Penthouse Advisors Inc. is a restaurant business broker in Los Angeles, CA. Buy, sell and navigate restaurant transactions across LA County, with acquisitions, leasing, licensing and permitting coordinated by one firm.";
 const services = [
-  {
-    title: "Restaurant Acquisitions",
-    body: "Assess opportunities, prepare as a buyer and coordinate due diligence, lease considerations and the path to closing.",
-    to: "/buy-a-restaurant",
-    label: "Explore acquisition advisory",
-  },
-  {
-    title: "Restaurant Dispositions",
-    body: "Prepare your restaurant for sale with valuation, confidential positioning, buyer qualification and transaction coordination.",
-    to: "/sell-your-restaurant",
-    label: "Explore seller advisory",
-  },
   {
     title: "Restaurant Leasing",
     body: "Evaluate restaurant spaces and lease terms, from second-generation premises to landlord discussions and assignment considerations.",
@@ -50,32 +31,6 @@ const services = [
     body: "Navigate health permitting, ownership-change requirements, plan check and inspection coordination for restaurant premises.",
     to: "/health-permitting",
     label: "Explore permitting support",
-  },
-];
-const capabilities = [
-  {
-    title: "Buyer & Seller Representation",
-    body: "Acquisition and disposition guidance shaped around the restaurant, the parties and their objectives.",
-    to: "/buy-a-restaurant",
-    label: "Buyer representation",
-  },
-  {
-    title: "Lease & Landlord Coordination",
-    body: "Restaurant leasing, assignments and landlord requirements considered alongside the business transaction.",
-    to: "/assignments-rent-abatement",
-    label: "Lease coordination",
-  },
-  {
-    title: "Licensing & Permitting",
-    body: "ABC licensing, health permitting and restaurant approval processes coordinated with the wider transaction.",
-    to: "/licensing-and-permits",
-    label: "Licenses and permits",
-  },
-  {
-    title: "Due Diligence & Closing Support",
-    body: "Review of business records and transaction details, with the relevant parties kept connected before closing.",
-    to: "/business-investigations",
-    label: "Due diligence support",
   },
 ];
 export const Route = createFileRoute("/")({
@@ -204,30 +159,9 @@ function HomePage() {
             </figure>
           </div>
         </section>
-        <section className="pa-section pa-shell" aria-labelledby="authority-title">
-          <div className="pa-section-head">
-            <p className="pa-kicker">01 / The advisory perspective</p>
-            <h2 id="authority-title">Advisory grounded in restaurant transaction details</h2>
-          </div>
-          <div className="pa-capabilities">
-            {capabilities.map((c, i) => (
-              <article key={c.title}>
-                <span className="pa-index">0{i + 1}</span>
-                <h3>{c.title}</h3>
-                <p>{c.body}</p>
-                <EditorialLink to={c.to}>{c.label}</EditorialLink>
-              </article>
-            ))}
-          </div>
-          <div className="pa-authority-links">
-            <EditorialLink to="/agents">Meet the Advisors</EditorialLink>
-            <EditorialLink to="/about">About Penthouse Advisors</EditorialLink>
-          </div>
-        </section>
         <section className="pa-intent-section" aria-labelledby="intent-title">
           <div className="pa-shell">
             <div className="pa-section-head">
-              <p className="pa-kicker">02 / Your next move</p>
               <h2 id="intent-title">Buying or selling a restaurant?</h2>
             </div>
             <div className="pa-intent-grid">
@@ -287,7 +221,6 @@ function HomePage() {
         <section className="pa-section pa-shell" aria-labelledby="services-title">
           <div className="pa-section-head pa-split-head">
             <div>
-              <p className="pa-kicker">03 / Areas of focus</p>
               <h2 id="services-title">Restaurant Advisory Services</h2>
             </div>
             <p>
@@ -307,22 +240,9 @@ function HomePage() {
               </article>
             ))}
           </div>
-        </section>
-        <section className="pa-final" aria-labelledby="final-title">
-          <div className="pa-shell">
-            <p className="pa-kicker">Your restaurant. Your next decision.</p>
-            <h2 id="final-title">Planning to Buy, Sell or Navigate a Restaurant Transaction?</h2>
-            <p>
-              Discuss your restaurant, acquisition, sale, lease or transaction obstacle with
-              Penthouse Advisors.
-            </p>
-            <Link to="/contact" className="pa-button">
-              {CONSULTATION_LABEL}
-              <ArrowUpRight size={18} aria-hidden="true" />
-            </Link>
-            <a href={PHONE_HREF} className="pa-final-phone">
-              Or call {PHONE}
-            </a>
+          <div className="pa-authority-links">
+            <EditorialLink to="/agents">Meet the Advisors</EditorialLink>
+            <EditorialLink to="/about">About Penthouse Advisors</EditorialLink>
           </div>
         </section>
       </div>
