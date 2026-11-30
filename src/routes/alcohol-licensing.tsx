@@ -82,7 +82,11 @@ const fees = [
 ];
 
 const recent = [
-  { addr: "7373 Sunset Blvd", type: "Type 47", status: "Sale Pending" },
+  {
+    addr: "7373 Sunset Blvd",
+    type: "Type 47 Corp., Signature Signature, Not Available",
+    status: "Acquisition Canceled",
+  },
   { addr: "7275 Melrose Ave", type: "Type 41", status: "Approved-Active" },
   { addr: "6535 Melrose Ave", type: "Type 47", status: "Approved-Active" },
   { addr: "5710 E Los Angeles Ave, Simi Valley", type: "Type 41", status: "Pending" },
@@ -114,6 +118,7 @@ const statusStyle: Record<string, string> = {
   Pending: "bg-foreground/10 text-foreground/85 border-border",
   "Sale Pending": "bg-foreground/10 text-foreground/85 border-border",
   "For Sale": "bg-gold/15 text-gold border-gold/40",
+  "Acquisition Canceled": "bg-foreground/10 text-foreground/85 border-border",
 };
 
 function LicensingPage() {
