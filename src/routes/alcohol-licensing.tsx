@@ -95,7 +95,11 @@ const recent = [
     status: "Issuance Pending",
   },
   { addr: "8406 Topanga Canyon Blvd, Canoga Park", type: "Type 41", status: "Approved-Active" },
-  { addr: "1831 S La Cienega", type: "Type 41", status: "Pending" },
+  {
+    addr: "1831 S La Cienega",
+    type: "Type 41, Change of Use Followed by Issuance",
+    status: "Pending",
+  },
   {
     addr: "14120 Ventura Blvd. Unit E, Sherman Oaks",
     type: "Type 41",
