@@ -84,7 +84,7 @@ const fees = [
 const recent = [
   {
     addr: "7373 Sunset Blvd",
-    type: "Type 47 Corp., Signature Signature, Not Available",
+    type: "Type 47 Corp., All the Sellers Signatures were not Available",
     status: "Acquisition Canceled",
   },
   { addr: "7275 Melrose Ave", type: "Type 41", status: "Approved-Active" },
