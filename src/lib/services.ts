@@ -12,7 +12,6 @@ import {
   Home,
   FileSearch,
   Handshake,
-  Stamp,
   DoorOpen,
   ClipboardCheck,
   type LucideIcon,
