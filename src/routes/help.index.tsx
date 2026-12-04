@@ -68,7 +68,6 @@ function HelpHubPage() {
           {knowledgeClusters.map((cluster) => (
             <section key={cluster.title}>
               <h2>{cluster.title}</h2>
-              <HeadingCTA />
               <p>{cluster.description}</p>
               <ul>
                 {cluster.guides.map((g) => (
@@ -85,7 +84,6 @@ function HelpHubPage() {
         </section>
         <nav className="pa-category-nav" aria-label="Populated guide collections">
           <h2>Browse guide collections.</h2>
-          <HeadingCTA />
           <ul>
             {categories
               .filter((c) => c.articles.length)

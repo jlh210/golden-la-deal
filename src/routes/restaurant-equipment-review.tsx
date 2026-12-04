@@ -5,7 +5,6 @@ import { PageHero } from "@/components/site/PageHero";
 import { CTASection } from "@/components/site/CTASection";
 
 import { breadcrumbScript, serviceScript } from "@/lib/seo";
-import { HeadingCTA } from "@/components/site/HeadingCTA";
 export const Route = createFileRoute("/restaurant-equipment-review")({
   head: () => ({
     meta: [
@@ -93,7 +92,6 @@ function EquipmentReviewPage() {
             <h2 className="mt-1 text-2xl md:text-3xl font-display font-bold">
               $2,990 Flat Fee - Restaurant Equipment Review.
             </h2>
-            <HeadingCTA />
           </div>
         </div>
       </section>
@@ -103,7 +101,6 @@ function EquipmentReviewPage() {
         <h2 className="mt-2 text-3xl md:text-4xl font-display font-bold">
           How the equipment review works.
         </h2>
-        <HeadingCTA />
 
         <ol className="mt-12 grid gap-6 md:grid-cols-2">
           {steps.map((s, i) => (

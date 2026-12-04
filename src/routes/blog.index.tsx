@@ -62,7 +62,6 @@ function BlogArchive() {
               <h2>
                 <Link to={page.path}>{page.title}</Link>
               </h2>
-              <HeadingCTA />
               <p>{page.answer}</p>
               <Link to={page.path} className="pa-text-link">
                 Explore {page.categoryLabel.toLowerCase()} <span aria-hidden="true">↗</span>

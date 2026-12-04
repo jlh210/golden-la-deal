@@ -58,7 +58,6 @@ export function ServiceAuthorityDetails({ content }: { content: ServiceAuthority
       <div>
         <p className="pa-kicker">Start with the facts</p>
         <h2>What to bring to the conversation.</h2>
-        <HeadingCTA />
         <ul>
           {content.prepare.map((item) => (
             <li key={item}>{item}</li>
@@ -72,7 +71,6 @@ export function ServiceAuthorityDetails({ content }: { content: ServiceAuthority
       <div>
         <p className="pa-kicker">Explore the details</p>
         <h2>Related services &amp; guides.</h2>
-        <HeadingCTA />
         <ul>
           {content.guides.map((item) => (
             <li key={item.to}>
@@ -103,7 +101,6 @@ export function ServiceAuthorityFaq({ faqs }: { faqs: { q: string; a: string }[]
     <section className="pa-shell pa-service-faq">
       <p className="pa-kicker">Questions answered</p>
       <h2>Before you begin.</h2>
-      <HeadingCTA />
       {faqs.map((f) => (
         <details key={f.q}>
           <summary>{f.q}</summary>

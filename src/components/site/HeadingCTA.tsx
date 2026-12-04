@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-/** Consultation prompt shown beneath page and section headings site-wide. */
+/** Consultation prompt shown once per page, beneath the main page heading. */
 export function HeadingCTA({ className = "" }: { className?: string }) {
   return (
     <p className={`pa-heading-cta mt-2 text-sm font-semibold ${className}`.trim()}>
