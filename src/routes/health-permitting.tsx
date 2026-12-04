@@ -101,6 +101,17 @@ const scope = [
 ];
 
 const recentPermits = [
+  { addr: "Burbank, Restaurant", status: "Restaurant Remodel Pending" },
+  { addr: "Woodland Hills, Meat Market", status: '"Change of Use" & Health Dept Permit, Pending' },
+  { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
+  {
+    addr: "La Cienega, Japanese Restaurant",
+    status: "Change of Use Pending, followed by ABC 41 Licensing",
+  },
+  {
+    addr: "Hollywood Blvd, Breakfast Restaurant",
+    status: "Change of Use Pending, followed by ABC 41 Licensing",
+  },
   { addr: "Sunset Blvd, Silver Lake", status: "Permit Approved Open" },
   { addr: "Pico Blvd, West LA", status: "Red Tag Corrected" },
   { addr: "Ventura Blvd, Sherman Oaks", status: "Permit Approved Open" },
@@ -108,9 +119,7 @@ const recentPermits = [
   { addr: "Beverly Blvd, Mid-City", status: "Permit Approved Open" },
   { addr: "Main St, Santa Monica", status: "Red Tag Corrected" },
   { addr: "Echo Park, Coffee Shop", status: "Equipment Review Completed 11/24/26" },
-  { addr: "Burbank, Restaurant", status: "Restaurant Remodel Pending" },
   { addr: "Santa Monica, Restaurant", status: "Red Tag Removed, Health Dept Permit Issued" },
-  { addr: "Woodland Hills, Meat Market", status: '"Change of Use" & Health Dept Permit, Pending' },
   { addr: "West Los Angeles, Restaurant", status: "Red Tag Removed, Health Dept Permit Issuance Complete" },
   {
     addr: "Wilshire Blvd., West Los Angeles, Restaurant",
@@ -125,18 +134,9 @@ const recentPermits = [
     status: "Brought to Code Compliance, Change of Ownership, Permit Issuance",
   },
   { addr: "Mar Vista, Los Angeles, Restaurant", status: "Health Dept Inspection Approval" },
-  { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
   {
     addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
     status: "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE",
-  },
-  {
-    addr: "La Cienega, Japanese Restaurant",
-    status: "Change of Use Pending, followed by ABC 41 Licensing",
-  },
-  {
-    addr: "Hollywood Blvd, Breakfast Restaurant",
-    status: "Change of Use Pending, followed by ABC 41 Licensing",
   },
   {
     addr: "Melrose Ave, Hollywood",
