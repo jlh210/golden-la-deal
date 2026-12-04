@@ -19,7 +19,6 @@ function renderSection(s: Section, i: number) {
       return (
         <Fragment key={i}>
           <h2 id={sectionId(s)}>{s.text}</h2>
-          <HeadingCTA />
         </Fragment>
       );
     case "h3":
@@ -180,7 +179,6 @@ export function ArticleTemplate({
         <div className="pa-article-body">
           <aside className="pa-takeaways" aria-label="Key takeaways">
             <h2>Key takeaways</h2>
-            <HeadingCTA />
             <ul>
               {article.keyTakeaways.map((item) => (
                 <li key={item}>{item}</li>
@@ -201,7 +199,6 @@ export function ArticleTemplate({
           {article.faqs.length > 0 && (
             <section className="pa-article-faq">
               <h2>Questions readers ask</h2>
-              <HeadingCTA />
               {article.faqs.map((f) => (
                 <details key={f.q}>
                   <summary>{f.q}</summary>
@@ -213,7 +210,6 @@ export function ArticleTemplate({
           <section className="pa-article-next">
             <p className="pa-kicker">Your next step</p>
             <h2>Apply this to your transaction.</h2>
-            <HeadingCTA />
             <p>
               When you need support with a specific restaurant, review the relevant Penthouse
               Advisors service and its consultation options.
@@ -225,7 +221,6 @@ export function ArticleTemplate({
           {article.related?.length ? (
             <section className="pa-article-related">
               <h2>Continue your research.</h2>
-              <HeadingCTA />
               <ul>
                 {article.related.map((r) => (
                   <li key={r.to}>

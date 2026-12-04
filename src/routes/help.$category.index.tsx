@@ -75,7 +75,6 @@ function CategoryPage() {
                     {a.title}
                   </Link>
                 </h2>
-                <HeadingCTA />
                 <p>{a.answer ?? a.description}</p>
                 <span>{a.readMinutes} min read</span>
               </article>
@@ -84,7 +83,6 @@ function CategoryPage() {
         )}
         <nav className="pa-category-nav" aria-label="Available guide collections">
           <h2>Explore available guides.</h2>
-          <HeadingCTA />
           <ul>
             {categories
               .filter((c) => c.articles.length && c.slug !== category.slug)
