@@ -82,18 +82,10 @@ const fees = [
 
 const recent = [
   {
-    addr: "7373 Sunset Blvd",
-    type: "Type 47 Corp., All the Sellers Signatures were not Available",
-    status: "Acquisition Canceled",
-  },
-  { addr: "7275 Melrose Ave", type: "Type 41", status: "Approved-Active" },
-  { addr: "6535 Melrose Ave", type: "Type 47", status: "Approved-Active" },
-  {
     addr: "5710 E Los Angeles Ave, Simi Valley",
     type: "Type 41",
     status: "Issuance Pending",
   },
-  { addr: "8406 Topanga Canyon Blvd, Canoga Park", type: "Type 41", status: "Approved-Active" },
   {
     addr: "1831 S La Cienega",
     type: "Type 41, Change of Use Followed by Issuance",
@@ -104,6 +96,14 @@ const recent = [
     type: "Type 41",
     status: "Issuance Pending",
   },
+  {
+    addr: "7373 Sunset Blvd",
+    type: "Type 47 Corp., All the Sellers Signatures were not Available",
+    status: "Acquisition Canceled",
+  },
+  { addr: "7275 Melrose Ave", type: "Type 41", status: "Approved-Active" },
+  { addr: "6535 Melrose Ave", type: "Type 47", status: "Approved-Active" },
+  { addr: "8406 Topanga Canyon Blvd, Canoga Park", type: "Type 41", status: "Approved-Active" },
   { addr: "6015 W. Third Street", type: "Type 41", status: "Issuance Activated" },
   { addr: "6136 Venice Blvd", type: "Type 41", status: "Issuance Activated" },
   { addr: "14350 Ventura Blvd, Sherman Oaks", type: "Type 41", status: "Issuance Activated" },
