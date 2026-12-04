@@ -4,10 +4,6 @@ import restaurantFullyEquipped1 from "@/assets/restaurant-fully-equipped-1.jpeg"
 import restaurantFullyEquipped2 from "@/assets/restaurant-fully-equipped-2.jpeg";
 import restaurantFullyEquipped3 from "@/assets/restaurant-fully-equipped-3.jpeg";
 import restaurantFullyEquipped4 from "@/assets/restaurant-fully-equipped-4.jpeg";
-import melroseMassageSpa1 from "@/assets/melrose-massage-spa-1.jpeg";
-import melroseMassageSpa2 from "@/assets/melrose-massage-spa-2.jpeg";
-import melroseMassageSpa3 from "@/assets/melrose-massage-spa-3.jpeg";
-import melroseMassageSpa4 from "@/assets/melrose-massage-spa-4.jpeg";
 import coffeeShopAssetSale1 from "@/assets/coffee-shop-asset-sale-1.webp";
 import coffeeCafeRestaurantCombined1 from "@/assets/coffee-cafe-restaurant-combined-1.webp";
 
@@ -48,63 +44,6 @@ export type Listing = {
 };
 
 export const listings: Listing[] = [
-  {
-    id: "R-004",
-    slug: "melrose-massage-spa-asset-sale",
-    type: "Asset Sale",
-    title: "FIRE SALE - Massage Spa located on Melrose Ave",
-    location: "7420 Melrose Ave, Los Angeles, CA 90046",
-    coords: [34.0835145, -118.3516022],
-    price: "$37,000",
-    offerPrice: 37000,
-    priceNote: "Asking · Make an offer",
-    sqft: "850 sq ft",
-    leaseType: "Retail massage · Full buildout · New lease negotiable",
-    badge: "Fire Sale",
-    description:
-      "FIRE SALE - Massage Spa located on Melrose Ave. Fully Built Out - Turn Key. Asking $37,000 - Make an offer. New Lease Negotiable. Base Rent $3,000, NNN $500, 850 square feet. Current customer list goes to Buyer and the Massage Specialist is willing to stay.",
-    longDescription: [
-      "FIRE SALE - Massage Spa located on Melrose Ave. Fully Built Out - Turn Key.",
-      "Asking $37,000 - Make an offer.",
-      "New Lease Negotiable. Base Rent: $3,000. NNN: $500. 850 Square Footage.",
-      "Current Customer list goes to Buyer. Massage Specialist willing to stay.",
-      "New Lease upon landlord approval.",
-    ],
-    sections: [
-      {
-        heading: "Deal Structure",
-        body: "Retail massage full buildout asset sale. Asking $37,000 - make an offer.",
-        bullets: [
-          "Fully Built Out - Turn Key",
-          "Asking $37,000 - Make an offer",
-          "Current Customer list goes to Buyer",
-          "Massage Specialist willing to stay",
-        ],
-      },
-      {
-        heading: "Lease Terms",
-        body: "New Lease Negotiable, upon landlord approval.",
-        bullets: [
-          "Base Rent: $3,000",
-          "NNN: $500",
-          "850 Square Footage",
-          "New Lease upon landlord approval",
-        ],
-      },
-    ],
-    features: [
-      "Fully Built Out - Turn Key",
-      "Asking $37,000 - Make an offer",
-      "New Lease Negotiable",
-      "Base Rent: $3,000",
-      "NNN: $500",
-      "850 Square Footage",
-      "Current Customer list goes to Buyer",
-      "Massage Specialist willing to stay",
-      "New Lease upon landlord approval",
-    ],
-    images: [melroseMassageSpa1, melroseMassageSpa2, melroseMassageSpa3, melroseMassageSpa4],
-  },
   {
     id: "R-006",
     slug: "restaurant-fully-equipped-asset-sale",
