@@ -1,7 +1,6 @@
-import { CONSULTATION_LABEL } from "@/lib/consultation";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Phone } from "lucide-react";
-import { SiteLayout, PHONE, PHONE_HREF } from "@/components/site/Layout";
+import { ArrowRight } from "lucide-react";
+import { SiteLayout } from "@/components/site/Layout";
 import { PageHero } from "@/components/site/PageHero";
 import { CTASection } from "@/components/site/CTASection";
 import { services } from "@/lib/services";
@@ -43,7 +42,7 @@ function ServicesPage() {
         eyebrow="Services"
         title="Penthouse Advisors Inc."
         subtitle={
-          <strong className="text-foreground">Brief of our Services below:</strong>
+          <strong className="text-foreground">Our services at a glance:</strong>
         }
       />
 
@@ -74,99 +73,79 @@ function ServicesPage() {
 
         <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
           <h2 className="text-xl font-display font-bold">
-            Door Knocking for Restaurants and Retail Businesses for Lease, for Sale, Throughout
-            Los Angeles County
+            Door Knocking for Restaurant &amp; Retail Businesses for Sale or Lease
           </h2>
           <p className="mt-1 text-sm font-semibold text-gold">
-            One-Time Fee per Signed Lease, good for one year, $2,990
+            $2,990 per signed lease, valid for one year
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
             <li>
-              Restaurant Asset Sales leased by the Landlord cannot require Key Money. This is a
-              lease-only deal; therefore, the new tenant must supply us with a bank statement
-              showing liquidity, with the account number crossed out for security.
+              Asset Sales leased by the Landlord cannot require Key Money. As a lease-only deal,
+              the new tenant supplies a bank statement showing liquidity, with the account number
+              crossed out.
             </li>
             <li>
-              Under Restaurant Business Sales, the Buyer must supply a bank statement showing
-              liquidity and a credit report, along with a synopsis of their work-related
-              experience.
+              Business Sales: the Buyer supplies a bank statement, credit report and a synopsis of
+              their work experience.
             </li>
           </ul>
           <Link
             to="/contact"
             className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
           >
-            Restaurant &amp; Retail Door Knocking - $2,990 per Signed Lease{" "}
-            <ArrowRight className="h-3.5 w-3.5" />
+            Inquire <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
         <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
           <h2 className="text-xl font-display font-bold">
-            Door Knocking for Retail Film Locations Throughout Los Angeles County
+            Door Knocking for Film Locations
           </h2>
-          <p className="mt-1 text-sm font-semibold text-gold">One-Time Fee per Script, good for one year, $2,990</p>
+          <p className="mt-1 text-sm font-semibold text-gold">$2,990 per script, valid for one year</p>
           <h3 className="mt-4 text-base font-display font-bold">Research the Location</h3>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
             <li>
-              First we need to understand the significance of the required locations in the film
-              followed by negotiating with the Retail Owner or Landlord a suitable Location fee for
-              both parties with a shooting schedule that involves, dressing the set, wardrobe,
-              rehearsals, shoot days, breakdown and clean up.
+              Understand each location's role in the film, then negotiate a location fee with the
+              Retail Owner or Landlord covering set dressing, wardrobe, rehearsals, shoot days,
+              breakdown and clean up.
             </li>
             <li>
-              Familiarize ourselves with any filming history or notable scenes associated with
-              the site.
+              Review the site's filming history.
             </li>
             <li>
-              Choose the appropriate times to go door knocking, avoiding early mornings or late
-              evenings.
+              Knock at appropriate times, avoiding early mornings and late evenings.
             </li>
             <li>
-              Always ready to answer questions about the interest in the location and share any
-              relevant details about the film project.
+              Answer the owner's questions about the project.
             </li>
             <li>
-              Check if there are any regulations regarding filming or photography in the area.
+              Check local filming regulations.
             </li>
             <li>
-              If the above is clear, we set up a Location Tour for the Director and Producer.
+              Set up a Location Tour for the Director and Producer.
             </li>
           </ul>
           <Link
             to="/contact"
             className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
           >
-            Film Location Door Knocking - $2,990 per Script <ArrowRight className="h-3.5 w-3.5" />
+            Inquire <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
         <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
-          <h2 className="text-xl font-display font-bold">
-            Supervising Restaurant Remodel and Upgrades
-          </h2>
+          <h2 className="text-xl font-display font-bold">Restaurant Remodel Supervision</h2>
           <p className="mt-1 text-sm font-semibold text-gold">$2,990</p>
           <Link
             to="/contact"
             className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
           >
-            Supervising Restaurant Remodel &amp; Upgrades - $2,990 <ArrowRight className="h-3.5 w-3.5" />
+            Inquire <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
         <BuyerSellerDetails />
 
-        <div className="mt-12 flex flex-wrap gap-3">
-          <Link to="/contact" className="pa-button">
-            {CONSULTATION_LABEL} <ArrowRight className="h-4 w-4" />
-          </Link>
-          <a
-            href={PHONE_HREF}
-            className="inline-flex items-center gap-2 rounded-md border border-gold/40 px-6 py-3.5 text-sm font-semibold hover:bg-gold/10"
-          >
-            <Phone className="h-4 w-4 text-gold" /> {PHONE}
-          </a>
-        </div>
       </section>
 
       <CTASection />
