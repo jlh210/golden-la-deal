@@ -8,7 +8,7 @@ const URL = "https://www.penthouseadvisors.com/buy-a-restaurant";
 const FAQS = [
   {
     q: "Do you have off-market restaurants for sale in Los Angeles?",
-    a: "Yes. A large share of our deal flow is off-market — sourced via door-knocking, owner outreach, and broker relationships across LA County. Tell us your criteria and we'll match you against current and pending opportunities.",
+    a: "Yes. A large share of our deal flow is off-market, sourced through owner outreach and broker relationships across LA County. Tell us your criteria and we'll match you against current and pending opportunities.",
   },
   {
     q: "How long does it take to buy a restaurant in LA?",
@@ -63,25 +63,22 @@ function BuyARestaurantPage() {
   return (
     <ServiceLanding
       authority={serviceAuthority.buy}
-      eyebrow="Buy a Restaurant with Penthouse Advisors INC."
-      title="Buy your next restaurant in Los Angeles, with"
-      accent="Penthouse Advisors Inc."
+      eyebrow="Buy a Restaurant"
+      title="From search"
+      accent="to closing."
       subtitle="A disciplined acquisition process — sourcing, diligence, licensing, and lease — handled under one roof."
       h1="Buy a Restaurant in Los Angeles County"
-      overview={[
-        "From first-time Operators acquiring a Restaurant to Investors building their portfolio. We source on and off-market opportunities, run full pre-purchase diligence, negotiate New Leases & Assignments and shepherd Liquor Licensing, Health Dept Permitting, Change of Ownership and violations issues.",
-        "Penthouse Advisors represents restaurant buyers across Los Angeles County, from defining the search to coordinating a purchase. The work connects on-market and off-market sourcing with financial, lease, equipment, and permit review. Before committing to a location, establish which assets are included, whether the lease supports your concept, and what approvals the new operation will need.",
-      ]}
+      overview="We represent first-time operators and portfolio investors buying restaurants across Los Angeles County. We source on- and off-market opportunities, review the financials, lease, equipment, and permits before you commit, and negotiate new leases or assignments. We also handle liquor licensing, Health Department permitting, change of ownership, and any open violations."
       benefits={[
         {
           icon: Search,
           title: "Off-Market Access",
-          body: "Our door-knocking and owner-direct network surfaces opportunities you won't see on any listing portal.",
+          body: "Door-knocking and owner-direct outreach surface opportunities you won't see on listing portals.",
         },
         {
           icon: FileSearch,
           title: "Full Diligence",
-          body: "Lease, ABC license, code, sales, and equipment reviewed within the agreed diligence scope and contractual deadlines.",
+          body: "Every candidate is vetted within the agreed diligence scope and contractual deadlines, before your money is committed.",
         },
         {
           icon: ShieldCheck,
@@ -98,12 +95,12 @@ function BuyARestaurantPage() {
         {
           step: "02",
           title: "Sourcing & Diligence",
-          body: "On- and off-market matches. Lease, license, sales, code, and equipment audit on every shortlist candidate.",
+          body: "We present matching opportunities and run full diligence on each shortlisted candidate.",
         },
         {
           step: "03",
           title: "Close & Open",
-          body: "Escrow, ABC transfer, Health clearance, landlord consent — managed start-to-finish.",
+          body: "We manage escrow and every approval through to opening day.",
         },
       ]}
       faqs={FAQS}
@@ -116,10 +113,9 @@ function BuyARestaurantPage() {
         { to: "/health-permitting", label: "Health Department Permitting Issues" },
       ]}
       relatedAtTop
-      heroSecondaryAction={{ to: "/restaurants-for-sale", label: "View Restaurants for Sale" }}
       serviceNeeded="Buying a restaurant"
       ctaTitle="Ready to buy your next restaurant?"
-      ctaBody="Tell us your buy box. We'll come back with real opportunities — on- and off-market."
+      ctaBody="Tell us what you're looking for and we'll come back with real opportunities."
       topSection={
         <section className="container-x pt-12 md:pt-16">
           <Link
@@ -133,7 +129,7 @@ function BuyARestaurantPage() {
               Restaurants for sale in Los Angeles &amp; selected business and lease opportunities.
             </h2>
             <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold">
-              Browse live opportunities{" "}
+              Browse listings{" "}
               <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
             </span>
           </Link>
