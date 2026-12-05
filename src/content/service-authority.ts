@@ -37,7 +37,7 @@ export const serviceAuthority = {
   sell: {
     title: "Sell Your Restaurant in Los Angeles",
     answer:
-      "Penthouse Advisors helps Los Angeles County restaurant owners prepare, market, and negotiate a business sale. The process starts with financial records, the remaining lease term, equipment ownership, and license status to develop a supported asking range. Confidential marketing and buyer qualification then lead into negotiations, landlord consent, escrow, and the approvals required for the buyer's operation.",
+      "Penthouse Advisors represents Los Angeles County restaurant owners through a confidential sale, from pricing and buyer screening to landlord consent, license transfer, and escrow.",
     service: "Selling my restaurant",
     prepare: [
       "Recent profit-and-loss statements, tax records, and sales reports.",

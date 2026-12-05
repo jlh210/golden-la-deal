@@ -12,11 +12,11 @@ const FAQS = [
   },
   {
     q: "Will my staff and customers find out it's for sale?",
-    a: "We use confidential marketing: blind teasers, NDAs before releasing identifying information, and qualified-buyer showings arranged around operations. These measures reduce disclosure risk, although no sale process can guarantee that staff, customers, or other parties will never learn about it.",
+    a: "We identify your restaurant only to buyers who have signed an NDA, and schedule showings around service. This reduces disclosure risk, though no sale process can guarantee complete confidentiality.",
   },
   {
     q: "What's your commission?",
-    a: "Discussed on the consultation call once we've reviewed your lease, P&L, and license posture. We quote a flat, transparent fee structure.",
+    a: "We quote a flat, transparent fee on the consultation call after reviewing your lease, P&L, and license.",
   },
   {
     q: "Can you sell the liquor license separately?",
@@ -64,43 +64,43 @@ function SellPage() {
     <ServiceLanding
       authority={serviceAuthority.sell}
       eyebrow="Sell Your Restaurant"
-      title="Sell your restaurant confidentially with"
+      title="Confidential restaurant sales by"
       accent="Penthouse Advisors Inc."
       subtitle="A premium disposition process built for operators who want to maximize value without disrupting service."
       h1="Sell My Restaurant in Los Angeles"
-      overview="Selling a restaurant is not a yard-sign exercise. We position your business with a defensible valuation, market it confidentially to qualified operators and investors, and manage every moving piece — lease assignment, ABC license transfer, equipment schedules, escrow — all the way to funded close."
+      overview="Selling a restaurant is not a yard-sign exercise. The lease, liquor license, equipment, and escrow each carry their own approvals, and any one of them can stall a deal. We manage them together so your sale reaches a funded close."
       benefits={[
         {
           icon: TrendingUp,
-          title: "Defensible Valuation",
-          body: "Multiple methodologies blended — not a single number pulled out of the air.",
+          title: "Pricing You Can Defend",
+          body: "Multiple valuation methods blended, so buyers see evidence rather than a guess.",
         },
         {
           icon: Lock,
-          title: "Confidential Marketing",
-          body: "Blind teasers, NDAs, qualified-buyer showings. Your staff and customers stay focused on running the business.",
+          title: "Business as Usual",
+          body: "Your staff and customers stay focused on running the business while we find the buyer.",
         },
         {
           icon: Handshake,
-          title: "Clean Close",
-          body: "Lease assignment, ABC transfer, escrow, and Health clearance — sequenced in parallel.",
+          title: "Parallel Approvals",
+          body: "Landlord, ABC, and Health Department approvals run at the same time, not one after another.",
         },
       ]}
       process={[
         {
           step: "01",
           title: "Valuation",
-          body: "We review lease, P&L, license posture, equipment, and lease term remaining. You get a defensible price range.",
+          body: "We review your P&L, remaining lease term, equipment, and license to set an asking range.",
         },
         {
           step: "02",
           title: "Confidential Marketing",
-          body: "Blind teaser to our buyer network. NDA-gated information memorandum. Qualified showings only.",
+          body: "Blind teaser to our buyer network, NDA-gated information memorandum, and qualified showings only.",
         },
         {
           step: "03",
           title: "Close",
-          body: "Negotiate, escrow, transfer license, assign lease, deliver keys — funded.",
+          body: "Negotiation, escrow, lease assignment, and license transfer through funding and keys.",
         },
       ]}
       faqs={FAQS}
@@ -111,7 +111,7 @@ function SellPage() {
       ]}
       serviceNeeded="Selling my restaurant"
       ctaTitle="Thinking about selling your restaurant?"
-      ctaBody="One conversation. Defensible valuation, confidential process, real buyers."
+      ctaBody="Book a consultation and we'll outline your next step."
     />
   );
 }
