@@ -44,6 +44,37 @@ function AboutPage() {
             Angeles County. The business entity is located in Santa Monica, CA., Officially filed on
             June 29, 2021 and maintains an active filing status.
           </p>
+          <div className="space-y-4 pt-8">
+            <h2 className="font-display text-[26px] font-bold italic leading-tight">Bio:</h2>
+            <p className="italic">
+              How Richard Stein started Penthouse Advisors INC., with his Son, Roschard
+              Paticchio-Stein approximately 6 years ago.
+            </p>
+            <p>
+              As an Example, a New Customer, a previous Bar Owner holding a Type 48 liquor license,
+              called us during the Covid Shutdown. This Customer heard about Richard and Roschard,
+              explaining a Real Estate Agent Leased him a Los Angeles County Dive Bar that was Open
+              over 40 years, then closed and went out of business due to the Covid shutdown. After
+              the Explaining, the Agent set up lease signing and during the Dive Bar’s renovation
+              the New Customer called the State ABC to transfer his Type 48 Bar Liquor License onto
+              the new Bar premises, finding the existing “CUB” Conditional Use Beverage Permit had
+              Expired over the 12 month allowance period, and reactivating the CUB takes 8-12
+              months and will cost over $85,000.
+            </p>
+            <p>
+              Richard and Roschard took the job. They went to the Los Angeles County Building and
+              Safety headquarters and found a signed letter by the Governor stating any Bar or
+              Restaurant closed over a 12 month period whereby the Health permits and Conditional
+              Use Beverage Permit is set to expire will be reactivated through this letter. We sent
+              the Letter to the State ABC and had our new customer’s Type 48 transferred onto his
+              new location. The Bar was opened for Business.
+            </p>
+            <p>
+              From that point on Richard and Roschard, owners of Penthouse Advisors INC., started
+              helping all the Restaurant Owners throughout Los Angeles County with Health
+              Department permitting and Licensing issues.
+            </p>
+          </div>
           <div className="space-y-6 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">
               Brief What We Do:
