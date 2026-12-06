@@ -83,7 +83,7 @@ function AboutPage() {
               County. The new Tenant remodeled the premises into broom clean condition, then called
               the Health Department for permit issuance, only to find Health Department Plan-Check
               should have been contacted prior to the commencement of any remodeling to the
-              premises, painting and redecoration the existing is allowed. The Tenant heard about
+              premises, painting and redecoration of the existing is allowed. The Tenant heard about
               Penthouse Advisors INC., and called Richard and Roschard for help. There services were
               retained and immediately set up a Health Department Plan-Check “Restaurant Remodel”
               followed by hand drafting Floor Plans (existing and proposed) for submission,
