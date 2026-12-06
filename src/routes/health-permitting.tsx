@@ -199,12 +199,13 @@ function PermittingPage() {
               Also Available
             </div>
             <h2 className="mt-1 text-xl md:text-2xl font-display font-bold">
-              Restaurant Equipment Review - $2,990 Flat Fee
+              Health Department Plan-Check “Equipment Review” - $2,990 Flat Fee
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-              When adding Equipment under the Hood, an “equipment review” with Plan-Check must be
-              established to ensure health and safety standards and local building codes are in
-              place.
+              Restaurant Owners facilitating illegally electric, counter-top burner/hot plates are
+              required by code to install a Counter Top Ventless Hood System. We will establish
+              Building and Safety approval followed by a Health Department, Plan-Check “equipment
+              review”.
             </p>
           </div>
           <Link
