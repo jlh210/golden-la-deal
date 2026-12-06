@@ -59,11 +59,11 @@ function AboutPage() {
               Angeles County. That Real-estate Agent set up, lease signing, deposits, COP change of
               possession. The new Bar Owner started remodeling when finished he called the State,
               “ABC” alcohol beverage control office to transfer his existing Type 48 bar liquor
-              license into the new renovated premises, only find the existing “CUB” Conditional Use
-              Beverage Permit, a requirement by Los Angeles County set up to control closing times
-              and quality control for all alcohol licensing had expired, due to the Bar Closed over a
-              12 month period. The Bar Owner was then told reactivation of such a “CUB” Conditional
-              Use Beverage Permit, could take 8-12 months and cost approximately $85,000.
+              license into the new renovated premises, only to find the “CUB” Conditional Use
+              Beverage Permit had expired, due to the Bar Closed over a 12 month period, a
+              requirement by Los Angeles County. The Bar Owner was then told reactivation of such a
+              “CUB” Conditional Use Beverage Permit, could take 8-12 months with cost of
+              approximately $85,000.
             </p>
             <p>
               Penthouse Advisors INC., services were quickly retained, After taking the job they
