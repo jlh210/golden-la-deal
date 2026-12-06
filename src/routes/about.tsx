@@ -78,7 +78,7 @@ function AboutPage() {
               a fast opened for Business.
             </p>
             <p>
-              <strong className="italic">Example 2.</strong> A new Restaurant Owner paid “Key Money”
+              <strong className="italic">Example 2.</strong> A New Tenant paid a Property Owner “Key Money”
               to lease a fully equipped, second generation, vacant Restaurant in Los Angeles
               County. The new Tenant remodeled the premises into broom clean condition, then called
               the Health Department for permit issuance, only to find Health Department Plan-Check
