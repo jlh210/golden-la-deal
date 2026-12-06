@@ -202,10 +202,18 @@ function PermittingPage() {
               Health Department Plan-Check “Equipment Review” - $2,990 Flat Fee
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-              Restaurant Owners facilitating illegally electric, counter-top burner/hot plates are
-              required by code to install a Counter Top Ventless Hood System. We will establish
-              Building and Safety approval followed by a Health Department, Plan-Check “equipment
-              review”.
+              <span className="font-semibold text-foreground">Example A:</span> Restaurant Owners
+              illegally facilitating electric, counter-top burner/hot plates when code requires,
+              Counter Top Ventless Hood Systems. We firstly establish Building and Safety review and
+              approval followed by a Health Department, Plan-Check “equipment review”.
+            </p>
+            <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
+              <span className="font-semibold text-foreground">Example B:</span> Permitted
+              Restaurants closed under the 90 day period, registering a new Entity EIN, CDTFA, EDD,
+              Menu, and or Existing Permitted Restaurants, changing, upgrading the Cook Line “Gas
+              Equipment” are required by Health Department, Plan-Check an “equipment review”.
+              Depending on the amount of New Gas Equipment installed under the Cooking Hood a
+              suppression System Hydro Test could be required by Building and Safety.
             </p>
           </div>
           <Link
