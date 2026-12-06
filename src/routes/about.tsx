@@ -79,21 +79,21 @@ function AboutPage() {
             </p>
             <p>
               <strong className="italic">Example 2.</strong> A new Restaurant Owner paid “Key Money”
-              for a fully equipped second generation vacant Restaurant to the Lease vacant
-              Restaurant. The Tenant remodeled the premises into broom clean condition, then called
-              the Health Department for permit issuance only to find, Health Department Plan-Check
-              should have been contacted prior to the commencement of any work. The Tenant heard
-              about Penthouse Advisors INC., and called Richard and Roschard for help. There services
-              were retained and they took the job immediately setting up a Health Department
-              Plan-Check “Restaurant Remodel” followed by hand drafted Floor Plans (existing and
-              proposed), submission of all the required documentation. They had the Blueprints
-              stamped, performed a pre-Health Department Inspection upon approval set up a final
-              with the assigned inspector and received Health Department Permit Issuance fast. Open
-              for Business, Done. Followed by negotiating with the Property Owner a reimbursement of
-              the said Key Money by way of a rent abatement allowance exchange whereby the monthly
-              rent times the free rent months equals to the “Key Money” paid, under the provision
-              “Key Money” charged to new tenants for vacant, second generation Restaurants can not
-              be a condition to the Lease.
+              to lease a fully equipped, second generation, vacant. The new Tenant remodeled the
+              premises into broom clean condition, then called the Health Department for permit
+              issuance, only to find Health Department Plan-Check should have been contacted prior
+              to the commencement of any work remodeling the premises. The Tenant heard about
+              Penthouse Advisors INC., and called Richard and Roschard for help. There services were
+              retained and they took the job, immediately setting up a Health Department Plan-Check
+              “Restaurant Remodel” followed by hand drafting Floor Plans (existing and proposed) and
+              submission of all the required documentation. They had the Blueprints stamped,
+              performed a Pre-Health Department Inspection upon approval set up a final with the
+              assigned inspector and received Health Department Permit Issuance, fast. Open for
+              Business, Done. Followed by negotiating with the Property Owner a reimbursement of the
+              said Key Money by way of a “rent abatement allowance exchange for free rent”, whereby
+              the monthly rent times the amount of free rent months equals to the “Key Money” paid.
+              Under the provision “Key Money” charged to new tenants for vacant, second generation
+              Restaurants can not be a condition to the Lease the deal was concluded.
             </p>
             <p>
               From that point on, Richard and Roschard, owners of Penthouse Advisors INC., started
