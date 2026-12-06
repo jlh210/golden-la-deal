@@ -54,9 +54,8 @@ function AboutPage() {
               It all started when a previous Bar Owner heard about Penthouse Advisors INC., and
               called Richard and Roschard for help. As the Story went, the Bar Owner lost his bar
               and was left holding a Type 48 bar liquor license valued at approximately $60k. He
-              then hired a Real-estate Agent to Lease out a popular, Los Angeles County “Dive Bar” up
-              for lease, that had been Open and operating over 40 years and closed for business due
-              to the Covid shutdown. That Real-estate Agent set up, lease signing, deposits, COP
+              then hired a Real-estate Agent to get him into a “Dive Bar” up for lease, that was Open
+              and operating for over 40 years and closed for business due to the Covid shutdown. That Real-estate Agent set up, lease signing, deposits, COP
               change of possession. The Bar Owner started remodeling and at the final stage called
               the State, “ABC” alcohol beverage control office to transfer his existing, Type 48
               License into the new premises, only find the existing “CUB” Conditional Use Beverage
