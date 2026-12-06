@@ -51,18 +51,19 @@ function AboutPage() {
               Paticchio-Stein and Life Partner Rosanna Paticchio approximately 6 years ago.
             </p>
             <p>
-              It all started when a previous Bar Owner heard about Penthouse Advisors INC., and
-              called Richard and Roschard for help. As the Story went, the Bar Owner lost his bar
-              and was left holding a Type 48 bar liquor license valued at approximately $60k. He
-              then hired a Real-estate Agent to get him into a “Dive Bar” up for lease, that was Open
-              and operating for over 40 years and closed for business due to the Covid shutdown. That Real-estate Agent set up, lease signing, deposits, COP
-              change of possession. The Bar Owner started remodeling and at the final stage called
-              the State, “ABC” alcohol beverage control office to transfer his existing, Type 48
-              License into the new premises, only find the existing “CUB” Conditional Use Beverage
-              Permit, a known requirement by Los Angeles County that allows the transfer of alcohol
-              licenses had past the 12 month closer allowance and was expired. The Bar Owner then was
-              told Reactivating such a permit “CUB” would take 8-12 months and cost approximately
-              $85,000.
+              It all started when a Bar Owner heard about Penthouse Advisors INC., and called
+              Richard and Roschard for help. As the Story went, the Bar Owner had lost his bar and
+              was left holding a Type 48 bar liquor license valued at approximately $60k. He then
+              called the real-estate Agent who had a For Lease sign on an old “Dive Bar” operating
+              over 40 years and closed for business due to the Covid shutdown in the Valley, Los
+              Angeles County. That Real-estate Agent set up, lease signing, deposits, COP change of
+              possession. The new Bar Owner started remodeling when finished he called the State,
+              “ABC” alcohol beverage control office to transfer his existing Type 48 bar liquor
+              license into the new renovated premises, only find the existing “CUB” Conditional Use
+              Beverage Permit, a requirement by Los Angeles County set up to control closing times
+              and quality control for all alcohol licensing had expired, due to the Bar Closed over a
+              12 month period. The Bar Owner was then told reactivation of such a “CUB” Conditional
+              Use Beverage Permit, could take 8-12 months and cost approximately $85,000.
             </p>
             <p>
               Penthouse Advisors INC., services were quickly retained, After taking the job they
