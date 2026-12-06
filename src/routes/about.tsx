@@ -51,27 +51,29 @@ function AboutPage() {
               Paticchio-Stein and Life Partner Rosanna Paticchio approximately 6 years ago.
             </p>
             <p>
-              As an Example, a previous Bar Owner lost his bar and was holding the Type 48 bar
-              liquor license valued at approximately $60k, hired a Real-estate Agent to Lease a
-              popular, Los Angeles County “Dive Bar” that had been Open and operating over 40 years,
-              closed and out of business due to the Covid shutdown. That Real-estate Agent set up,
-              lease signing, deposits, COP change of possession. During the final stages of the new
-              tenants renovation a call was made to the State, “ABC” alcohol beverage control to
-              transfer the existing, Type 48 License into the new premises, only find the existing
-              “CUB” Conditional Use Beverage Permit a requirement by Los Angeles County to transfer
-              alcohol licenses had past the 12 month closer allowance and was expired.
-              Reactivating such a permit “CUB” would take 8-12 months and cost the new Tenant over
+              It all started when a previous Bar Owner heard about Penthouse Advisors INC., and
+              called Richard and Roschard for help. As the Story went, the Bar Owner lost his bar
+              and was left holding a Type 48 bar liquor license valued at approximately $60k. He
+              then hired a Real-estate Agent to Lease out a popular, Los Angeles County “Dive Bar” up
+              for lease, that had been Open and operating over 40 years and closed for business due
+              to the Covid shutdown. That Real-estate Agent set up, lease signing, deposits, COP
+              change of possession. The Bar Owner started remodeling and at the final stage called
+              the State, “ABC” alcohol beverage control office to transfer his existing, Type 48
+              License into the new premises, only find the existing “CUB” Conditional Use Beverage
+              Permit, a known requirement by Los Angeles County that allows the transfer of alcohol
+              licenses had past the 12 month closer allowance and was expired. The Bar Owner then was
+              told Reactivating such a permit “CUB” would take 8-12 months and cost approximately
               $85,000.
             </p>
             <p>
-              The Bar Owner heard about Penthouse Advisors INC., and called Richard and Roschard for
-              help. There services were retained and after taking the job they immediately ventured
-              to the Los Angeles County, “Building and Safety” correct department. During their
-              investigation they found a letter by the then Governor, stating any Restaurant, Food
-              Market and Bar closed over the 12 month allowance period whereby the Health Department
-              Permit and or CUB Conditional Use Beverage Permit had expire due to the Covid Shut
-              down, the License or Permit in question to be herein reactivated by this Letter.
-              Penthouse Advisors INC., sent a copy of that Letter to the State “ABC” correct office
+              Penthouse Advisors INC., services were quickly retained, After taking the job they
+              immediately ventured to the Los Angeles County, “Building and Safety” correct
+              department. During their investigation they found a letter by the then Governor,
+              stating any Restaurant, Food Market and Bar closed over the 12 month allowance period
+              whereby the Health Department Permit and or CUB Conditional Use Beverage Permit had
+              expire due to the Covid Shut down, the License or Permit in question to be herein
+              reactivated by this Letter. Penthouse Advisors INC., sent a copy of that Letter to the
+              State “ABC” correct office
               and had the Type 48 Liquor License transferred into the new Bar location allowing for
               a fast opened for Business.
             </p>
