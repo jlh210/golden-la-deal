@@ -51,32 +51,33 @@ function AboutPage() {
               Paticchio-Stein and Life Partner Rosanna Paticchio approximately 6 years ago.
             </p>
             <p>
-              As an Example, a New Customer, a previous Bar Owner holding a Type 48 liquor license
-              with a value of approximately $60k called us during the Covid Shutdown. had a Real
-              Estate Agent, Leased him a popular Los Angeles County Dive Bar, that was Open over 40
-              years, then closed and went out of business due to the Covid shutdown. After
-              explaining, the Agent set up, lease signing, deposits, change of possession, and
-              during the final stages of the Dive Bar’s renovation the New Customer called the State
-              ABC to transfer his existing Type 48 License into the new premises to only find the
-              existing “CUB” Conditional Use Beverage Permit had Expired past the 12 month closer
-              allowance period, and reactivating the “CUB” would take 8-12 months and will cost over
-              $85,000.
+              As an Example, a previous Bar Owner lost his bar and was holding the Type 48 bar
+              liquor license valued at approximately $60k, hired a Real-estate Agent to Lease a
+              popular, Los Angeles County “Dive Bar” that had been Open and operating over 40 years,
+              closed and out of business due to the Covid shutdown. That Real-estate Agent set up,
+              lease signing, deposits, COP change of possession. During the final stages of the new
+              tenants renovation a call was made to the State, “ABC” alcohol beverage control to
+              transfer the existing, Type 48 License into the new premises, only find the existing
+              “CUB” Conditional Use Beverage Permit a requirement by Los Angeles County to transfer
+              alcohol licenses had past the 12 month closer allowance and was expired. Reactivating
+              such a permit “CUB” would take 8-12 months and cost the new Tenant over $85,000.
             </p>
             <p>
-              This Customer heard about Penthouse Advisors INC., and called Richard and Roschard to
-              help. They took the job and went to the Los Angeles County Building and Safety
-              headquarters, found a signed letter by the Governor stating any Bar or Restaurant
-              closed over a 12 month period whereby Health Department permits and Conditional Use
-              Beverage Permits have expire due to Covid Shut downs will be reactivated by this
-              letter. Penthouse Advisors INC., sent a copy of that Letter to the State “ABC” Alcohol
-              Beverage Control office and had the Type 48 transferred onto the new location. The Bar
-              was opened for Business, fast.
+              The Bar Owner heard about Penthouse Advisors INC., and called Richard and Roschard for
+              help. They took the job and went to the Los Angeles County, “Building and Safety”
+              correct department. During their investigation they found a letter by the then
+              Governor, stating any Restaurant, Food Market and Bar closed over the 12 month
+              allowance period whereby the Health Department Permit and or CUB Conditional Use
+              Beverage Permit had expire due to the Covid Shut down the License or Permit to be
+              herein reactivated by this Letter. Penthouse Advisors INC., sent a copy of that Letter
+              to the State “ABC” correct office and had the Type 48 Liquor License transferred into
+              the new Bar location allowing for a fast opened for Business.
             </p>
             <p>
-              From that point on Richard and Roschard, owners of Penthouse Advisors INC., started
-              helping all the Restaurant, Food Market and Bar Owners throughout Los Angeles County
-              with all Health Department code compliance issues, permitting and Licensing with fast
-              resolutions to keep everyone open and operating for Business, to date.
+              From that point on, Richard and Roschard, owners of Penthouse Advisors INC., started
+              advising and helping under contract all the Restaurant, Food Market and Bar Owners
+              throughout Los Angeles County, upgrade to Health Department Code Compliance, Receive
+              fast Health Department Permit Issuance, Liquor license transfers and Licensing, fast.
             </p>
           </div>
           <div className="space-y-6 pt-8">
