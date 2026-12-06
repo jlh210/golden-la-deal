@@ -91,8 +91,8 @@ function AboutPage() {
               a Pre-Health Department Inspection of the premises and upon their approval set up a
               “final” with the assigned inspector and received, Health Department Permit Issuance,
               fast. Open for Business, Done. Followed by negotiating with the Property Owner a
-              reimbursement of the said Key Money by way of a “rent abatement exchange for free
-              rent”, whereby the monthly rent times the amount of free, rent, months equals to the
+              reimbursement of the said Key Money by way of a “rent abatement exchange “free rent”
+              for the Key Money paid, whereby the monthly rent times, rental months, equals to the
               “Key Money” paid. Under the provision “Key Money” charged to new tenants for vacant,
               second generation Restaurants, can not be a condition to the Lease “a deal was
               concluded”.
