@@ -45,7 +45,7 @@ function AboutPage() {
             June 29, 2021 and maintains an active filing status.
           </p>
           <div className="space-y-4 pt-8">
-            <h2 className="font-display text-[26px] font-bold italic leading-tight">Bio:</h2>
+            <h2 className="font-display text-[26px] font-bold italic leading-tight">Bio &amp; Script Pitch:</h2>
             <p className="italic">
               How Richard Stein started Penthouse Advisors INC., with his Son, Roschard
               Paticchio-Stein and Life Partner Rosanna Paticchio approximately 6 years ago.
@@ -57,9 +57,9 @@ function AboutPage() {
               closed and out of business due to the Covid shutdown. That Real-estate Agent set up,
               lease signing, deposits, COP change of possession. During the final stages of the new
               tenants renovation a call was made to the State, “ABC” alcohol beverage control to
-              transfer the Tenants Type 48 Bar License into the new premises, only find the existing
-              “CUB” Conditional Use Beverage Permit a required permit by Los Angeles County to
-              transfer alcohol licenses had past the 12 month closer allowance and was expired.
+              transfer the existing, Type 48 License into the new premises, only find the existing
+              “CUB” Conditional Use Beverage Permit a requirement by Los Angeles County to transfer
+              alcohol licenses had past the 12 month closer allowance and was expired.
               Reactivating such a permit “CUB” would take 8-12 months and cost the new Tenant over
               $85,000.
             </p>
@@ -74,6 +74,20 @@ function AboutPage() {
               Penthouse Advisors INC., sent a copy of that Letter to the State “ABC” correct office
               and had the Type 48 Liquor License transferred into the new Bar location allowing for
               a fast opened for Business.
+            </p>
+            <p>
+              <strong className="italic">Example 2.</strong> A new Restaurant Owner paid “Key Money”
+              for a fully equipped second generation vacant Restaurant as a condition to to the
+              Lease. The Tenant remodeled the premises to broom clean condition, then called the
+              Health Department for permit issuance only find Health Department Plan-Check should
+              have been contacted prior to commencing any work. The Tenant heard about Penthouse
+              Advisors INC., and called Richard and Roschard for help. They took the job. Set up with
+              Health Department Plan-Check a Restaurant Remodel, hand drafted the Floor Plan
+              (existing and proposed), submitted all documentation, had the Blueprints stamping, set
+              up Health Department Permit Issuance to Open for Business and negotiated with the
+              Property Owner to reimburse by way of a rent abatement allowance (monthly rent times
+              the “Key Money” paid under the provision Key Money charged to new tenants for vacant
+              second generation Restaurants can not be a condition to the Lease).
             </p>
             <p>
               From that point on, Richard and Roschard, owners of Penthouse Advisors INC., started
