@@ -104,7 +104,7 @@ function AboutPage() {
                 <strong className="italic">Example 3.</strong> Restaurant “Non Disclosed Red Flags”
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
-                <li>Installing of new gas equipment under the Hood without a Building &amp; Safety Express Permit.</li>
+                <li>Installation of new gas equipment to the cook line without a Building &amp; Safety Express Permit.</li>
                 <li>Counter Top cooking with a non-permitted Countertop Ventless Hood.</li>
                 <li>Added Hand Sink and plumbing connections not to code.</li>
                 <li>Red tag equipment with (tags removed).</li>
