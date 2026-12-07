@@ -122,6 +122,42 @@ function AboutPage() {
                 <li>Grandfather-protection traps. Example: Change of floor plan voids the protection.</li>
                 <li>Equipment that’s leased, not owned.</li>
               </ul>
+              <div
+                className="mt-6 space-y-1 border-y border-[#dedbd3] py-4 text-sm leading-relaxed"
+                aria-label="Book a consultation"
+              >
+                <p>
+                  <strong>Need Business Advise &amp; Solutions, Fast?</strong>{" "}
+                  <strong>
+                    <em>
+                      Click “
+                      <Link to="/contact" className="underline hover:opacity-80">
+                        Have Questions
+                      </Link>
+                      ” to Book a 30-Minute $35 mobile-to-mobile consultation for real answers on
+                      restaurants, properties, and city matters.
+                    </em>
+                  </strong>
+                </p>
+                <p>
+                  Other Matters: Call or Text:{" "}
+                  <a href="tel:3106633521" className="font-semibold hover:underline">
+                    310-663-3521
+                  </a>
+                </p>
+                <p>
+                  <a
+                    href="mailto:PenthouseAdvisors@gmail.com"
+                    className="font-semibold break-all hover:underline"
+                  >
+                    PenthouseAdvisors@gmail.com
+                  </a>
+                </p>
+                <p>8:00am – 7:00pm · Mon–Sun</p>
+                <p>
+                  <strong>Thank you, Richard Stein COO · Roschard Paticchio-Stein CEO</strong>
+                </p>
+              </div>
             </div>
           </div>
           <div className="space-y-6 pt-8">
