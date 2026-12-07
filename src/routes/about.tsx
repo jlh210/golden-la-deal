@@ -99,31 +99,6 @@ function AboutPage() {
               second generation Restaurants, can not be a condition to the Lease “a deal was
               concluded”.
             </p>
-            <div>
-              <p>
-                <strong className="italic">Example 3.</strong> Restaurant “Non Disclosed Red Flags”
-              </p>
-              <ul className="mt-3 list-disc space-y-1 pl-6">
-                <li>
-                  Installing of new gas equipment under the Hood without a Building &amp; Safety
-                  Express Permit.
-                </li>
-                <li>Counter Top cooking with a non-permitted Countertop Ventless Hood.</li>
-                <li>Added Hand Sink and plumbing connections not to code.</li>
-                <li>Red tag equipment with (tags removed).</li>
-                <li>Expired permits.</li>
-                <li>Unpermitted construction.</li>
-                <li>
-                  Non-existent or expired Conditional Use Beverage Permit (CUB) while serving
-                  alcohol.
-                </li>
-                <li>Conditions that block your concept.</li>
-                <li>
-                  Grandfather-protection traps. Example: Change of floor plan voids the protection.
-                </li>
-                <li>Equipment that’s leased, not owned.</li>
-              </ul>
-            </div>
             <p>
               From that point on, Richard and Roschard, owners of Penthouse Advisors INC., started
               advising and helping under contract all the Restaurant, Food Market and Bar Owners
