@@ -69,10 +69,14 @@ function AboutPage() {
               Richard and Roschard at this point became outraged. We understood from this point
               forward, the Tenant a previous Bar Owner was obviously negligent. The question for us
               now, was the Real estate Agent and Property Owner aware of the expired CUB permit prior
-              to setting up lease signing knowing the Tenant could not open for Business or they were
-              in cahoots together under a clause in the lease,{" "}
-              <em>Tenant has completed Tenants Due Diligence investigations prior to lease signing</em>{" "}
-              and purposely not disclose this information about the expired permit.
+              to setting up lease signing knowing the Tenant could not open for Business and or were
+              they in cahoots together to purposely not disclose the expired permit, under a clause in
+              the lease stating,{" "}
+              <em>
+                Tenant has completed Tenants Due Diligence investigations prior to lease signing
+                which would ultimately force the Tenant to upgrade the Property and Rental value at
+                the Tenants expense.
+              </em>
             </p>
             <p>
               In any event, we took the Job. Penthouse Advisors INC., services were quickly retained.
