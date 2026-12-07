@@ -46,7 +46,7 @@ function AboutPage() {
             with an active filing status.
           </p>
           <div className="space-y-4 pt-8">
-            <h2 className="font-display text-[26px] font-bold italic leading-tight">Our Story:</h2>
+            <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p>
               It all started when a Bar Owner heard about Penthouse Advisors INC., and called
               Richard and Roschard for help. As the Story went, the Bar Owner had lost his bar and
