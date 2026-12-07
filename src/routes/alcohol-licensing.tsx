@@ -88,8 +88,8 @@ const recent = [
   },
   {
     addr: "1831 S La Cienega",
-    type: "Type 41, Change of Use Followed by Issuance",
-    status: "Pending",
+    type: "Type 41",
+    status: "Change of Use Pending, followed by Alcohol Licensing",
   },
   {
     addr: "14120 Ventura Blvd. Unit E, Sherman Oaks",
@@ -127,6 +127,8 @@ const statusStyle: Record<string, string> = {
   "Sale Pending": "bg-foreground/10 text-foreground/85 border-border",
   "For Sale": "bg-gold/15 text-gold border-gold/40",
   "Acquisition Canceled": "bg-foreground/10 text-foreground/85 border-border",
+  "Change of Use Pending, followed by Alcohol Licensing":
+    "bg-foreground/10 text-foreground/85 border-border",
 };
 
 function LicensingPage() {
