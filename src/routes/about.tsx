@@ -218,22 +218,6 @@ function AboutPage() {
             </ul>
             <p className="text-sm italic text-muted-foreground">We don’t give legal advice.</p>
           </div>
-          <div className="space-y-4 pt-6">
-            <ul className="list-disc space-y-2 pl-6 italic marker:text-primary">
-              <li>Installing of new gas equipment under the Hood without Building &amp; Safety sign off</li>
-              <li>Cooking with non-permitted Countertop Ventless Hoods</li>
-              <li>Added Sink and plumbing connections not to code</li>
-              <li>Red tag equipment (tags removed)</li>
-              <li>Expired permits</li>
-              <li>Unpermitted construction</li>
-              <li>
-                Non-existent or expired Conditional Use Beverage Permit (CUB) while serving alcohol
-              </li>
-              <li>Conditions that block your concept</li>
-              <li>Grandfather-protection traps</li>
-              <li>Equipment that’s leased, not owned</li>
-            </ul>
-          </div>
           <p>
             The corporation is led by a team of key individuals: See Below.
           </p>
