@@ -48,31 +48,42 @@ function AboutPage() {
           <div className="space-y-4 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p>
-              It all started when a Bar Owner heard about Penthouse Advisors INC., and called
-              Richard and Roschard for help. As the Story went, the Bar Owner had lost his bar and
-              was left holding a Type 48 bar liquor license valued at approximately $60k. He then
-              called the real-estate Agent who had a For Lease sign on an old “Dive Bar” operating
-              over 40 years and closed for business due to the Covid shutdown in the Valley, Los
-              Angeles County. That Real-estate Agent set up, lease signing, deposits, COP change of
-              possession. The new Bar Owner started remodeling when finished he called the State,
-              “ABC” alcohol beverage control office to transfer his existing Type 48 bar liquor
-              license into the new renovated premises, only to find the “CUB” Conditional Use
-              Beverage Permit had expired, due to the Bar Closed over a 12 month period, a
-              requirement by Los Angeles County. The Bar Owner was then told reactivation of such a
-              “CUB” Conditional Use Beverage Permit, could take 8-12 months with cost of
-              approximately $85,000.
+              Our purpose and direction became clearly relevant the day a Bar Owner heard about
+              Penthouse Advisors INC., and called Richard and Roschard for help. As his Story went,
+              this Bar Owner lost his bar due to a property sale and was left holding a Type 48 bar
+              liquor license valued at approximately $60k. He later found in the Valley, Los Angeles
+              County a “For Lease” sign hanging on the wall of a “Dive Bar” he knew was a fixture in
+              the community, operating over 40 years and closed for business due to the Covid
+              shutdown. The Real-estate Agent representing the Property Owner took the call and
+              quickly set up, tenant approvals and lease signing with deposits and keys for COP
+              change of possession. The new Bar Owner started remodeling the premises as fast as
+              possible, when finished he called the State, “ABC” alcohol beverage control office to
+              transfer his existing Type 48 bar liquor license onto the newly renovated premises,
+              only to find the “CUB” Conditional Use Beverage Permit had expired, due to the Bar
+              Closed over a 12 month period. This is a Los Angeles County requirement that works in
+              conjunction with the State for quality control purposes. The Bar Owner was then
+              additionally told reactivation of such a “CUB” Conditional Use Beverage Permit, could
+              take 8-12 months with cost over approximately $85,000.
             </p>
             <p>
-              Penthouse Advisors INC., services were quickly retained, After taking the job they
-              immediately ventured to the Los Angeles County, “Building and Safety” correct
-              department. During their investigation they found a letter by the then Governor,
-              stating any Restaurant, Food Market and Bar closed over the 12 month allowance period
-              whereby the Health Department Permit and or CUB Conditional Use Beverage Permit had
-              expire due to the Covid Shut down, the License or Permit in question to be herein
+              Richard and Roschard at this point became outraged. We understood from this point
+              forward, the Tenant a previous Bar Owner was obviously negligent. The question for us
+              now, was the Real estate Agent and Property Owner aware of the expired CUB permit prior
+              to setting up lease signing knowing the Tenant could not open for Business or they were
+              in cahoots together under a clause in the lease,{" "}
+              <em>Tenant has completed Tenants Due Diligence investigations prior to lease signing</em>{" "}
+              and purposely not disclose this information about the expired permit.
+            </p>
+            <p>
+              In any event, we took the Job. Penthouse Advisors INC., services were quickly retained.
+              We immediately ventured to the Los Angeles County, “Building and Safety” Plan Check
+              Supervisor. During our investigation we picked up a letter signed by the then
+              Governor, stating any Restaurant, Food Market and Bar closed over the 12 month period,
+              whereby a Health Department Permit and or CUB Conditional Use Beverage Permit had
+              expire due to the Covid Shut down, that License or Permit in question to be herein,
               reactivated by this Letter. Penthouse Advisors INC., sent a copy of that Letter to the
-              State “ABC” correct office
-              and had the Type 48 Liquor License transferred into the new Bar location allowing for
-              a fast opened for Business.
+              State “ABC” correct office and had the Type 48 Liquor License transferred into the new
+              Bar location allowing for a fast opened for Business.
             </p>
             <p>
               <strong className="italic">Example 2.</strong> A New Tenant paid a Property Owner “Key Money”
