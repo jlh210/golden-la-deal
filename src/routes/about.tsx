@@ -46,7 +46,7 @@ function AboutPage() {
             with an active filing status.
           </p>
           <div className="space-y-4 pt-8">
-            <h2 className="font-display text-[26px] font-bold italic leading-tight">Bio &amp; TV Show Pitch:</h2>
+            <h2 className="font-display text-[26px] font-bold italic leading-tight">Our Story:</h2>
             <p className="italic">
               How Penthouse Advisors INC., started approximately 6 years ago with Richard Stein
               Father, Son, Roschard Paticchio-Stein and Life Partner Rosanna Paticchio
