@@ -93,18 +93,18 @@ function AboutPage() {
               should have been contacted prior to the commencement of any remodeling to the
               premises, painting and redecoration of the existing is allowed. The Tenant heard about
               Penthouse Advisors INC., and called Richard and Roschard for help. Penthouse Advisors
-              INC., Services were retained followed by immediately setting up a Health Department
-              Plan-Check “Restaurant Remodel” with hand drafted Floor Plans (existing and proposed)
-              for submission, including all required documentation. Penthouse Advisors INC., had
-              the Blueprints Stamped, performed
-              a Pre-Health Department Inspection of the premises and upon their approval set up a
-              “final” with the assigned inspector and received, Health Department Permit Issuance,
-              fast. Open for Business, Done. Followed by negotiating with the Property Owner a
-              reimbursement of the said Key Money by way of a “rent abatement exchange “free rent”
-              for the Key Money paid, whereby the monthly rent times, rental months, equals to the
-              “Key Money” paid. Under the provision “Key Money” charged to new tenants for vacant,
-              second generation Restaurants, can not be a condition to the Lease “a deal was
-              concluded”.
+              INC., services were retained followed by immediately setting up a Health Department
+              Plan-Check “Restaurant Remodel” with the submission of our hand drafted, floor plans
+              (existing and proposed), including all required documentation and payment for the 10
+              day review fee. Penthouse Advisors INC., then had the Blueprints Stamped, performed a
+              Pre-Health Department code compliant Inspection of the premises. Upon our approval we
+              set up a “final” with the assigned inspector and received, Health Department Permit
+              Issuance, fast. Open for Business, Done. Now the Key Money Trick needed to be
+              corrected. We set up Negotiations with the Property Owner to reimburse the new tenants
+              for paid Key Money by way of a “rent abatement exchange” whereby the monthly rent
+              times the rental months will equal to the “Key Money” paid. Under the provision “Key
+              Money” charged to new tenants for vacant, second generation Restaurants, can not be a
+              condition to the Lease, a deal was concluded.
             </p>
             <div>
               <p>
