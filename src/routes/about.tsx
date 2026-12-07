@@ -86,25 +86,37 @@ function AboutPage() {
               Bar location allowing for a fast opened for Business.
             </p>
             <p>
-              <strong className="italic">Example 2.</strong> A New Tenant paid a Property Owner “Key Money”
-              to lease a fully equipped, second generation, vacant Restaurant in Los Angeles
-              County. The new Tenant remodeled the premises into broom clean condition, then called
-              the Health Department for permit issuance, only to find Health Department Plan-Check
-              should have been contacted prior to the commencement of any remodeling to the
-              premises, painting and redecoration of the existing is allowed. The Tenant heard about
-              Penthouse Advisors INC., and called Richard and Roschard for help. Penthouse Advisors
-              INC., services were retained followed by immediately setting up a Health Department
+              <strong className="italic">Example 2.</strong> A New Tenant was instructed by Property
+              Owners Real Estate Agent to pay “Key Money” for the existing left behind Restaurant
+              Furniture, Fixtures, Equipment, (FF&amp;E) to lease a fully equipped, second
+              generation, vacant Restaurant in Los Angeles County. The New Tenant paid the Key Money
+              of $65k to the Property Owner. The Real Estate Agent set up lease signing with
+              deposits, distributed the keys for COP change of possession and received their
+              commission from the Property Owner. After remodeling the cook line gas equipment,
+              moving walls, and bringing the premises into broom clean condition, the New Tenant
+              then called the Health Department for permit issuance, only to find, the Health
+              Department Plan-Check office should have been contacted prior to the commencement of
+              any remodeling to the Restaurant (the premises). The new Tenant was informed, painting
+              and redecorating the existing was only allowed. The Tenant heard about Penthouse
+              Advisors INC., and called Richard and Roschard for help. Penthouse Advisors INC.,
+              services were retained followed by immediately setting up a Health Department
               Plan-Check “Restaurant Remodel” with the submission of our hand drafted, floor plans
-              (existing and proposed), including all required documentation and payment for the 10
-              day review fee. Penthouse Advisors INC., then had the Blueprints Stamped, performed a
-              Pre-Health Department code compliant Inspection of the premises. Upon our approval we
-              set up a “final” with the assigned inspector and received, Health Department Permit
-              Issuance, fast. Open for Business, Done. Now the Key Money Trick needed to be
-              corrected. We set up Negotiations with the Property Owner to reimburse the new tenants
-              for paid Key Money by way of a “rent abatement exchange” whereby the monthly rent
-              times the rental months will equal to the “Key Money” paid. Under the provision “Key
-              Money” charged to new tenants for vacant, second generation Restaurants, can not be a
-              condition to the Lease, a deal was concluded.
+              (existing and proposed), including all required documentation and payment made to
+              Plan Check for the 10 day review. Penthouse Advisors INC., then had the Blueprints
+              Stamped, performed a Pre-Health Department code compliant inspection of the premises.
+              Upon our approval we set up a “final inspection” with the assigned inspector and
+              received, Health Department Permit Issuance, fast, Open for Business, “Done”.{" "}
+              <strong>Now, the Key Money Trick to be corrected.</strong> We set up Negotiations with
+              the Property Owner to reimburse the New Tenant for Key Money Paid by way of a “rent
+              abatement exchange” whereby the monthly rent, times how ever many free rental months
+              equals to the “Key Money” paid-out. Under the provision “Key Money” charged to New
+              Tenants for Vacant, Second Generation Restaurants, can not be a condition to the Lease,
+              a deal was concluded with the Property Owner.
+            </p>
+            <p>
+              Due to the above 2 Stories, we than began our Journey currently helping all the
+              Restaurant, Food Market providers and Bar Owners through out Los Angeles County, out of
+              Business Jams, non compliant issues, permitting and Licensing situations.
             </p>
             <div>
               <p>
