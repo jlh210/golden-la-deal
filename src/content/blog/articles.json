@@ -1,5 +1,241 @@
 [
   {
+    "slug": "evaluate-restaurant-lease-los-angeles-buyer-guide",
+    "title": "How to Evaluate a Los Angeles Restaurant Lease as a Buyer: Rent Increases, Assignment and When to Walk",
+    "seoTitle": "How to Evaluate a Los Angeles Restaurant Lease as a Buyer",
+    "description": "A buyer’s guide to reading an existing Los Angeles restaurant lease: what to check first, how to interpret rent increases, assignment and guaranty language, which clauses are deal-breakers, and what to negotiate or condition in escrow.",
+    "answer": "A Los Angeles restaurant buyer should evaluate the existing lease by reading assignment and transfer language first, then modeling total occupancy cost under the rent-increase and passthrough formulas, confirming options and guaranties, and testing these findings against health and ABC approval needs before deciding to proceed, renegotiate terms, add escrow conditions, or walk away.",
+    "keywords": [
+      "Los Angeles restaurant lease",
+      "lease assignment",
+      "CPI increases",
+      "NNN passthroughs",
+      "restaurant buyer due diligence"
+    ],
+    "categoryLabel": "Leasing and Assignments",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "readMinutes": 6,
+    "keyTakeaways": [
+      "Start with the assignment clause because your ability to take over the lease and on what terms drives deal feasibility.",
+      "Model total occupancy cost, not just base rent. Include CPI or fixed bumps, percentage rent, and NNN/CAM passthroughs with any floors, caps, or compounding.",
+      "Confirm options to renew, guaranty scope, and any radius, use, hours, or continuous-operation covenants that conflict with your concept or plan.",
+      "Align lease timing with approvals. In Los Angeles County, a new owner applies for their own public health permit and ABC processes a formal transfer application, so escrow should reflect that sequencing.",
+      "Use written landlord estoppel, targeted estoppel questions, and document requests to verify what the lease and seller say."
+    ],
+    "sections": [
+      {
+        "type": "h2",
+        "text": "What decision are you making?",
+        "id": "section-1"
+      },
+      {
+        "type": "p",
+        "text": "As a Los Angeles restaurant buyer evaluating an existing lease, you are deciding whether to accept the lease as-is, negotiate changes or concessions, condition closing on approvals and landlord consents, or walk away based on risk you cannot price."
+      },
+      {
+        "type": "h2",
+        "text": "Quick triage: proceed, renegotiate, or walk away",
+        "id": "section-2"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Proceed if the assignment is permitted with landlord consent that cannot be unreasonably withheld, rent math pencils after modeling increases and passthroughs, and your approvals and timing fit the space.",
+          "Renegotiate if consent is discretionary or bundled with recapture or rent resets, if CPI/fixed bumps would outpace sales, or if you need repairs, abatement, or option clean-up to make the deal viable.",
+          "Walk away if assignment is prohibited or conditioned on terms you cannot accept, options are personal and non-assignable with no landlord workaround, or if total occupancy cost after increases and NNNs exceeds what your concept can support."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Read the assignment and transfer language first",
+        "id": "section-3"
+      },
+      {
+        "type": "p",
+        "text": "Evaluate the assignment clause first because it determines whether you can step into the lease and on what terms. Confirm whether consent is required, what standard applies, which events count as a transfer (including entity ownership changes), whether the landlord can recapture the space, impose a rent increase or fee on assignment, or require a new personal guaranty."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Request the full lease with all amendments and guaranties, plus any assignment policies or forms.",
+          "Ask the seller for any prior landlord email or letter stating consent conditions for this deal, then confirm those conditions directly with the landlord or property manager.",
+          "Condition escrow on written landlord consent acceptable to you. Do not rely on a verbal nod.",
+          "If options to renew are important, confirm in writing whether each option is assignable and on what terms.",
+          "Ask whether subletting is allowed and if percentage rent or additional fees would be triggered by assignment or sublease."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Model total occupancy cost, not just base rent",
+        "id": "section-4"
+      },
+      {
+        "type": "p",
+        "text": "Answer whether the rent will still pencil by modeling base rent, scheduled increases, percentage rent thresholds, and all pass-through charges. Focus on how increases are calculated and whether they stack or compound."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Base rent schedule and all future increases: CPI-based (index, floor, cap, compounding, reference month) or fixed-step.",
+          "Percentage rent: breakpoints, exclusions (gift cards, third-party delivery fees), and audit rights.",
+          "NNN/CAM charges: what costs are included, admin/management add-ons, your pro-rata share math, base-year resets, and reconciliation timing.",
+          "Utilities, trash/grease hauling, and other mandated services that behave like passthroughs.",
+          "Any triggers that cause mid-term rent resets (for example, on assignment or after a remodel)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Options to renew and how they transfer",
+        "id": "section-5"
+      },
+      {
+        "type": "p",
+        "text": "Answer whether you can actually use the options by confirming notice windows, how rent for each option term is set, and whether options are personal to the original tenant or freely assignable with consent."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Calendar the earliest and latest notice dates for each option and verify the delivery method required.",
+          "If an option rent formula references market rate, define process and tie-breakers now rather than later.",
+          "Confirm in writing whether options transfer with the business sale and assignment or require a separate approval."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Use, hours, exclusives and radius restrictions",
+        "id": "section-6"
+      },
+      {
+        "type": "p",
+        "text": "Answer whether your concept fits by testing the permitted use, any exclusive-use protection or carve-outs, minimum hours or continuous-operation covenants, live entertainment restrictions, and radius non-competes that might limit expansion."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Map the exact use clause to your menu, alcohol service, entertainment, and delivery plans.",
+          "Search the center or block for other exclusives that could block your concept, and confirm what the landlord has actually enforced.",
+          "If you need changes, negotiate a written use expansion and any exclusive before landlord consent is issued."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Maintenance, HVAC, hood and capital items",
+        "id": "section-7"
+      },
+      {
+        "type": "p",
+        "text": "Answer who pays for what by reading maintenance and replacement language for HVAC, hood, fire suppression, grease interceptor, sewer laterals, and roof/structure. Tie findings to inspections and, if needed, an escrow holdback or landlord work letter."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Request the last two years of HVAC, hood, and fire system service reports.",
+          "If the tenant is responsible for replacement, get contractor opinions on remaining life and cost ranges.",
+          "If replacement seems likely, negotiate rent credit, abatement, or a holdback to cover the work."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Align lease timing with health and ABC approvals",
+        "id": "section-8"
+      },
+      {
+        "type": "p",
+        "text": "In Los Angeles County, a restaurant buyer should plan for a new public health permit in the new owner’s name and a formal ABC license transfer, then condition escrow and landlord timing accordingly."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Public Health. Confirm that a change of ownership requires a new public health permit and an inspection, and whether any remodel will trigger plan check before a permit is issued. Confirm the serving health authority for the specific address and whether it is LA County DPH-EH or an independent city program such as Pasadena or Long Beach.",
+          "ABC license. Confirm that ABC requires a transfer application signed by both seller and buyer, that filing does not itself transfer the license, and that ABC may deny or delay a transfer. Align your closing conditions with ABC approval and any protest or investigation steps."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "LA County DPH‑EH — Public Health Permit/License (Change of Ownership)",
+            "href": "https://admin.publichealth.lacounty.gov/eh/about/permit.htm"
+          },
+          {
+            "title": "Retail Food Inspection Guide for Permanent Food Facilities — Jurisdiction note and permit treatment",
+            "href": "https://admin.publichealth.lacounty.gov/eh/inspection/retail-food-inspection-guide.htm"
+          },
+          {
+            "title": "Construction Requirements for Retail Food Facilities — Plan check triggers including change of ownership with modifications",
+            "href": "https://admin.publichealth.lacounty.gov/eh/inspection/construction-requirements-retail-food-facilities.htm"
+          },
+          {
+            "title": "LA County DPH‑EH — District Offices (jurisdiction exceptions for Long Beach, Pasadena, Vernon)",
+            "href": "https://publichealth.lacounty.gov/eh/about/district-offices.htm"
+          },
+          {
+            "title": "California ABC — Frequently Asked Questions (License Transfers)",
+            "href": "https://www.abc.ca.gov/licensing/frequently-asked-questions/"
+          },
+          {
+            "title": "California ABC — Transfer or Change a License",
+            "href": "https://www.abc.ca.gov/licensing/transfer-or-change-a-license/"
+          },
+          {
+            "title": "LA County Retail Food Inspection Guide (PDF)",
+            "href": "https://publichealth.lacounty.gov/EH/docs/inspection/retail-food-inspection-guide.pdf"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the single most important lease clause for a Los Angeles restaurant buyer to read first?",
+        "a": "The assignment and transfer clause is the first clause a Los Angeles restaurant buyer should read because it determines whether you can assume the lease and on what terms, including consent standards, recapture rights, rent resets, and guaranty requirements."
+      },
+      {
+        "q": "How do I tell if CPI rent increases are reasonable?",
+        "a": "You estimate future occupancy cost under the lease’s CPI formula by testing the index, the look-back month, any floor or cap, and whether increases compound; you then run sensitivity cases against your projected sales to see if the rent will still pencil."
+      },
+      {
+        "q": "If the seller already has a public health permit and an ABC license, can I just take them over?",
+        "a": "In Los Angeles County, the public health permit is issued to the operator and the new owner applies for a new permit on change of ownership, and the ABC license transfer requires a formal application signed by both parties and is not accomplished by filing alone. Confirm timing with the agencies and reflect both in escrow conditions."
+      },
+      {
+        "q": "My lease has options to renew. Do they automatically transfer to me?",
+        "a": "Options do not automatically transfer to a buyer because many options are personal to the original tenant; you should confirm in writing whether each option is assignable and, if not, negotiate a landlord acknowledgment that they will transfer with the assignment."
+      },
+      {
+        "q": "Should I sign a brand-new lease instead of taking an assignment?",
+        "a": "You should consider a new lease if the assignment terms are unacceptable, options do not transfer, or rent resets on assignment destroy economics; a new lease can clean up language and economics, but it may require more security or a longer term to justify landlord concessions."
+      }
+    ],
+    "commercialParent": {
+      "title": "Buyer Representation",
+      "to": "/buy-a-restaurant"
+    },
+    "related": [
+      {
+        "title": "Restaurant Buyer Due Diligence Checklist",
+        "to": "/help/buying-a-restaurant/restaurant-due-diligence-checklist"
+      },
+      {
+        "title": "Restaurant Lease Assignment Guide for Los Angeles Transactions",
+        "to": "/help/lease-assignments/restaurant-lease-assignment-guide"
+      },
+      {
+        "title": "ABC License Transfer Guide",
+        "to": "/help/alcohol-licensing/abc-license-transfer-guide"
+      },
+      {
+        "title": "What Financial Records To Review Before Buying a Los Angeles Restaurant",
+        "to": "/blog/what-financial-records-to-review-before-buying-a-los-angeles-restaurant"
+      },
+      {
+        "title": "What Happens to the Restaurant Health Permit When Ownership Changes in Los Angeles County?",
+        "to": "/blog/what-happens-to-the-restaurant-health-permit-when-ownership-changes-in-los-angeles-county"
+      }
+    ],
+    "automationSlot": "2026-12-07"
+  },
+  {
     "slug": "asset-sale-vs-business-sale-los-angeles-restaurants",
     "title": "Restaurant Asset Sale vs. Business Sale in Los Angeles: What Buyers Should Know",
     "seoTitle": "Restaurant Asset Sale vs. Business Sale in Los Angeles: Buyer’s Guide",
