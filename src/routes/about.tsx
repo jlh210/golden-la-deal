@@ -116,12 +116,6 @@ function AboutPage() {
                 <li>Equipment that’s leased, not owned.</li>
               </ul>
             </div>
-            <p>
-              From that point on, Richard and Roschard, owners of Penthouse Advisors INC., started
-              advising and helping under contract all the Restaurant, Food Market and Bar Owners
-              throughout Los Angeles County, upgrade to Health Department Code Compliance, Receive
-              fast Health Department Permit Issuance, Liquor license transfers and Licensing, fast.
-            </p>
           </div>
           <div className="space-y-6 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">
