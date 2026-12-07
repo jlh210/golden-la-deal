@@ -97,7 +97,7 @@ function AboutPage() {
             </p>
             <div>
               <p>
-                <strong className="italic">Example 3.</strong> Health Department Plan Check Red Flags and Hidden Disclosers popping up, now and then.
+                <strong className="italic">Example 3.</strong> Restaurant Kitchen Hidden Disclosers.
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
                 <li>Installation of new gas equipment to the cook line without a Building &amp; Safety Express Permit.</li>
