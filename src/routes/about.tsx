@@ -41,9 +41,9 @@ function AboutPage() {
           <p>
             Penthouse Advisors Inc is a California Corporation and Family Business created by Richard
             Stein, Roschard Paticchio-Stein and Rosanna Paticchio, focusing entirely throughout Los
-            Angeles County. As of 12.1.26 the Business Office is located in Santa Monica, CA. The
-            Entity &amp; mailing address was officially filed on June 29, 2021 and maintains an
-            active filing status.
+            Angeles County. As of 12.1.26 the Business Office relocated to Santa Monica, CA., and
+            maintains the same mailing address under the Entity officially filed on June 29, 2021
+            and maintains an active filing status.
           </p>
           <div className="space-y-4 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Bio &amp; TV Show Pitch:</h2>
