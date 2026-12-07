@@ -86,8 +86,9 @@ function AboutPage() {
               premises, painting and redecoration of the existing is allowed. The Tenant heard about
               Penthouse Advisors INC., and called Richard and Roschard for help. Penthouse Advisors
               INC., Services were retained followed by immediately setting up a Health Department
-              Plan-Check “Restaurant Remodel” followed by hand drafting Floor Plans (existing and proposed) for submission,
-              including all the required documentation. They had the Blueprints stamped, performed
+              Plan-Check “Restaurant Remodel” with hand drafted Floor Plans (existing and proposed)
+              for submission, including all required documentation. Penthouse Advisors INC., had
+              the Blueprints Stamped, performed
               a Pre-Health Department Inspection of the premises and upon their approval set up a
               “final” with the assigned inspector and received, Health Department Permit Issuance,
               fast. Open for Business, Done. Followed by negotiating with the Property Owner a
