@@ -219,9 +219,6 @@ function AboutPage() {
             <p className="text-sm italic text-muted-foreground">We don’t give legal advice.</p>
           </div>
           <div className="space-y-4 pt-6">
-            <h2 className="font-display text-[26px] font-bold italic leading-tight">
-              Examples of Restaurant Seller “Non Disclosure” red flags:
-            </h2>
             <ul className="list-disc space-y-2 pl-6 italic marker:text-primary">
               <li>Installing of new gas equipment under the Hood without Building &amp; Safety sign off</li>
               <li>Cooking with non-permitted Countertop Ventless Hoods</li>
