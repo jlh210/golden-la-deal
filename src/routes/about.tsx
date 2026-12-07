@@ -114,9 +114,11 @@ function AboutPage() {
               a deal was concluded with the Property Owner.
             </p>
             <p>
-              Due to the above 2 Stories, we than began our Journey currently helping all the
-              Restaurant, Food Market providers and Bar Owners through out Los Angeles County, out of
-              Business Jams, non compliant issues, permitting and Licensing situations.
+              Due to the above 2 Stories, we than began our Business Journey, currently helping all
+              Restaurant, Food Market providers and Bar Owners throughout Los Angeles County with
+              health department non compliant issues, permitting and Licensing situations, Business
+              Jams, Lease problems, Restaurant acquisitions and sales through our Privately Owned
+              Brokerage.
             </p>
             <div>
               <p>
