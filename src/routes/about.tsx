@@ -129,8 +129,8 @@ function AboutPage() {
             </p>
             <div>
               <p>
-                <strong className="italic">Example 3.</strong> We Look At Restaurant Kitchens For
-                Hidden Disclosers All Over the County.
+                <strong className="italic">Example 3.</strong> We Inspect Restaurant Kitchens For
+                Hidden Disclosers.
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
                 <li>Installation of new gas equipment to the cook-line without a Building &amp; Safety Express Permit.</li>
@@ -141,7 +141,7 @@ function AboutPage() {
                 <li>Unpermitted construction.</li>
                 <li>Non-existent or expired (CUB) Conditional Use Beverage Permit while serving alcohol.</li>
                 <li>Conditions that block Buyers concepts.</li>
-                <li>Grandfather-protection traps. Example: Change of floor plan voids the protection of maintaining currant non-code compliance.</li>
+                <li>Grandfather-protection traps. Example: Any Change of Floor Plans voids the protection to not maintain currant, code compliance.</li>
                 <li>Equipment that’s leased, not owned.</li>
               </ul>
               <div
