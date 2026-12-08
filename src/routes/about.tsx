@@ -76,8 +76,8 @@ function AboutPage() {
               <em>
                 Tenant has completed Tenants Due Diligence investigations prior to lease signing,
               </em>{" "}
-              which would ultimately force the Tenant to upgrade the Property and Rental value at
-              the Tenants expense. (As fraud was now detected).
+              which would ultimately force the Tenant to reactivate the CUB at the Tenants expense
+              thus upgrading the Property and Rental value. (As fraud was now detected).
             </p>
             <p>
               In any event, we took the job. Penthouse Advisors INC., services were quickly retained.
