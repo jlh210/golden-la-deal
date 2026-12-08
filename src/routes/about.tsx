@@ -99,7 +99,7 @@ function AboutPage() {
               Key Money amount of $65k to the Property Owner. The Real Estate Agent set up lease
               signing with deposits, distributed keys for COP (change of possession) and received
               their commission from the Property Owner. After remodeling gas equipment under the
-              cook line, moving walls, and bringing the premises into broom clean condition, the
+              Hood (cook line), moving walls, and bringing the premises into broom clean condition, the
               New Tenant then called the Health Department for permit issuance, only to find that
               Health Department Plan-Check should have been contacted first, prior to the
               commencement of any remodeling to the Restaurant (the premises). The new tenant was
@@ -117,7 +117,8 @@ function AboutPage() {
               way of a “rent abatement exchange” whereby the monthly rent, times however many free
               rental months equals the “Key Money” paid-out. Under the provision, “Key Money”
               charged to New Tenants for Vacant, Second Generation Restaurants, cannot be a
-              condition to the Lease, a deal was concluded with the Property Owner.
+              condition to the Lease, (lease signing) a deal was concluded with the Property Owner,
+              Done.
             </p>
             <p>
               Due to the above 2 Stories, we than began our Business Journey, currently helping all
