@@ -52,7 +52,7 @@ function AboutPage() {
               Penthouse Advisors INC., and called Richard and Roschard for help. As his story went,
               this Bar Owner lost his bar due to a property sale and was left holding a Type 48 bar
               liquor license valued at approximately $175,000 (at the time). He later found in
-              Studio City, a “For Lease” sign hanging on the wall of a “Dive Bar”, of which he knew
+              San Fernando Valley a “For Lease” sign hanging on the wall of a “Dive Bar”, of which he knew
               was a fixture in the community, operating over 40 years and closed for business due to
               the Covid shutdown. The Real-Estate Agent representing the Property Owner took the
               call and quickly set up tenant approvals and lease signing with deposits and keys for
