@@ -47,78 +47,138 @@ function AboutPage() {
           </p>
           <div className="space-y-4 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
-            <p>
-              Our purpose and direction became clearly relevant the day a Bar Owner heard about
-              Penthouse Advisors INC., and called Richard and Roschard for help. As his story went,
-              this Bar Owner lost his bar due to a property sale and was left holding a Type 48 bar
-              liquor license valued at approximately $175,000 (at the time). He later found in
-              San Fernando Valley a “For Lease” sign hanging on the wall of a “Dive Bar”, of which he knew
-              was a fixture in the community, operating over 40 years and closed for business due to
-              the Covid shutdown. The Real-Estate Agent representing the Property Owner took the
-              call and quickly set up tenant approvals and lease signing with deposits and keys for
-              COP (change of possession). The new Bar Owner started remodeling the premises as fast
-              as possible, when finished he called the State, ABC (alcohol beverage control) office
-              to transfer his existing Type 48 bar liquor license onto the newly renovated premises,
-              only to find the CUB (Conditional Use Beverage) Permit had expired, due to the Bar
-              having been closed for over a 12 month period. This is a Los Angeles County
-              requirement that works in conjunction with the State for quality control purposes.
-              The Bar Owner was then additionally told that reactivation of such a CUB (Conditional
-              Use Beverage) Permit, could take up to 8-12 months with a cost over approximately
-              $85,000.
+            <p className="space-y-2">
+              <span className="block">
+                Our purpose and direction became clearly relevant the day a Bar Owner heard about
+                Penthouse Advisors INC., and called Richard and Roschard for help.
+              </span>
+              <span className="block">
+                As his story went, this Bar Owner lost his bar due to a property sale and was left
+                holding a Type 48 bar liquor license valued at approximately $175,000 (at the time).
+              </span>
+              <span className="block">
+                He later found in San Fernando Valley a “For Lease” sign hanging on the wall of a
+                “Dive Bar”, of which he knew was a fixture in the community, operating over 40 years
+                and closed for business due to the Covid shutdown.
+              </span>
+              <span className="block">
+                The Real-Estate Agent representing the Property Owner took the call and quickly set
+                up tenant approvals and lease signing with deposits and keys for COP (change of
+                possession).
+              </span>
+              <span className="block">
+                The new Bar Owner started remodeling the premises as fast as possible, when finished
+                he called the State, ABC (alcohol beverage control) office to transfer his existing
+                Type 48 bar liquor license onto the newly renovated premises, only to find the CUB
+                (Conditional Use Beverage) Permit had expired, due to the Bar having been closed for
+                over a 12 month period.
+              </span>
+              <span className="block">
+                This is a Los Angeles County requirement that works in conjunction with the State for
+                quality control purposes.
+              </span>
+              <span className="block">
+                The Bar Owner was then additionally told that reactivation of such a CUB (Conditional
+                Use Beverage) Permit, could take up to 8-12 months with a cost over approximately
+                $85,000.
+              </span>
             </p>
-            <p>
-              Richard and Roschard at this point became outraged. We understood from this point
-              forward that the new tenant (a previous Bar Owner) was obviously negligent. The
-              question for us now was, had the Real estate Agent and Property Owner been aware of
-              the expired CUB permit prior to setting up lease signing knowing the Tenant could not
-              open for Business, or were they in cahoots together to purposely not disclose the
-              expired permit under a clause in the lease stating,{" "}
-              <em>
-                Tenant has completed Tenants Due Diligence investigations prior to lease signing,
-              </em>{" "}
-              which would ultimately force the Tenant to reactivate the CUB at the Tenants expense
-              thus upgrading the Property and Rental value. (As fraud was now detected).
+            <p className="space-y-2">
+              <span className="block">Richard and Roschard at this point became outraged.</span>
+              <span className="block">
+                We understood from this point forward that the new tenant (a previous Bar Owner) was
+                obviously negligent.
+              </span>
+              <span className="block">
+                The question for us now was, had the Real estate Agent and Property Owner been aware
+                of the expired CUB permit prior to setting up lease signing knowing the Tenant could
+                not open for Business, or were they in cahoots together to purposely not disclose the
+                expired permit under a clause in the lease stating,{" "}
+                <em>
+                  Tenant has completed Tenants Due Diligence investigations prior to lease signing,
+                </em>{" "}
+                which would ultimately force the Tenant to reactivate the CUB at the Tenants expense
+                thus upgrading the Property and Rental value.
+              </span>
+              <span className="block">(As fraud was now detected).</span>
             </p>
-            <p>
-              In any event, we took the job. Penthouse Advisors INC., services were quickly retained.
-              We immediately ventured to the Los Angeles County, “Building and Safety” Plan Check
-              Supervisor. During our investigation, we picked up a letter signed by the then
-              Governor, stating any Restaurant, Food Market, and Bar closed over the 12 month
-              period, whereby a Health Department Permit and or CUB (Conditional Use Beverage)
-              Permit had expired due to the Covid Shut down, that License or Permit in question is
-              to be reactivated by this Letter. Penthouse Advisors INC., sent a copy of that Letter
-              to the correct State “ABC” office and had the Type 48 Liquor License transferred into
-              the new Bar location allowing for the new tenant to finally and quickly open for
-              business.
+            <p className="space-y-2">
+              <span className="block">In any event, we took the job.</span>
+              <span className="block">Penthouse Advisors INC., services were quickly retained.</span>
+              <span className="block">
+                We immediately ventured to the Los Angeles County, “Building and Safety” Plan Check
+                Supervisor.
+              </span>
+              <span className="block">
+                During our investigation, we picked up a letter signed by the then Governor, stating
+                any Restaurant, Food Market, and Bar closed over the 12 month period, whereby a
+                Health Department Permit and or CUB (Conditional Use Beverage) Permit had expired due
+                to the Covid Shut down, that License or Permit in question is to be reactivated by
+                this Letter.
+              </span>
+              <span className="block">
+                Penthouse Advisors INC., sent a copy of that Letter to the correct State “ABC” office
+                and had the Type 48 Liquor License transferred into the new Bar location allowing for
+                the new tenant to finally and quickly open for business.
+              </span>
             </p>
-            <p>
-              <strong className="italic">Example 2.</strong> A new tenant was instructed by the
-              Property Owner’s Real Estate Agent to pay “Key Money” for the existing left behind
-              Restaurant Furniture, Fixtures, and Equipment, (FF&amp;E) to lease a fully equipped,
-              second generation, vacant Restaurant in Los Angeles County. The New Tenant paid the
-              Key Money amount of $65k to the Property Owner. The Real Estate Agent set up lease
-              signing with deposits, distributed keys for COP (change of possession) and received
-              their commission from the Property Owner. After remodeling gas equipment under the
-              Hood (cook line), moving walls, and bringing the premises into broom clean condition, the
-              New Tenant then called the Health Department for permit issuance, only to find that
-              Health Department Plan-Check should have been contacted first, prior to the
-              commencement of any remodeling to the Restaurant (the premises). The new tenant was
-              informed that painting and redecorating the existing is only allowed. The tenant heard
-              about Penthouse Advisors INC., and called Richard and Roschard for help. Penthouse
-              Advisors INC., services were retained followed by immediately setting up a Health
-              Department Plan-Check “Restaurant Remodel” with the submission of our hand drafted
-              floor plans (existing and proposed), including all required documentation and
-              payments made to Plan Check for a 10 day review. Penthouse Advisors INC., then had the
-              Blueprints Stamped, performed a Pre-Health Department code compliant inspection of the
-              premises. Upon our approval we set up a “final inspection” with the assigned inspector
-              and received Health Department Permit Issuance, allowing the new tenant to open for
-              business. <strong>Now, the Key Money Trick to be corrected.</strong> We set up
-              negotiations with the Property Owner to reimburse the New Tenant for Key Money paid by
-              way of a “rent abatement exchange” whereby the monthly rent, times however many free
-              rental months equals the “Key Money” paid-out. Under the provision, “Key Money”
-              charged to New Tenants for Vacant, Second Generation Restaurants, cannot be a
-              condition to the Lease, (lease signing) a deal was concluded with the Property Owner,
-              Done.
+            <p className="space-y-2">
+              <span className="block">
+                <strong className="italic">Example 2.</strong> A new tenant was instructed by the
+                Property Owner’s Real Estate Agent to pay “Key Money” for the existing left behind
+                Restaurant Furniture, Fixtures, and Equipment, (FF&amp;E) to lease a fully equipped,
+                second generation, vacant Restaurant in Los Angeles County.
+              </span>
+              <span className="block">
+                The New Tenant paid the Key Money amount of $65k to the Property Owner.
+              </span>
+              <span className="block">
+                The Real Estate Agent set up lease signing with deposits, distributed keys for COP
+                (change of possession) and received their commission from the Property Owner.
+              </span>
+              <span className="block">
+                After remodeling gas equipment under the Hood (cook line), moving walls, and bringing
+                the premises into broom clean condition, the New Tenant then called the Health
+                Department for permit issuance, only to find that Health Department Plan-Check should
+                have been contacted first, prior to the commencement of any remodeling to the
+                Restaurant (the premises).
+              </span>
+              <span className="block">
+                The new tenant was informed that painting and redecorating the existing is only
+                allowed.
+              </span>
+              <span className="block">
+                The tenant heard about Penthouse Advisors INC., and called Richard and Roschard for
+                help.
+              </span>
+              <span className="block">
+                Penthouse Advisors INC., services were retained followed by immediately setting up a
+                Health Department Plan-Check “Restaurant Remodel” with the submission of our hand
+                drafted floor plans (existing and proposed), including all required documentation and
+                payments made to Plan Check for a 10 day review.
+              </span>
+              <span className="block">
+                Penthouse Advisors INC., then had the Blueprints Stamped, performed a Pre-Health
+                Department code compliant inspection of the premises.
+              </span>
+              <span className="block">
+                Upon our approval we set up a “final inspection” with the assigned inspector and
+                received Health Department Permit Issuance, allowing the new tenant to open for
+                business.
+              </span>
+              <span className="block">
+                <strong>Now, the Key Money Trick to be corrected.</strong>
+              </span>
+              <span className="block">
+                We set up negotiations with the Property Owner to reimburse the New Tenant for Key
+                Money paid by way of a “rent abatement exchange” whereby the monthly rent, times
+                however many free rental months equals the “Key Money” paid-out.
+              </span>
+              <span className="block">
+                Under the provision, “Key Money” charged to New Tenants for Vacant, Second Generation
+                Restaurants, cannot be a condition to the Lease, (lease signing) a deal was concluded
+                with the Property Owner, Done.
+              </span>
             </p>
             <p>
               Due to the above 2 Stories, we than began our Business Journey, currently helping all
