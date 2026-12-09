@@ -156,6 +156,52 @@ export const listings: Listing[] = [
     ],
     images: [santaMonica1, coffeeShopAssetSale1, santaMonica2, coffeeCafeRestaurantCombined1],
   },
+  {
+    id: "R-008",
+    slug: "open-mediterranean-restaurant-asset-sale",
+    type: "Asset Sale",
+    title: "Open Mediterranean Restaurant Asset Sale",
+    location: "Glendale, CA — near Glendale Community College",
+    priceNote: "Asset Sale · Pricing available on request",
+    leaseType: "Restaurant · Fully equipped",
+    badge: "Asset Sale",
+    description:
+      "Imagine stepping into an Open Mediterranean restaurant that is already set up and ready for your vision. This asset sale gives you a fully equipped space built for serious cooking, along with the tools to start serving guests quickly.",
+    longDescription: [
+      "Imagine stepping into an Open Mediterranean restaurant that is already set up and ready for your vision. This asset sale gives you a fully equipped space built for serious cooking, along with the tools to start serving guests quickly.",
+      "The restaurant has served the Glendale Community College community as well as local residents. That mix of students, staff, and neighbors points to a setting with steady foot traffic and a welcoming local feel.",
+      "If you’re a chef, an experienced restaurateur, or a first-time owner ready to open your own place, this is a chance to skip much of the costly and time-consuming build-out. A solid kitchen setup and a unique bread-baking feature can help you stand out from day one.",
+      "Contact us to take a closer look.",
+    ],
+    sections: [
+      {
+        heading: "Kitchen & Equipment",
+        body: "A fully equipped space built for serious cooking, with the tools to start serving guests quickly.",
+        bullets: [
+          "A tandoori oven, used to prepare fresh bread in-house. Bread made on site is a real point of pride in Mediterranean cuisine, and it gives you a signature item guests can see and smell.",
+          "A full cook line under a 12-foot hood. You’ll have the space and layout to run a busy kitchen with confidence.",
+          "Equipment that supports a complete restaurant operation, so you can focus on your menu and your guests.",
+        ],
+      },
+      {
+        heading: "Deal Structure",
+        body: "This is an asset sale. You are acquiring the restaurant’s equipment and related assets, not an operating business.",
+        bullets: [
+          "This is an asset sale. You are acquiring the restaurant’s equipment and related assets, not an operating business.",
+          "You’ll have the freedom to shape the concept, menu, and brand in your own way, whether you stay with Mediterranean cuisine or put your own spin on it without competing with the neighboring restaurants.",
+          "Details on the specific equipment list, lease terms, and pricing details are best discussed directly with the Penthouse Advisors INC. Business Agent, so you can see exactly what fits your plans.",
+        ],
+      },
+    ],
+    features: [
+      "Asset Sale",
+      "Tandoori oven for fresh in-house bread",
+      "Full cook line under a 12-foot hood",
+      "Fully equipped for a complete restaurant operation",
+      "Serves Glendale Community College and local residents",
+      "Freedom to shape your own concept, menu, and brand",
+    ],
+  },
 ];
 
 export function getListingBySlug(slug: string): Listing | undefined {
