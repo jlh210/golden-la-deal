@@ -9,6 +9,7 @@ import coffeeCafeRestaurantCombined1 from "@/assets/coffee-cafe-restaurant-combi
 import glendaleMediterranean1 from "@/assets/glendale-mediterranean-1.jpeg";
 import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
+import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 
 export type SaleType =
   | "Business Sale"
@@ -240,7 +241,7 @@ export const listings: Listing[] = [
       "2 years remaining on lease plus (2) 5 year options",
       "Serves Glendale Community College and local residents",
     ],
-    images: [glendaleMediterranean1, glendaleMediterranean2, glendaleMediterranean3],
+    images: [glendaleMediterranean1, glendaleMediterranean2, glendaleMediterranean3, glendaleMediterranean4],
   },
 ];
 
