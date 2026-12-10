@@ -123,16 +123,18 @@ async function sendSlack(lead: LeadAlert): Promise<string> {
   return "slack sent";
 }
 
-// Booking-link email to the lead. Sent only for the homepage quick intake:
+// Booking-link email to the lead. Sent only for the quick intake card (the
+// homepage hero and service page heroes, whose source contains "quick intake"):
 // leads from the full contact form are shown the Calendly scheduler on the
 // page straight away, so they do not need the link by email.
-export const QUICK_INTAKE_SOURCE = "Homepage quick intake";
+const QUICK_INTAKE_MARKER = "quick intake";
 const CALENDLY_URL = "https://calendly.com/penthouseadvisors/30min";
 const REPLY_TO = "penthouseadvisors@gmail.com";
 const SENDER_NAME = "Penthouse Advisors";
 
 async function sendLeadConfirmation(lead: LeadAlert): Promise<string> {
-  if (lead.source !== QUICK_INTAKE_SOURCE) return "confirmation skipped (not quick intake)";
+  if (!lead.source.toLowerCase().includes(QUICK_INTAKE_MARKER))
+    return "confirmation skipped (not quick intake)";
   const e = env();
   if (!e.RESEND_API_KEY) return "confirmation skipped (not configured)";
   // The lead sees "Penthouse Advisors" as the sender. Unless a dedicated

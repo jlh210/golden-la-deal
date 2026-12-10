@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { useServerFn } from "@tanstack/react-start";
 import { submitLead } from "@/lib/leads.functions";
@@ -46,9 +46,18 @@ const CHOICES = [
 
 type Choice = (typeof CHOICES)[number];
 
-export function HomeIntake() {
-  const [step, setStep] = useState<1 | 2 | 3>(1);
-  const [choice, setChoice] = useState<Choice | null>(null);
+export function HomeIntake({
+  source = "Homepage quick intake",
+  preset,
+}: {
+  /** Written to the sheet's Source column. Must contain "quick intake". */
+  source?: string;
+  /** Start on the details step with this topic already chosen. */
+  preset?: Choice;
+} = {}) {
+  const [step, setStep] = useState<1 | 2 | 3>(preset ? 2 : 1);
+  const [choice, setChoice] = useState<Choice | null>(preset ?? null);
+  const fieldId = useId();
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
@@ -127,7 +136,7 @@ export function HomeIntake() {
     try {
       const response = await send({
         data: {
-          source: "Homepage quick intake",
+          source,
           serviceNeeded: choice.value,
           turnstileToken: turnstileToken ?? undefined,
           fields: {
@@ -212,10 +221,10 @@ export function HomeIntake() {
             style={{ clip: "rect(0,0,0,0)" }}
             aria-hidden="true"
           >
-            <label htmlFor="ph-website">Leave this field blank</label>
+            <label htmlFor={`${fieldId}-website`}>Leave this field blank</label>
             <input
               type="text"
-              id="ph-website"
+              id={`${fieldId}-website`}
               name="website"
               tabIndex={-1}
               autoComplete="off"
