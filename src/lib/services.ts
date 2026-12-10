@@ -153,5 +153,6 @@ export const serviceTopics = [
   "House/condo servicing",
   "Blueprint / plan check",
   "Red tag / emergency rescue",
+  "Restaurant advisory",
   "Something else",
 ];
