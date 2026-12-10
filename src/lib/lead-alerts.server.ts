@@ -8,7 +8,8 @@
 //   Email (Resend): RESEND_API_KEY, LEAD_ALERT_FROM (e.g. "Penthouse Leads <leads@penthouseadvisors.com>",
 //                   domain must be verified in Resend), optional LEAD_ALERT_TO (comma-separated).
 //                   Optional LEAD_CONFIRMATION_FROM: sender for the booking-link email that goes
-//                   to the lead (homepage quick intake only). Defaults to LEAD_ALERT_FROM.
+//                   to the lead (homepage quick intake only). Defaults to the LEAD_ALERT_FROM address,
+//                   shown as "Penthouse Advisors".
 //   Slack:          SLACK_BOT_TOKEN (xoxb-…, same bot as the website-update workflow).
 //                   Optional SLACK_LEAD_CHANNEL_ID; defaults to the website-editor channel.
 
@@ -128,12 +129,17 @@ async function sendSlack(lead: LeadAlert): Promise<string> {
 export const QUICK_INTAKE_SOURCE = "Homepage quick intake";
 const CALENDLY_URL = "https://calendly.com/penthouseadvisors/30min";
 const REPLY_TO = "penthouseadvisors@gmail.com";
+const SENDER_NAME = "Penthouse Advisors";
 
 async function sendLeadConfirmation(lead: LeadAlert): Promise<string> {
   if (lead.source !== QUICK_INTAKE_SOURCE) return "confirmation skipped (not quick intake)";
   const e = env();
-  const from = e.LEAD_CONFIRMATION_FROM || e.LEAD_ALERT_FROM;
-  if (!e.RESEND_API_KEY || !from) return "confirmation skipped (not configured)";
+  if (!e.RESEND_API_KEY) return "confirmation skipped (not configured)";
+  // The lead sees "Penthouse Advisors" as the sender. Unless a dedicated
+  // sender is configured, reuse the verified alert address under that name.
+  const alertAddress = e.LEAD_ALERT_FROM?.match(/<([^>]+)>/)?.[1] ?? e.LEAD_ALERT_FROM?.trim();
+  const from = e.LEAD_CONFIRMATION_FROM || (alertAddress ? `${SENDER_NAME} <${alertAddress}>` : "");
+  if (!from) return "confirmation skipped (not configured)";
 
   const firstName = lead.name.trim().split(/\s+/)[0] || "there";
   const bookingUrl = `${CALENDLY_URL}?name=${encodeURIComponent(lead.name)}&email=${encodeURIComponent(lead.email)}`;
