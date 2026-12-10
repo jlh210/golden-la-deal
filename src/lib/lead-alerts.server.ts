@@ -139,27 +139,21 @@ async function sendLeadConfirmation(lead: LeadAlert): Promise<string> {
   const bookingUrl = `${CALENDLY_URL}?name=${encodeURIComponent(lead.name)}&email=${encodeURIComponent(lead.email)}`;
   const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#1d2420">
 <p>Hi ${escapeHtml(firstName)},</p>
-<p>Thank you for contacting Penthouse Advisors. We received your inquiry and will call you the same day.</p>
-<p>If you would like real answers sooner, you can book a 30-minute, $35 mobile-to-mobile consultation here:</p>
-<p><a href="${bookingUrl}" style="display:inline-block;background:#d3ad5c;color:#1d2420;padding:12px 18px;border-radius:4px;font-weight:bold;text-decoration:none">Book a 30-minute consultation, $35</a></p>
-<p>Scheduling does not confirm payment. Follow the payment instructions provided by Penthouse Advisors.</p>
-<p>Call or text: 310-663-3521<br>8:00am – 7:00pm, Mon–Sun</p>
-<p>Thank you,<br>Richard Stein COO · Roschard Paticchio-Stein CEO<br>Penthouse Advisors Inc.</p></div>`;
+<p>Thanks for reaching out. Here is the link to schedule a 1:1 consultation with a restaurant advisory expert.</p>
+<p><a href="${bookingUrl}" style="display:inline-block;background:#d3ad5c;color:#1d2420;padding:12px 18px;border-radius:4px;font-weight:bold;text-decoration:none">Schedule your 1:1 consultation</a></p>
+<p>Please respond to this email with any further details about your inquiry.</p>
+<p>Thank you,<br>Richard Stein<br>COO, Penthouse Advisors Inc.</p></div>`;
   const text = `Hi ${firstName},
 
-Thank you for contacting Penthouse Advisors. We received your inquiry and will call you the same day.
+Thanks for reaching out. Here is the link to schedule a 1:1 consultation with a restaurant advisory expert.
 
-If you would like real answers sooner, you can book a 30-minute, $35 mobile-to-mobile consultation here:
 ${bookingUrl}
 
-Scheduling does not confirm payment. Follow the payment instructions provided by Penthouse Advisors.
-
-Call or text: 310-663-3521
-8:00am – 7:00pm, Mon–Sun
+Please respond to this email with any further details about your inquiry.
 
 Thank you,
-Richard Stein COO · Roschard Paticchio-Stein CEO
-Penthouse Advisors Inc.`;
+Richard Stein
+COO, Penthouse Advisors Inc.`;
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
@@ -168,7 +162,7 @@ Penthouse Advisors Inc.`;
       from,
       to: [lead.email],
       reply_to: REPLY_TO,
-      subject: "Your booking link for a 30-minute consultation with Penthouse Advisors",
+      subject: "Restaurant Advisory 1:1 Booking Link with Penthouse Advisors",
       html,
       text,
     }),
