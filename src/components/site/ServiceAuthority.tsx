@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { CONSULTATION_LABEL } from "@/lib/consultation";
 import { HeadingCTA } from "@/components/site/HeadingCTA";
+import { ServiceHeroAside, useServiceHero } from "@/components/site/ServiceHeroAside";
 
 export interface ServiceAuthorityContent {
   title: string;
@@ -25,28 +26,32 @@ export function ServiceAuthorityHero({
       {CONSULTATION_LABEL}
     </Link>
   );
+  const hero = useServiceHero();
   return (
     <section className="pa-service-hero">
-      <div className="pa-shell">
-        <nav aria-label="Breadcrumb" className="pa-service-breadcrumb">
-          <Link to="/">Home</Link>
-          <span aria-hidden="true">/</span>
-          <Link to="/services">Services</Link>
-        </nav>
-        <p className="pa-kicker">Penthouse Advisors · Los Angeles County</p>
-        <h1>{content.title}</h1>
-        <HeadingCTA />
-        {content.answer && <p className="pa-service-answer">{content.answer}</p>}
-        {secondaryAction ? (
-          <div className="pa-hero-actions pa-service-hero-actions">
-            {consultationButton}
-            <Link to={secondaryAction.to} className="pa-button pa-button-outline">
-              {secondaryAction.label}
-            </Link>
-          </div>
-        ) : (
-          consultationButton
-        )}
+      <div className={`pa-shell${hero ? " ph-svc-grid" : ""}`}>
+        <div>
+          <nav aria-label="Breadcrumb" className="pa-service-breadcrumb">
+            <Link to="/">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link to="/services">Services</Link>
+          </nav>
+          <p className="pa-kicker">Penthouse Advisors · Los Angeles County</p>
+          <h1>{content.title}</h1>
+          <HeadingCTA />
+          {content.answer && <p className="pa-service-answer">{content.answer}</p>}
+          {secondaryAction ? (
+            <div className="pa-hero-actions pa-service-hero-actions">
+              {consultationButton}
+              <Link to={secondaryAction.to} className="pa-button pa-button-outline">
+                {secondaryAction.label}
+              </Link>
+            </div>
+          ) : (
+            consultationButton
+          )}
+        </div>
+        {hero && <ServiceHeroAside hero={hero} />}
       </div>
     </section>
   );

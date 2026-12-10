@@ -213,6 +213,7 @@ function CommercialPropertyManagementPage() {
       <section className="container-x py-12 md:py-16 border-t border-border">
         <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr]">
           <LeadForm
+            anchorId="lead-form"
             serviceNeeded="Commercial property management"
             title="Get a Management Quote"
             subtitle="Tell us about your property and we'll respond with a fee proposal and next steps."

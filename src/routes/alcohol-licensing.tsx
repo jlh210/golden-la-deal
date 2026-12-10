@@ -253,7 +253,7 @@ function LicensingPage() {
                 <div className="text-xs text-muted-foreground mt-0.5">{r.type}</div>
               </div>
               <span
-                className={`shrink-0 rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
+                className={`max-w-full rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
               >
                 {r.status}
               </span>

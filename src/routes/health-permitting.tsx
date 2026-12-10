@@ -292,7 +292,7 @@ function PermittingPage() {
             {recentPermits.map((r, i) => (
               <div
                 key={i}
-                className={`flex items-center justify-between rounded-lg border p-4 ${
+                className={`flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-lg border p-4 ${
                   /pending/i.test(r.status)
                     ? "border-green-500/30 bg-green-500/10"
                     : "border-gray-500/30 bg-gray-500/10"
@@ -300,7 +300,7 @@ function PermittingPage() {
               >
                 <div className="font-semibold text-sm">{r.addr}</div>
                 <span
-                  className={`shrink-0 rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
+                  className={`max-w-full rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
                 >
                   {r.status}
                 </span>

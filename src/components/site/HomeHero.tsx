@@ -3,10 +3,11 @@ import { HomeIntake } from "./HomeIntake";
 
 /**
  * Layered Los Angeles skyline hero. On wide screens the stage pins briefly
- * while the three skyline layers move at different speeds and a restaurant
- * dining room fades in. Scroll progress is written to the --p custom property
- * (0 to 1) so the motion costs no React re-renders. Small screens and visitors
- * who prefer reduced motion get the static first frame.
+ * while the three skyline layers push in at different rates and a restaurant
+ * dining room fades in. The layers are styled directly from a scroll handler,
+ * eased frame to frame, so the motion costs no React re-renders and no style
+ * recalculation of the form. Small screens and visitors who prefer reduced
+ * motion get the static first frame.
  */
 export function HomeHero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -14,79 +15,98 @@ export function HomeHero() {
   useEffect(() => {
     const el = sectionRef.current;
     if (!el) return;
-    const wide = window.matchMedia("(min-width: 1024px)");
-    // Pin only where the whole intake card fits inside the pinned stage.
-    const tall = window.matchMedia("(min-height: 880px)");
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let frame = 0;
-    let active = false;
+    const fit = el.querySelector<HTMLElement>(".ph-hero-fit");
+    const sky = el.querySelector<HTMLElement>(".ph-layer-sky");
+    const far = el.querySelector<HTMLElement>(".ph-layer-far");
+    const fg = el.querySelector<HTMLElement>(".ph-layer-fg");
+    const dining = el.querySelector<HTMLElement>(".ph-hero-dining");
+    if (!fit || !sky || !far || !fg || !dining) return;
 
-    function update() {
+    const wide = window.matchMedia("(min-width: 1024px)");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    // Below this the card would have to shrink too far to fit the pinned stage.
+    const MIN_FIT = 0.74;
+    let frame = 0;
+    let pinned = false;
+    let top = 0;
+    let target = 0;
+    let shown = 0;
+
+    // Layers only scale, from their bottom edge, so no gap can open under them.
+    function paint(p: number) {
+      sky!.style.transform = `scale(${(1 + p * 0.03).toFixed(4)})`;
+      far!.style.transform = `scale(${(1 + p * 0.09).toFixed(4)})`;
+      fg!.style.transform = `scale(${(1 + p * 0.24).toFixed(4)})`;
+      dining!.style.opacity = Math.min(1, Math.max(0, (p - 0.35) / 0.45)).toFixed(3);
+      const second = p > 0.62 ? "true" : "false";
+      if (el!.dataset.second !== second) el!.dataset.second = second;
+    }
+    // Ease toward the scroll position so wheel steps do not make the layers jump.
+    function tick() {
       frame = 0;
-      if (!el) return;
-      const rect = el.getBoundingClientRect();
-      const top = parseFloat(el.style.getPropertyValue("--ph-top")) || 0;
-      // Pinned: progress across the extra scroll. Not pinned: progress as the
-      // hero scrolls out from under the header.
-      const travel =
-        el.dataset.pin === "true" ? rect.height - (window.innerHeight - top) : rect.height * 0.85;
-      const p = travel > 0 ? Math.min(1, Math.max(0, (top - rect.top) / travel)) : 0;
-      el.style.setProperty("--p", p.toFixed(4));
-      const second = p > 0.5 ? "true" : "false";
-      if (el.dataset.second !== second) el.dataset.second = second;
-    }
-    // The stage pins just below the sticky site header.
-    function measure() {
-      const header = document.querySelector<HTMLElement>(".pa-header");
-      el?.style.setProperty("--ph-top", `${header ? Math.round(header.offsetHeight) : 0}px`);
-    }
-    function syncPin() {
-      if (tall.matches) el?.setAttribute("data-pin", "true");
-      else el?.removeAttribute("data-pin");
-    }
-    function onResize() {
-      syncPin();
-      measure();
-      onScroll();
+      const diff = target - shown;
+      shown = Math.abs(diff) < 0.0015 ? target : shown + diff * 0.14;
+      paint(shown);
+      if (shown !== target) frame = window.requestAnimationFrame(tick);
     }
     function onScroll() {
-      if (!frame) frame = window.requestAnimationFrame(update);
+      const rect = el!.getBoundingClientRect();
+      const travel = rect.height - (window.innerHeight - top);
+      target = travel > 0 ? Math.min(1, Math.max(0, (top - rect.top) / travel)) : 0;
+      if (!frame) frame = window.requestAnimationFrame(tick);
     }
-    function start() {
-      if (active) return;
-      active = true;
-      el?.setAttribute("data-motion", "true");
-      syncPin();
-      measure();
-      window.addEventListener("scroll", onScroll, { passive: true });
-      window.addEventListener("resize", onResize);
-      update();
-    }
-    function stop() {
-      if (!active) return;
-      active = false;
+    function unpin() {
+      if (!pinned) return;
+      pinned = false;
       window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onResize);
       if (frame) window.cancelAnimationFrame(frame);
       frame = 0;
-      el?.removeAttribute("data-motion");
-      el?.removeAttribute("data-pin");
-      el?.style.removeProperty("--p");
-      el?.style.removeProperty("--ph-top");
-      if (el) el.dataset.second = "false";
+      target = 0;
+      shown = 0;
+      el!.removeAttribute("data-pin");
+      el!.style.removeProperty("--ph-top");
+      el!.style.removeProperty("--ph-fit");
+      el!.dataset.second = "false";
+      for (const node of [sky!, far!, fg!]) node.style.removeProperty("transform");
+      dining!.style.removeProperty("opacity");
     }
+    // Pin the stage under the sticky header and shrink the copy and card just
+    // enough to fit it. If they would not fit, leave the hero static.
     function sync() {
-      if (wide.matches && !reduced.matches) start();
-      else stop();
+      if (!wide.matches || reduced.matches) return unpin();
+      const header = document.querySelector<HTMLElement>(".pa-header");
+      top = header ? Math.round(header.offsetHeight) : 0;
+      // The card is centred in the stage. Before any scrolling the stage starts
+      // lower (below the announcement bar), so size for that position too.
+      const heroTop = el!.getBoundingClientRect().top + window.scrollY;
+      const room = Math.min(
+        window.innerHeight - top - 32,
+        window.innerHeight - 24 - 2 * heroTop + top,
+      );
+      const scale = Math.min(1, room / fit!.offsetHeight);
+      if (scale < MIN_FIT) return unpin();
+      el!.style.setProperty("--ph-top", `${top}px`);
+      el!.style.setProperty("--ph-fit", scale.toFixed(4));
+      if (!pinned) {
+        pinned = true;
+        el!.setAttribute("data-pin", "true");
+        window.addEventListener("scroll", onScroll, { passive: true });
+      }
+      onScroll();
     }
 
     sync();
+    const observer = new ResizeObserver(sync);
+    observer.observe(fit);
+    window.addEventListener("resize", sync);
     wide.addEventListener("change", sync);
     reduced.addEventListener("change", sync);
     return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", sync);
       wide.removeEventListener("change", sync);
       reduced.removeEventListener("change", sync);
-      stop();
+      unpin();
     };
   }, []);
 
@@ -129,26 +149,28 @@ export function HomeHero() {
         </div>
 
         <div className="pa-shell ph-hero-inner">
-          <div className="ph-hero-copy">
-            <p className="ph-hero-eyebrow">
-              “Full Service” Premier Restaurant Business Advisory Firm &amp; Brokerage
-            </p>
-            <h1 id="home-title" className="sr-only">
-              Restaurant Business Broker in Los Angeles, CA – Penthouse Advisors Inc.
-            </h1>
-            <div className="ph-hero-headlines" aria-hidden="false">
-              <p className="ph-hero-headline ph-hero-headline-a">
-                Starting a restaurant deal? <em>Tell us in two taps.</em>
+          <div className="ph-hero-fit">
+            <div className="ph-hero-copy">
+              <p className="ph-hero-eyebrow">
+                “Full Service” Premier Restaurant Business Advisory Firm &amp; Brokerage
               </p>
-              <p className="ph-hero-headline ph-hero-headline-b" aria-hidden="true">
-                Restaurants are <em>all we do.</em>
+              <h1 id="home-title" className="sr-only">
+                Restaurant Business Broker in Los Angeles, CA – Penthouse Advisors Inc.
+              </h1>
+              <div className="ph-hero-headlines" aria-hidden="false">
+                <p className="ph-hero-headline ph-hero-headline-a">
+                  Starting a restaurant deal? <em>Tell us in two taps.</em>
+                </p>
+                <p className="ph-hero-headline ph-hero-headline-b" aria-hidden="true">
+                  Restaurants are <em>all we do.</em>
+                </p>
+              </div>
+              <p className="ph-hero-sub">
+                Pick what you need. Leave your name, number and email. We take it from there.
               </p>
             </div>
-            <p className="ph-hero-sub">
-              Pick what you need. Leave your name, number and email. We take it from there.
-            </p>
+            <HomeIntake />
           </div>
-          <HomeIntake />
         </div>
       </div>
     </section>
