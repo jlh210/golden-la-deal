@@ -68,7 +68,7 @@ function ListingsPage() {
     <>
       <PageHero
         eyebrow="Live Opportunities"
-        title="Restaurants for sale in Los Angeles & selected business and lease opportunities."
+        title="Restaurants For Sale Los Angeles County"
         subtitle="Compare restaurant asset sales, selected businesses and spaces for lease across Los Angeles County. Review each listing’s asking price, equipment and location, then confirm availability with an advisor."
       />
 
