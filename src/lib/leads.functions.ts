@@ -306,7 +306,7 @@ export const submitLead = createServerFn({ method: "POST" })
 
     // Lead is saved; now alert the team. sendLeadAlert never throws, so an
     // alert problem can never break the form for the visitor.
-    await sendLeadAlert({
+    const { confirmationSent } = await sendLeadAlert({
       name: row[0],
       phone: row[1],
       email: row[2],
@@ -319,7 +319,7 @@ export const submitLead = createServerFn({ method: "POST" })
       notes: row[10],
     });
 
-    return { ok: true, bookingReference };
+    return { ok: true, bookingReference, confirmationSent };
   });
 
 const bookingSchema = z.object({

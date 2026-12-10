@@ -7,6 +7,9 @@
 // `penthouse` Worker, Settings → Variables and Secrets):
 //   Email (Resend): RESEND_API_KEY, LEAD_ALERT_FROM (e.g. "Penthouse Leads <leads@penthouseadvisors.com>",
 //                   domain must be verified in Resend), optional LEAD_ALERT_TO (comma-separated).
+//                   Optional LEAD_CONFIRMATION_FROM: sender for the booking-link email that goes
+//                   to the lead (homepage quick intake only). Defaults to the LEAD_ALERT_FROM address,
+//                   shown as "Penthouse Advisors".
 //   Slack:          SLACK_BOT_TOKEN (xoxb-…, same bot as the website-update workflow).
 //                   Optional SLACK_LEAD_CHANNEL_ID; defaults to the website-editor channel.
 
@@ -120,10 +123,75 @@ async function sendSlack(lead: LeadAlert): Promise<string> {
   return "slack sent";
 }
 
-export async function sendLeadAlert(lead: LeadAlert): Promise<void> {
-  const results = await Promise.allSettled([sendEmail(lead), sendSlack(lead)]);
+// Booking-link email to the lead. Sent only for the homepage quick intake:
+// leads from the full contact form are shown the Calendly scheduler on the
+// page straight away, so they do not need the link by email.
+export const QUICK_INTAKE_SOURCE = "Homepage quick intake";
+const CALENDLY_URL = "https://calendly.com/penthouseadvisors/30min";
+const REPLY_TO = "penthouseadvisors@gmail.com";
+const SENDER_NAME = "Penthouse Advisors";
+
+async function sendLeadConfirmation(lead: LeadAlert): Promise<string> {
+  if (lead.source !== QUICK_INTAKE_SOURCE) return "confirmation skipped (not quick intake)";
+  const e = env();
+  if (!e.RESEND_API_KEY) return "confirmation skipped (not configured)";
+  // The lead sees "Penthouse Advisors" as the sender. Unless a dedicated
+  // sender is configured, reuse the verified alert address under that name.
+  const alertAddress = e.LEAD_ALERT_FROM?.match(/<([^>]+)>/)?.[1] ?? e.LEAD_ALERT_FROM?.trim();
+  const from = e.LEAD_CONFIRMATION_FROM || (alertAddress ? `${SENDER_NAME} <${alertAddress}>` : "");
+  if (!from) return "confirmation skipped (not configured)";
+
+  const firstName = lead.name.trim().split(/\s+/)[0] || "there";
+  const bookingUrl = `${CALENDLY_URL}?name=${encodeURIComponent(lead.name)}&email=${encodeURIComponent(lead.email)}`;
+  const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#1d2420">
+<p>Hi ${escapeHtml(firstName)},</p>
+<p>Thanks for reaching out. Here is the link to schedule a 1:1 consultation with a restaurant advisory expert.</p>
+<p><a href="${bookingUrl}" style="display:inline-block;background:#d3ad5c;color:#1d2420;padding:12px 18px;border-radius:4px;font-weight:bold;text-decoration:none">Schedule your 1:1 consultation</a></p>
+<p>Please respond to this email with any further details about your inquiry.</p>
+<p>Thank you,<br>Richard Stein<br>COO, Penthouse Advisors Inc.</p></div>`;
+  const text = `Hi ${firstName},
+
+Thanks for reaching out. Here is the link to schedule a 1:1 consultation with a restaurant advisory expert.
+
+${bookingUrl}
+
+Please respond to this email with any further details about your inquiry.
+
+Thank you,
+Richard Stein
+COO, Penthouse Advisors Inc.`;
+
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${e.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from,
+      to: [lead.email],
+      reply_to: REPLY_TO,
+      subject: "Restaurant Advisory 1:1 Booking Link with Penthouse Advisors",
+      html,
+      text,
+    }),
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) throw new Error(`Resend confirmation ${res.status}`);
+  return "confirmation sent";
+}
+
+/** Never throws. Reports whether the booking-link email reached Resend. */
+export async function sendLeadAlert(lead: LeadAlert): Promise<{ confirmationSent: boolean }> {
+  const results = await Promise.allSettled([
+    sendEmail(lead),
+    sendSlack(lead),
+    sendLeadConfirmation(lead),
+  ]);
   for (const r of results) {
     if (r.status === "rejected") console.error("Lead alert failed:", String(r.reason));
-    else if (r.value.includes("skipped")) console.warn("Lead alert", r.value);
+    else if (r.value.includes("skipped (not configured)")) console.warn("Lead alert", r.value);
   }
+  const confirmation = results[2];
+  return {
+    confirmationSent:
+      confirmation.status === "fulfilled" && confirmation.value === "confirmation sent",
+  };
 }

@@ -55,6 +55,7 @@ export function HomeIntake() {
   const [website, setWebsite] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [emailed, setEmailed] = useState(false);
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
   const turnstileRef = useRef<HTMLDivElement>(null);
   const turnstileWidgetId = useRef<string | null>(null);
@@ -145,6 +146,7 @@ export function HomeIntake() {
         resetTurnstile();
         return;
       }
+      setEmailed("confirmationSent" in response && response.confirmationSent === true);
       setStep(3);
     } catch (err) {
       console.error(err);
@@ -288,6 +290,7 @@ export function HomeIntake() {
           <p className="ph-intake-confirm">
             We have your question about <strong>{choice.label.toLowerCase()}</strong> and will call{" "}
             {phone.trim()} the same day.
+            {emailed && <> We also emailed your booking link to {email.trim()}.</>}
           </p>
           <a className="ph-intake-book" href={bookingUrl} target="_blank" rel="noopener noreferrer">
             Book a 30-minute consultation, $35
