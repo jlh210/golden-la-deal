@@ -7,5 +7,10 @@
   ],
   "observability": {
     "enabled": true
+  },
+  // Non-secret settings live here so a deploy cannot wipe them. Variables added
+  // in the dashboard as plain "Variable" (not "Secret") are removed on deploy.
+  "vars": {
+    "LEAD_ALERT_FROM": "Penthouse Advisors <leads@penthouseadvisors.com>"
   }
 }
