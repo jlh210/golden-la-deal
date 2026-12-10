@@ -2557,17 +2557,17 @@ main .text-destructive {
   }
 }
 
-/* Service page heroes: photo with the quick intake card over it. */
+/* Service page heroes: photo with the lead form over it. */
 .ph-svc-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 40px;
+  gap: 32px;
   align-items: start;
 }
 .ph-svc-aside {
   position: relative;
-  scroll-margin-top: 120px;
-  padding: 150px 14px 14px;
+  scroll-margin-top: 110px;
+  padding: 120px 10px 10px;
   border-radius: 14px;
   overflow: hidden;
   background: #1d1610;
@@ -2585,25 +2585,49 @@ main .text-destructive {
   inset: 0;
   background: linear-gradient(180deg, rgba(20, 14, 9, 0.05) 0%, rgba(20, 14, 9, 0.62) 60%);
 }
-.ph-svc-aside .ph-intake {
+.ph-svc-form {
+  position: relative;
   z-index: 1;
-  max-width: none;
-  padding: 22px;
   text-align: left;
+}
+.ph-svc-form > div {
+  padding: 20px;
+  border-radius: 10px;
+}
+/* 16px fields stop iOS zooming the page when a field is tapped. */
+.ph-svc-form input,
+.ph-svc-form select,
+.ph-svc-form textarea {
+  font-size: 16px;
+}
+.ph-svc-form textarea {
+  min-height: 84px;
+}
+.ph-svc-aside-photo {
+  display: flex;
+  align-items: flex-end;
+  min-height: 240px;
+  padding: 16px;
+}
+.ph-svc-aside-link {
+  position: relative;
+  z-index: 1;
+  min-height: 44px;
 }
 .ph-svc-jump {
   position: fixed;
-  right: 18px;
-  bottom: 18px;
+  right: max(14px, env(safe-area-inset-right));
+  bottom: max(14px, env(safe-area-inset-bottom));
   z-index: 40;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 13px 18px;
+  min-height: 48px;
+  padding: 0 18px;
   border-radius: 999px;
   background: #d3ad5c;
   color: #1d2420;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
 }
@@ -2612,10 +2636,16 @@ main .text-destructive {
 }
 @media (min-width: 1024px) {
   .ph-svc-grid {
-    grid-template-columns: minmax(0, 1fr) 440px;
+    grid-template-columns: minmax(0, 1fr) 460px;
     gap: 56px;
   }
   .ph-svc-aside {
-    padding-top: 190px;
+    padding: 170px 14px 14px;
+  }
+  .ph-svc-form > div {
+    padding: 24px;
+  }
+  .ph-svc-aside-photo {
+    min-height: 420px;
   }
 }

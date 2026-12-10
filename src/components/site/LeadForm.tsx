@@ -47,7 +47,10 @@ export function LeadForm({
   messagePlaceholder = "A few details on your situation…",
   extraFields,
   note,
+  anchorId,
 }: {
+  /** Id for the form's outer box, so in-page links can jump to it. */
+  anchorId?: string;
   serviceNeeded?: string;
   title?: string;
   subtitle?: string;
@@ -257,7 +260,10 @@ export function LeadForm({
 
   if (stage === "booked") {
     return (
-      <div className="rounded-2xl border border-gold/40 bg-card p-10 text-center shadow-elegant animate-in fade-in slide-in-from-bottom-2 duration-500">
+      <div
+        id={anchorId}
+        className="scroll-mt-28 rounded-2xl border border-gold/40 bg-card p-10 text-center shadow-elegant animate-in fade-in slide-in-from-bottom-2 duration-500"
+      >
         <CheckCircle2 className="mx-auto h-12 w-12 text-gold" />
         <h2 className="mt-4 text-3xl font-display font-bold">
           Calendly Has Confirmed Your Appointment.
@@ -285,7 +291,10 @@ export function LeadForm({
   if (stage === "calendly" && submitted) {
     const prefillUrl = `${CALENDLY_URL}?hide_gdpr_banner=1&name=${encodeURIComponent(submitted.name)}&email=${encodeURIComponent(submitted.email)}&phone_number=${encodeURIComponent(submitted.phone)}`;
     return (
-      <div className="rounded-2xl border border-gold/40 bg-card p-7 md:p-10 shadow-elegant animate-in fade-in slide-in-from-bottom-2 duration-500">
+      <div
+        id={anchorId}
+        className="scroll-mt-28 rounded-2xl border border-gold/40 bg-card p-7 md:p-10 shadow-elegant animate-in fade-in slide-in-from-bottom-2 duration-500"
+      >
         <div className="text-center">
           <CheckCircle2 className="mx-auto h-10 w-10 text-gold" />
           <h2 className="mt-3 text-3xl font-display font-bold">Thank You for Your Inquiry.</h2>
@@ -323,7 +332,10 @@ export function LeadForm({
   }
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-7 md:p-10 shadow-elegant">
+    <div
+      id={anchorId}
+      className="scroll-mt-28 rounded-2xl border border-border bg-card p-7 md:p-10 shadow-elegant"
+    >
       <h2 className="text-2xl font-display font-bold">{title}</h2>
       <p className="mt-2 text-sm text-muted-foreground">{subtitle}</p>
       <form onSubmit={onSubmit} noValidate className="mt-6 space-y-5">

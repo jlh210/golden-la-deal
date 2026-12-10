@@ -114,6 +114,7 @@ function LeasingVacantRestaurantsPage() {
         </div>
 
         <LeadForm
+          anchorId="lead-form"
           serviceNeeded="Leasing vacant restaurant"
           title="Lease a Vacant Restaurant"
           subtitle="Tell us about the space or your search. We respond same business day."
