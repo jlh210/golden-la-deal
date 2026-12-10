@@ -269,7 +269,7 @@ export function HomeIntake() {
                 <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Sending…
               </>
             ) : (
-              "Call me back"
+              "Get the link"
             )}
           </button>
           <p className="ph-intake-alt">
