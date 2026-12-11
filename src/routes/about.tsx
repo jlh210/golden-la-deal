@@ -95,15 +95,14 @@ function AboutPage() {
                 bar. Did these two not know an active, Conditional Use Beverage Permit must be
                 onsite to transfer the Type 48 Liquor Bar License into the premises prior to lease
                 signing, or were they both in cahoots to purposely not disclose information about
-                the expired “CUP” playing the Tenant for stupid and having his sign the lease
-                stating,{" "}
+                the expired “CUP” playing the Tenant for stupid by having the Tenant signed a lease
+                stating, “
                 <em>
-                  Tenant completed Tenants required Due Diligence investigations prior to lease
-                  signing and approves of the conditions,
-                </em>{" "}
-                knowing the Tenant, at Tenants expense (not the Landlord) would be left holding the
-                bag reactivating the “CUB” of approximately $85k, thus upgrading the Landlords
-                Property and increasing the Rental value.
+                  Tenant has completed Tenants required Due Diligence investigations prior to lease
+                  signing and approves of the terms and conditions
+                </em>
+                ”, knowing the Landlord would no longer be responsible for reactivating the “CUB”
+                that with costs of approximately $85k, thus upgrading the Property and Rental value.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
