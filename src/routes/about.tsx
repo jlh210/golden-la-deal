@@ -92,14 +92,16 @@ function AboutPage() {
               <span className="block">
                 The question for us now, was the Real estate Agent and Property Owner not aware of the
                 expired CUB conditional use beverage permit prior to setting up lease signing which
-                would ultimately prevent the Tenant from opening the Bar for Business, or were they in
-                cahoots together, purposely not disclosing this information and playing the new Tenant
-                for stupid by hiding behind a clause in the lease stating,{" "}
+                would ultimately prevent the Tenant from transferring the ABC Bar license to open the
+                Bar for Business, or were they in cahoots together, purposely not disclosing this
+                information and playing the new Tenant for stupid by hiding behind a clause in the
+                lease stating,{" "}
                 <em>
                   Tenant has completed Tenants Due Diligence investigations prior to lease signing,
                 </em>{" "}
-                ultimately forcing the Tenant at the Tenants expense to reactivate the “CUB” with Los
-                Angeles County at approximately $85k, thus upgrading the Property and Rental value.
+                knowing this would ultimately force the Tenant, at the Tenants expense to reactivate
+                the “CUB” with Los Angeles County at costs of approximately $85k, thus upgrading the
+                Property and Rental value.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
