@@ -90,18 +90,20 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The question for us now? Did the Real Estate Agent and Property Owner know when
-                leasing a vacant Bar to a Tenant that conveys intent to open a new bar an active
-                Conditional Use Beverage Permit must be active to transfer the Bar Type 48 Liquor
-                License into the premises prior to setting up lease signing, or were they both in
-                cahoots, purposely not disclosing the expired “CUP” information to have the Tenant
-                sign the lease stating,{" "}
+                The question for us now? Did the Real Estate Agent and Property Owner understand
+                what went into leasing a vacant Bar to a Tenant that conveys intent to open a new
+                bar. Did these two not know an active, Conditional Use Beverage Permit must be
+                onsite to transfer the Type 48 Liquor Bar License into the premises prior to lease
+                signing, or were they both in cahoots to purposely not disclose information about
+                the expired “CUP” playing the Tenant for stupid and having his sign the lease
+                stating,{" "}
                 <em>
-                  Tenant completed the required Due Diligence investigations prior to lease signing,
+                  Tenant completed Tenants required Due Diligence investigations prior to lease
+                  signing and approves of the conditions,
                 </em>{" "}
-                knowing the Tenant, at the Tenants expense (not the Landlord) would be left holding
-                the bag in reactivating the “CUB” with Los Angeles County at costs of approximately
-                $85k, thus upgrading the Landlords Property and increasing the Rental value.
+                knowing the Tenant, at Tenants expense (not the Landlord) would be left holding the
+                bag reactivating the “CUB” of approximately $85k, thus upgrading the Landlords
+                Property and increasing the Rental value.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
