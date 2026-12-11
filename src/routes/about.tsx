@@ -90,15 +90,16 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The question for us now was, had the Real estate Agent and Property Owner been aware
-                of the expired CUB permit prior to setting up lease signing knowing the Tenant could
-                not open for Business, or were they in cahoots together to purposely not disclose the
-                expired permit under a clause in the lease stating,{" "}
+                The question for us now, was the Real estate Agent and Property Owner not aware of the
+                expired CUB conditional use beverage permit prior to setting up lease signing which
+                would ultimately prevent the Tenant from opening the Bar for Business, or were they in
+                cahoots together, purposely not disclosing this information and playing the new Tenant
+                for stupid by hiding behind a clause in the lease stating,{" "}
                 <em>
                   Tenant has completed Tenants Due Diligence investigations prior to lease signing,
                 </em>{" "}
-                which would ultimately force the Tenant to reactivate the CUB at the Tenants expense
-                thus upgrading the Property and Rental value.
+                ultimately forcing the Tenant at the Tenants expense to reactivate the “CUB” with Los
+                Angeles County at approximately $85k, thus upgrading the Property and Rental value.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
