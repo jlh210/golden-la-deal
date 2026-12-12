@@ -78,7 +78,7 @@ function AboutPage() {
                 quality control purposes.
               </span>
               <span className="block">
-                The Bar Owner was then additionally told that reactivation of such a CUB (Conditional
+                The Tenant/New Bar Owner was then additionally told that reactivation of such a CUB (Conditional
                 Use Beverage) Permit, could take up to 8-12 months with a cost over approximately
                 $85,000.
               </span>
