@@ -92,18 +92,18 @@ function AboutPage() {
               <span className="block">
                 The question for us now? Did the Real Estate Agent and Property Owner understand
                 what went into leasing a vacant Bar to a Tenant that conveys intent to open a new
-                bar. Did these two not know an active, Conditional Use Beverage Permit, “which
-                goes with the Property and belongs to the Landlord” must be onsite as active to
-                transfer a Type 48 Liquor Bar License onto the premises, prior to lease signing,
-                “or” were they both in cahoots to purposely not disclose information about the
-                expired “CUP” playing the Tenant for stupid and have the Tenant quickly signed a
-                lease stating, “
+                bar. Did these two not know prior to lease signing the Los Angeles County,
+                Conditional Use Beverage Permit, “which runs with the Property” must be onsite as
+                active for CA., State ABC to transfer the Type 48 Bar License onto the premises so
+                the Bar can open for Business “or” were they both in cahoots to purposely not
+                disclose this information and play the Tenant for stupid, get the Tenant to quickly
+                signed the lease stating, “
                 <em>
                   Tenant has completed Tenants required Due Diligence investigations prior to lease
-                  signing and approves of the terms and conditions
+                  signing and approves all the terms and conditions
                 </em>
-                ”, knowing reactivation of the “CUB” will then be on the Tenant in order to open for
-                Business, with costs upward to approximately $85k.
+                ”, knowing the new Tenant will be forced to reactivate the “CUB” in order to open
+                with costs upward towards $85,000
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
