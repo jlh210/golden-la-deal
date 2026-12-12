@@ -67,7 +67,7 @@ function AboutPage() {
                 possession).
               </span>
               <span className="block">
-                The new Bar Owner started remodeling the premises as fast as possible, when finished
+                The Tenant/New Bar Owner started remodeling the premises as fast as possible, when finished
                 he called the State, ABC (alcohol beverage control) office to transfer his existing
                 Type 48 bar liquor license onto the newly renovated premises, only to find the CUB
                 (Conditional Use Beverage) Permit had expired, due to the Bar having been closed for
