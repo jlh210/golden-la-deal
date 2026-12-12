@@ -207,6 +207,7 @@ function AboutPage() {
                 <li>Non-existent or expired (CUB) Conditional Use Beverage Permit while serving alcohol.</li>
                 <li>Grandfather-protection traps. Example: Any Change of the existing Floor Plan voids ADA handicap protection.</li>
                 <li>Equipment that’s leased, not owned.</li>
+                <li>Non Disclosed “Change of Use” with the Building Department.</li>
               </ul>
               <div
                 className="mt-6 space-y-1 border-y border-[#dedbd3] py-4 text-sm leading-relaxed"
