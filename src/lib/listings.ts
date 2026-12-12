@@ -251,6 +251,9 @@ export const listings: Listing[] = [
     type: "Asset Sale",
     title: "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen",
     location: "Westwood Village, Los Angeles, CA — next to UCLA",
+    price: "$305,000",
+    offerPrice: 305000,
+    priceNote: "Asset Sale · Listed For Sale",
     leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
     badge: "Asset Sale",
     description:
@@ -259,7 +262,7 @@ export const listings: Listing[] = [
       "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards.",
       "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Full Front Patio for Dining.",
       "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
-      "This is an asset sale of the kitchen equipment and related assets for Ixlb Dim Sum Eats, a pick-up concept built to new standards. The operating business is not for sale so you’ll be starting fresh with your own brand, menu, and approach.",
+      "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
     ],
     sections: [
       {
@@ -278,11 +281,12 @@ export const listings: Listing[] = [
       },
       {
         heading: "Deal Structure",
-        body: "This is an asset sale of the kitchen equipment and related assets for Ixlb Dim Sum Eats, a pick-up concept built to new standards. The operating business is not for sale so you’ll be starting fresh with your own brand, menu, and approach.",
+        body: "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
       },
     ],
     features: [
       "Asset Sale",
+      "Listed For Sale $305,000",
       "Chinese “Pick Up” Kitchen",
       "Top Cook-Line",
       "Large Hoods for cooking dim sum Chinese dishes",
