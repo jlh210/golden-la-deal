@@ -101,8 +101,8 @@ function AboutPage() {
                   Tenant has completed Tenants required Due Diligence investigations prior to lease
                   signing and approves of the terms and conditions
                 </em>
-                ”, knowing the Landlord would no longer be responsible for reactivating the “CUB”
-                that with costs of approximately $85k, thus upgrading the Property and Rental value.
+                ”, knowing reactivation of the “CUB” will be on the Tenant in order to open for
+                Business, with costs upward to approximately $85k.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
