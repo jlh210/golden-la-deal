@@ -245,6 +245,52 @@ export const listings: Listing[] = [
     ],
     images: [glendaleMediterranean1, glendaleMediterranean2, glendaleMediterranean3, glendaleMediterranean4],
   },
+  {
+    id: "R-009",
+    slug: "ixlb-dim-sum-eats-chinese-pick-up-kitchen-asset-sale",
+    type: "Asset Sale",
+    title: "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen",
+    location: "Westwood Village, Los Angeles, CA — next to UCLA",
+    leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
+    badge: "Asset Sale",
+    description:
+      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards. Full Front Patio for Dining.",
+    longDescription: [
+      "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards.",
+      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Full Front Patio for Dining.",
+      "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
+      "This is an asset sale of the kitchen equipment and related assets for Ixlb Dim Sum Eats, a pick-up concept built to new standards. The operating business is not for sale so you’ll be starting fresh with your own brand, menu, and approach.",
+    ],
+    sections: [
+      {
+        heading: "Kitchen & Equipment",
+        body: "A Fully Equipped dim sum Chinese kitchen, Newly Built to High Standards.",
+        bullets: [
+          "Top Cook-Line",
+          "Large Hoods for cooking dim sum Chinese dishes",
+          "Newly Built to High Standards",
+          "Full Front Patio for Dining",
+        ],
+      },
+      {
+        heading: "Location",
+        body: "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
+      },
+      {
+        heading: "Deal Structure",
+        body: "This is an asset sale of the kitchen equipment and related assets for Ixlb Dim Sum Eats, a pick-up concept built to new standards. The operating business is not for sale so you’ll be starting fresh with your own brand, menu, and approach.",
+      },
+    ],
+    features: [
+      "Asset Sale",
+      "Chinese “Pick Up” Kitchen",
+      "Top Cook-Line",
+      "Large Hoods for cooking dim sum Chinese dishes",
+      "Newly Built to High Standards",
+      "Full Front Patio for Dining",
+      "Heart of Westwood Village, next to UCLA",
+    ],
+  },
 ];
 
 export function getListingBySlug(slug: string): Listing | undefined {
