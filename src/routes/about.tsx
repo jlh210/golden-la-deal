@@ -92,16 +92,17 @@ function AboutPage() {
               <span className="block">
                 The question for us now? Did the Real Estate Agent and Property Owner understand
                 what went into leasing a vacant Bar to a Tenant that conveys intent to open a new
-                bar. Did these two not know an active, Conditional Use Beverage Permit must be
-                onsite to transfer the Type 48 Liquor Bar License into the premises prior to lease
-                signing, or were they both in cahoots to purposely not disclose information about
-                the expired “CUP” playing the Tenant for stupid by having the Tenant signed a lease
-                stating, “
+                bar. Did these two not know an active, Conditional Use Beverage Permit, “which
+                goes with the Property and belongs to the Landlord” must be onsite as active to
+                transfer a Type 48 Liquor Bar License onto the premises, prior to lease signing,
+                “or” were they both in cahoots to purposely not disclose information about the
+                expired “CUP” playing the Tenant for stupid and have the Tenant quickly signed a
+                lease stating, “
                 <em>
                   Tenant has completed Tenants required Due Diligence investigations prior to lease
                   signing and approves of the terms and conditions
                 </em>
-                ”, knowing reactivation of the “CUB” will be on the Tenant in order to open for
+                ”, knowing reactivation of the “CUB” will then be on the Tenant in order to open for
                 Business, with costs upward to approximately $85k.
               </span>
               <span className="block">(As fraud was now detected).</span>
