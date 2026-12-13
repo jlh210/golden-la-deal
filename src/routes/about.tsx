@@ -129,7 +129,11 @@ function AboutPage() {
             </p>
             <p className="space-y-2">
               <span className="block">
-                <strong className="italic">Example 2.</strong> A new tenant was instructed by the
+                <strong className="italic">Example 2.</strong> Vacant, Second Generation Restaurant
+                Key Money Scam.
+              </span>
+              <span className="block">
+                A new tenant was instructed by the
                 Property Owner’s Real Estate Agent to pay “Key Money” for the existing left behind
                 Restaurant Furniture, Fixtures, and Equipment, (FF&amp;E) to lease a fully equipped,
                 second generation, vacant Restaurant in Los Angeles County.
