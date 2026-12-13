@@ -53,7 +53,7 @@ function AboutPage() {
                 Penthouse Advisors INC., and called Richard and Roschard for help.
               </span>
               <span className="block">
-                As his story went, this Bar Owner lost his bar due to a property sale and was left
+                The Bar Owner call saying he lost his bar due to a property sale and was left
                 holding a Type 48 bar liquor license valued at approximately $175,000 (at the time).
               </span>
               <span className="block">
