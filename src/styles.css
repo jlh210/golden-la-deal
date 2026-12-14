@@ -740,6 +740,10 @@ summary:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.pa-secondary-link--strong {
+  font-size: 16px;
+  font-weight: 700;
+}
 .pa-service-index {
   display: grid;
   grid-template-columns: 1fr 1fr;

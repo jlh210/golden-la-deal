@@ -185,7 +185,7 @@ function HomePage() {
                 </p>
                 <h2 id="listings-title">Restaurants For Sale Los Angeles County</h2>
               </div>
-              <Link to="/restaurants-for-sale" className="pa-secondary-link">
+              <Link to="/restaurants-for-sale" className="pa-secondary-link pa-secondary-link--strong">
                 View restaurants and businesses for sale
               </Link>
             </div>
@@ -267,7 +267,7 @@ function HomePage() {
                   <li>Transaction and closing support</li>
                 </ul>
                 <EditorialLink to="/buy-a-restaurant">Explore Buying a Restaurant</EditorialLink>
-                <Link to="/restaurants-for-sale" className="pa-secondary-link">
+                <Link to="/restaurants-for-sale" className="pa-secondary-link pa-secondary-link--strong">
                   View restaurants and businesses for sale
                 </Link>
               </article>
