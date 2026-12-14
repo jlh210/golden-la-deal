@@ -52,6 +52,14 @@ function AboutPage() {
                 Our purpose and direction became clearly relevant the day two customers heard about
                 Penthouse Advisors INC., and called Richard and Roschard for help.
               </span>
+            </p>
+            <p className="space-y-2">
+              <span className="block">
+                <strong>
+                  <span className="italic">Example 1.</span> New Tenant Non Disclosures-Prior To
+                  Lease Signing.
+                </strong>
+              </span>
               <span className="block">
                 The Bar Owner call saying he lost his bar due to a property sale and was left
                 holding a Type 48 bar liquor license valued at approximately $175,000 (at the time).
