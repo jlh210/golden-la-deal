@@ -139,7 +139,7 @@ function AboutPage() {
               <span className="block">
                 <strong>
                   <span className="italic">Example 2.</span> Vacant, Second Generation Restaurant,
-                  “Key Money” Scam. Charging for the Left behind Equipment/Furniture/Fixtures
+                  “Key Money” Scam. Charging for the Left behind Furniture/Fixtures/Equipment.
                 </strong>
               </span>
               <span className="block">
