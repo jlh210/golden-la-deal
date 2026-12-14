@@ -98,20 +98,18 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The question for us now? Did the Real Estate Agent and Property Owner understand
-                what went into leasing a vacant Bar to a Tenant that conveys intent to open a new
-                bar. Did these two not know prior to lease signing the Los Angeles County,
-                Conditional Use Beverage Permit, “which runs with the Property” must be onsite as
-                active for CA., State ABC to transfer the Type 48 Bar License onto the premises so
-                the Bar can open for Business “or” were they both in cahoots to purposely not
-                disclose this information and play the Tenant for stupid, get the Tenant to quickly
-                signed the lease stating, “
+                The question for us now? Did the Real Estate Agent and Property Owner not know prior
+                to leasing a vacant Bar and having the Tenant signed a statement “
                 <em>
                   Tenant has completed Tenants required Due Diligence investigations prior to lease
                   signing and approves all the terms and conditions
                 </em>
-                ”, knowing the new Tenant will be forced to reactivate the “CUB” in order to open
-                with costs upward towards $85,000
+                ”, Los Angeles Counties, Conditional Use Beverage Permit, “which runs with the
+                Property” must be onsite and active for CA., State ABC to transfer the Type 48 Bar
+                License onto the premises to open for Business “or” were they both in cahoots
+                purposely not disclosing information about the CUB, playing the Tenant for stupid
+                to avoid paying the CUB permit reactivation fee of approximately $80k, knowing the
+                new Tenant will be forced to reactivate the “CUB” in order to open.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
