@@ -2295,8 +2295,7 @@ main .text-destructive {
 }
 .pa-home .ph-listings h2 {
   margin-top: 8px;
-  font-size: clamp(36px, 3.8vw, 54px);
-  font-weight: 700;
+  font-size: clamp(28px, 2.6vw, 36px);
 }
 .ph-rail {
   display: flex;
