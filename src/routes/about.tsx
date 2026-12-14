@@ -98,14 +98,15 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The question for us now? Did the Real Estate Agent and Property Owner not know prior
-                to leasing a vacant Bar and having the Tenant signed a statement “
+                The question for us now? Did the Real Estate Agent and Property Owner stupidly not
+                aware of what they were doing when leasing a vacant Bar and having a Tenant sign a
+                statement saying, “
                 <em>
                   Tenant has completed Tenants required Due Diligence investigations prior to lease
                   signing and approves all the terms and conditions
                 </em>
-                ”, Los Angeles Counties, Conditional Use Beverage Permit, “which runs with the
-                Property” must be onsite and active for CA., State ABC to transfer the Type 48 Bar
+                ”, Note: a Los Angeles County, Conditional Use Beverage Permit, “which runs with the
+                Property” must be onsite and active for the State ABC to transfer the Type 48 Bar
                 License onto the premises to open for Business “or” were they both in cahoots
                 purposely not disclosing information about the CUB, playing the Tenant for stupid
                 to avoid paying the CUB permit reactivation fee of approximately $80k, knowing the
