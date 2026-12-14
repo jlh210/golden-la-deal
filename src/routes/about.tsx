@@ -61,8 +61,8 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                The Bar Owner call saying he lost his bar due to a property sale and was left
-                holding a Type 48 bar liquor license valued at approximately $175,000 (at the time).
+                As the story went, a Bar Owner called, saying he lost his bar due to a property
+                sale and was left holding the Type 48 bar liquor license valued at approximately $175,000 (at the time).
               </span>
               <span className="block">
                 He later found in San Fernando Valley a “For Lease” sign hanging on the wall of a
