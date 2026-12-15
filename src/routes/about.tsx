@@ -98,19 +98,13 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The question for us now? Did the Real Estate Agent and Property Owner stupidly not
-                aware of what they were doing when leasing a vacant Bar and having a Tenant sign a
-                statement saying, “
-                <em>
-                  Tenant has completed Tenants required Due Diligence investigations prior to lease
-                  signing and approves all the terms and conditions
-                </em>
-                ”, Note: a Los Angeles County, Conditional Use Beverage Permit, “which runs with the
-                Property” must be onsite and active for the State ABC to transfer the Type 48 Bar
-                License onto the premises to open for Business “or” were they both in cahoots
-                purposely not disclosing information about the CUB, playing the Tenant for stupid
-                to avoid paying the CUB permit reactivation fee of approximately $80k, knowing the
-                new Tenant will be forced to reactivate the “CUB” in order to open.
+                The big question for us now? Is it possible the Real Estate Agent and Property Owner
+                were in cahoots together leasing a Vacant, Second Generation Bar playing the new
+                Tenant for stupid, knowing the new Tenant would not sign the Lease, if the Tenant
+                found out reactivating an expired “CUB” Conditional Use Beverage Permit “which runs
+                with the Property” to open for Business will cost over $85k. A required Los Angeles
+                County permit allowing the State of CA., Alcohol Beverage Control to transfer Type 48
+                Bar License onto the premises.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
