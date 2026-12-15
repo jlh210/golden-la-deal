@@ -98,11 +98,10 @@ function AboutPage() {
                 obviously negligent.
               </span>
               <span className="block">
-                The big question for us now? Is it possible the Real Estate Agent and Property Owner
-                were in cahoots together while leasing a Vacant, Second Generation Bar to avoid
-                reactivating the expired CUB with cost over $85,000 and was playing the new Tenant for
-                stupid, knowing the new Tenant, would not sign a Lease if he found out reactivation of
-                such a Permit would cost over $85,000 to Open for Business.
+                The big question for us now? Was it possible the Real Estate Agent and Property Owner
+                were in cahoots together to avoid reactivating the expired CUB with cost over $85,000
+                by playing the new Tenant for stupid, knowing the new Tenant would not sign the Lease if
+                he found out reactivation of such a Permit would cost over $85,000 to Open for Business.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
