@@ -99,10 +99,11 @@ function AboutPage() {
               </span>
               <span className="block">
                 The big question for us now? Is it possible the Real Estate Agent and Property Owner
-                were in cahoots together while leasing a Vacant, Second Generation Bar playing new
-                Tenants for stupid, knowing new Tenants would not sign a Lease, if they found out
-                reactivating an expired “CUB” Conditional Use Beverage Permit will cost over $85,000
-                to transfer their Type 48 Bar License onto the premises and Open for Business.
+                were in cahoots together while leasing a Vacant, Second Generation Bar to avoid
+                reactivating the expired CUB with cost over $85,000 and was playing the new Tenant for
+                stupid, knowing new Tenant would not sign a Lease, if he found out reactivating an
+                expired “CUB” Conditional Use Beverage Permit will cost him over $85,000 to Open for
+                Business.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
