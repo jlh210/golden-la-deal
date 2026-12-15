@@ -101,10 +101,10 @@ function AboutPage() {
                 </span>
               </span>
               <span className="block">
-                The big question for us now? Was it possible the Real Estate Agent and Property Owner
-                were in cahoots together to avoid reactivating the expired CUB with cost over $85,000
-                by playing the new Tenant for stupid, knowing the new Tenant would not sign the Lease if
-                he found out reactivation of such a Permit would cost over $85,000 to Open for Business.
+                Our big question now? Was the Real Estate Agent and Property Owner in cahoots together
+                to avoid reactivating the expired CUB at a cost well over $85,000 with a scheme to play
+                the new Tenant for stupid, knowing the new Tenant would not sign the Lease if he found
+                out reactivation of such a Permit would cost over $85,000 to Open for Business.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
