@@ -56,25 +56,25 @@ export const listings: Listing[] = [
     title: "Restaurant Fully Equipped Top of the Line Asset Sale",
     location: "6535 Melrose Ave, Los Angeles, CA 90038",
     coords: [34.0835425, -118.3378551],
-    price: "$375,000",
-    offerPrice: 375000,
+    price: "$285,000",
+    offerPrice: 285000,
     priceNote: "Asset Sale · Total Rent $17,158.50 / month",
     sqft: "2,542 sq ft",
     leaseType: "Restaurant · Fully equipped",
     badge: "Available Now",
     description:
-      "Restaurant Fully Equipped Top of the Line Asset Sale. Base Rent: $14,616.50. NNN: $2,542. Total Rent: $17,158.50. Square Footage: 2,542. $375,000.",
+      "Restaurant Fully Equipped Top of the Line Asset Sale. Base Rent: $14,616.50. NNN: $2,542. Total Rent: $17,158.50. Square Footage: 2,542. $285,000.",
     longDescription: [
       "Restaurant Fully Equipped Top of the Line Asset Sale.",
       "Base Rent: $14,616.50. NNN: $2,542. Total Rent: $17,158.50.",
       "Square Footage: 2,542.",
-      "$375,000.",
+      "$285,000.",
     ],
     sections: [
       {
         heading: "Deal Structure",
-        body: "Restaurant asset sale. Fully Equipped Top of the Line. $375,000.",
-        bullets: ["Fully Equipped Top of the Line", "Asset Sale", "$375,000"],
+        body: "Restaurant asset sale. Fully Equipped Top of the Line. $285,000.",
+        bullets: ["Fully Equipped Top of the Line", "Asset Sale", "$285,000"],
       },
       {
         heading: "Lease Terms",
@@ -94,7 +94,7 @@ export const listings: Listing[] = [
       "NNN: $2,542",
       "Total Rent: $17,158.50",
       "Square Footage: 2,542",
-      "$375,000",
+      "$285,000",
     ],
     images: [
       restaurantFullyEquipped1,
