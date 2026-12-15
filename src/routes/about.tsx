@@ -49,8 +49,10 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p className="space-y-2">
               <span className="block">
-                Our purpose and direction became clearly relevant the day two customers heard about
-                Penthouse Advisors INC., and called Richard and Roschard for help.
+                Our purpose and direction became clearly relevant due to several new customers
+                hearing about Penthouse Advisors INC., and calling Richard and Roschard for help. The
+                examples below allow the public to understand, when entering Restaurants or Bars, the
+                behind the scenes of what the Owners are dealing with.
               </span>
             </p>
             <p className="space-y-2">
