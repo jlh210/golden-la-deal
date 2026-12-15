@@ -199,8 +199,10 @@ function AboutPage() {
             </p>
             <div>
               <p>
-                <strong className="italic">Example 3.</strong> We Inspect Restaurant Kitchens For
-                Hidden Disclosers.
+                <strong>
+                  <span className="italic">Example 3.</span> We Inspect Restaurant Kitchens For
+                  Hidden Disclosers.
+                </strong>
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
                 <li>Installation of new gas equipment to the cook-line without a Building &amp; Safety Express Permit.</li>
