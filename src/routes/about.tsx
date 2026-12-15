@@ -96,7 +96,7 @@ function AboutPage() {
               <span className="block">Richard and Roschard at this point became outraged.</span>
               <span className="block">
                 We understood from this point forward that the New Tenant (a previous Bar Owner) was
-                obviously negligent.
+                obviously negligent for not verifying the CUB Permit activity prior to lease signing.
               </span>
               <span className="block">
                 The big question for us now? Was it possible the Real Estate Agent and Property Owner
