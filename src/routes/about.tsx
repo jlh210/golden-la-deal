@@ -101,9 +101,9 @@ function AboutPage() {
                 The big question for us now? Is it possible the Real Estate Agent and Property Owner
                 were in cahoots together leasing a Vacant, Second Generation Bar playing the new
                 Tenant for stupid, knowing the Tenant would not sign a Lease, if reactivating an
-                expired “CUB” Conditional Use Beverage Permit will cost over $85,000 to allow the
-                State of CA., Alcohol Beverage Control to transfer the Tenants, Type 48 Bar License
-                onto the premises to Open for Business.
+                expired “CUB” Conditional Use Beverage Permit will cost over $85,000 allowing the
+                State of CA., Alcohol Beverage Control to transfer a Tenants, Type 48 Bar License
+                onto the premises, to Open for Business.
               </span>
               <span className="block">(As fraud was now detected).</span>
             </p>
