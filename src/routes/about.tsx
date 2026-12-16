@@ -198,8 +198,10 @@ function AboutPage() {
             <div>
               <p>
                 <strong>
-                  <span className="italic">Example 3.</span> We Inspect Restaurant Kitchens For
-                  Hidden Disclosers.
+                  To date, Penthouse Advisors INC is actively assisting Restaurant, Food Market and
+                  Bar Owners throughout the Los Angeles County area maintain Health Department Code
+                  Compliance, expose costly Non Discloser situations, alcohol licensing, sales and
+                  acquisitions.
                 </strong>
               </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
