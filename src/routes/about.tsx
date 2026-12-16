@@ -62,21 +62,18 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                As the story went, a Bar Owner called, saying he lost his bar due to a property
-                sale and was left holding the Type 48 bar liquor license valued at approximately $175,000 (at the time).
+                A Bar Owner called, saying he lost his bar due to a property sale and was left
+                holding the Type 48 bar liquor license valued at approximately $175,000 (at the
+                time) and found a bar in San Fernando Valley “For Lease”, a fixture in the
+                community, operating over 40 years that closed for business due to the Covid
+                shutdown.
               </span>
               <span className="block">
-                He later found in San Fernando Valley a “For Lease” sign hanging on the wall of a
-                “Dive Bar”, of which he knew was a fixture in the community, operating over 40 years
-                and closed for business due to the Covid shutdown.
+                The Real-Estate Agent representing the Property Owner quickly set up tenant
+                approvals and lease signing with deposits and keys for COP (change of possession).
               </span>
               <span className="block">
-                The Real-Estate Agent representing the Property Owner took the call and quickly set
-                up tenant approvals and lease signing with deposits and keys for COP (change of
-                possession).
-              </span>
-              <span className="block">
-                The Tenant/New Bar Owner started remodeling the premises as fast as possible, when finished
+                The Tenant then started remodeling the premises as fast as possible, when finished
                 he called the State, ABC (alcohol beverage control) office to transfer his existing
                 Type 48 bar liquor license onto the newly renovated premises, only to find the CUB
                 (Conditional Use Beverage) Permit had expired, due to the Bar having been closed for
@@ -87,9 +84,8 @@ function AboutPage() {
                 quality control purposes.
               </span>
               <span className="block">
-                The Tenant/New Bar Owner was then additionally told that reactivation of such a CUB (Conditional
-                Use Beverage) Permit, could take up to 8-12 months with a cost over approximately
-                $85,000.
+                The Tenant was additionally told that reactivation of such a CUB (Conditional Use
+                Beverage) Permit, could take between 8-12 months with a cost over $85,000.
               </span>
             </p>
             <p className="space-y-2">
