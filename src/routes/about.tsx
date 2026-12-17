@@ -188,15 +188,6 @@ function AboutPage() {
                 with the Property Owner, Done.
               </span>
             </p>
-            <p>
-              After experiencing the above Stories we now help the Restaurant, Food Market, Bar
-              Owners throughout Los Angeles County with health department non-compliance issues,
-              Health Department permitting needs, Red Tagged Restaurant Equipment, Alcohol
-              Licensing, Retail Business Jams, Lease and rent negotiations, Second Generation
-              Restaurant Key Money Scams, change of use, Restaurant acquisitions and sales through
-              our Privately Owned Brokerage and expose costly Non Discloser situations as stated
-              below.
-            </p>
             <div>
               <ul className="mt-3 list-disc space-y-1 pl-6">
                 <li>Installation of new gas equipment to the cook-line without a Building &amp; Safety Express Permit.</li>
