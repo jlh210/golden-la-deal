@@ -198,14 +198,6 @@ function AboutPage() {
               below.
             </p>
             <div>
-              <p>
-                <strong>
-                  To date, Penthouse Advisors INC is actively assisting Restaurant, Food Market and
-                  Bar Owners throughout the Los Angeles County area maintain Health Department Code
-                  Compliance, expose costly Non Discloser situations, alcohol licensing, sales and
-                  acquisitions.
-                </strong>
-              </p>
               <ul className="mt-3 list-disc space-y-1 pl-6">
                 <li>Installation of new gas equipment to the cook-line without a Building &amp; Safety Express Permit.</li>
                 <li>Restaurant/Cafe without a Hood found counter top cooking with electric broilers or using a Countertop Ventless Hood that’s not permitted.</li>
