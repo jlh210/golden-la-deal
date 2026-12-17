@@ -88,8 +88,6 @@ export const agents = [
     name: "Jamal Ali Joseph",
     title: "Agent · Residential Properties",
     dre: "DRE #02417938",
-    bio: "Licensed Business Agent supporting restaurant sales, commercial sales, seller and buyer representation across Los Angeles County.",
-    focus: ["restaurant sales", "commercial sales", "seller and buyer representation"],
   },
   {
     name: "Jeremie Campbell",
@@ -127,14 +125,18 @@ function AgentsPage() {
               <h2 className="mt-5 text-xl font-display font-bold">{a.name}</h2>
               <p className="mt-1 text-sm font-semibold text-gold">{a.title}</p>
               {a.dre && <p className="mt-1 text-xs text-muted-foreground">{a.dre}</p>}
-              <p className="mt-4 text-sm text-foreground/85 leading-relaxed">{a.bio}</p>
-              <ul className="mt-5 space-y-1.5">
-                {a.focus.map((f) => (
-                  <li key={f} className="text-xs text-muted-foreground">
-                    - {f}
-                  </li>
-                ))}
-              </ul>
+              {a.bio && (
+                <p className="mt-4 text-sm text-foreground/85 leading-relaxed">{a.bio}</p>
+              )}
+              {a.focus && a.focus.length > 0 && (
+                <ul className="mt-5 space-y-1.5">
+                  {a.focus.map((f) => (
+                    <li key={f} className="text-xs text-muted-foreground">
+                      - {f}
+                    </li>
+                  ))}
+                </ul>
+              )}
               <div className="mt-6 pt-5 border-t border-border flex flex-col gap-2 text-sm">
                 <a
                   href={AGENT_PHONE_HREF}
