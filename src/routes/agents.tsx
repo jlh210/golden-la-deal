@@ -86,7 +86,7 @@ export const agents = [
   },
   {
     name: "Jamal Ali Joseph",
-    title: "Business Agent",
+    title: "Agent · Residential Properties",
     dre: "DRE #02417938",
     bio: "Licensed Business Agent supporting restaurant sales, commercial sales, seller and buyer representation across Los Angeles County.",
     focus: ["restaurant sales", "commercial sales", "seller and buyer representation"],
