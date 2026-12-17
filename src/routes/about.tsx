@@ -189,18 +189,6 @@ function AboutPage() {
               </span>
             </p>
             <div>
-              <ul className="mt-3 list-disc space-y-1 pl-6">
-                <li>Installation of new gas equipment to the cook-line without a Building &amp; Safety Express Permit.</li>
-                <li>Restaurant/Cafe without a Hood found counter top cooking with electric broilers or using a Countertop Ventless Hood that’s not permitted.</li>
-                <li>Added Hand Sinks and plumbing connections not up to code.</li>
-                <li>Health Dept Plan-Check “Red Tag” equipment with tags removed.</li>
-                <li>Expired permits.</li>
-                <li>Unpermitted remodeling.</li>
-                <li>Non-existent or expired (CUB) Conditional Use Beverage Permit while serving alcohol.</li>
-                <li>Grandfather-protection traps. Example: Any Change of the existing Floor Plan voids ADA handicap protection.</li>
-                <li>Equipment that’s leased, not owned.</li>
-                <li>Non Disclosed “Change of Use” with the Building Department.</li>
-              </ul>
               <div
                 className="mt-6 space-y-1 border-y border-[#dedbd3] py-4 text-sm leading-relaxed"
                 aria-label="Book a consultation"
