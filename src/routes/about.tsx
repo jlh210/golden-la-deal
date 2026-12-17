@@ -194,7 +194,8 @@ function AboutPage() {
               Health Department permitting needs, Red Tagged Restaurant Equipment, Alcohol
               Licensing, Retail Business Jams, Lease and rent negotiations, Second Generation
               Restaurant Key Money Scams, change of use, Restaurant acquisitions and sales through
-              our Privately Owned Brokerage.
+              our Privately Owned Brokerage and expose costly Non Discloser situations as stated
+              below.
             </p>
             <div>
               <p>
