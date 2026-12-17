@@ -189,11 +189,12 @@ function AboutPage() {
               </span>
             </p>
             <p>
-              Due to the above 2 Stories, we than began our Business Journey, currently helping all
-              Restaurant, Food Market providers, and Bar Owners throughout Los Angeles County with
-              health department non-compliant issues, permitting and Licensing situations, Business
-              Jams, Lease problems, Restaurant acquisitions and sales through our Privately Owned
-              Brokerage.
+              After experiencing the above Stories we now help the Restaurant, Food Market, Bar
+              Owners throughout Los Angeles County with health department non-compliance issues,
+              Health Department permitting needs, Red Tagged Restaurant Equipment, Alcohol
+              Licensing, Retail Business Jams, Lease and rent negotiations, Second Generation
+              Restaurant Key Money Scams, change of use, Restaurant acquisitions and sales through
+              our Privately Owned Brokerage.
             </p>
             <div>
               <p>
