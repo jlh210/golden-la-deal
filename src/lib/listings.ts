@@ -10,7 +10,7 @@ import glendaleMediterranean1 from "@/assets/glendale-mediterranean-1.jpeg";
 import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
-import ixlbDimSumWestwood1 from "@/assets/ixlb-dim-sum-westwood-1.jpg";
+import ixlbDimSumWestwood2 from "@/assets/ixlb-dim-sum-westwood-2.jpeg";
 
 export type SaleType =
   | "Business Sale"
@@ -49,6 +49,57 @@ export type Listing = {
 };
 
 export const listings: Listing[] = [
+  {
+    id: "R-009",
+    slug: "ixlb-dim-sum-eats-chinese-pick-up-kitchen-asset-sale",
+    type: "Asset Sale",
+    title: "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen",
+    location: "Westwood Village, Los Angeles, CA — next to UCLA",
+    price: "$305,000",
+    offerPrice: 305000,
+    priceNote: "Asset Sale · Listed For Sale",
+    leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
+    badge: "Asset Sale",
+    description:
+      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards. Full Front Patio for Dining.",
+    longDescription: [
+      "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards.",
+      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Full Front Patio for Dining.",
+      "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
+      "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
+    ],
+    sections: [
+      {
+        heading: "Kitchen & Equipment",
+        body: "A Fully Equipped dim sum Chinese kitchen, Newly Built to High Standards.",
+        bullets: [
+          "Top Cook-Line",
+          "Large Hoods for cooking dim sum Chinese dishes",
+          "Newly Built to High Standards",
+          "Full Front Patio for Dining",
+        ],
+      },
+      {
+        heading: "Location",
+        body: "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
+      },
+      {
+        heading: "Deal Structure",
+        body: "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
+      },
+    ],
+    features: [
+      "Asset Sale",
+      "Listed For Sale $305,000",
+      "Chinese “Pick Up” Kitchen",
+      "Top Cook-Line",
+      "Large Hoods for cooking dim sum Chinese dishes",
+      "Newly Built to High Standards",
+      "Full Front Patio for Dining",
+      "Heart of Westwood Village, next to UCLA",
+    ],
+    images: [ixlbDimSumWestwood2],
+  },
   {
     id: "R-006",
     slug: "restaurant-fully-equipped-asset-sale",
@@ -245,57 +296,6 @@ export const listings: Listing[] = [
       "Serves Glendale Community College and local residents",
     ],
     images: [glendaleMediterranean1, glendaleMediterranean2, glendaleMediterranean3, glendaleMediterranean4],
-  },
-  {
-    id: "R-009",
-    slug: "ixlb-dim-sum-eats-chinese-pick-up-kitchen-asset-sale",
-    type: "Asset Sale",
-    title: "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen",
-    location: "Westwood Village, Los Angeles, CA — next to UCLA",
-    price: "$305,000",
-    offerPrice: 305000,
-    priceNote: "Asset Sale · Listed For Sale",
-    leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
-    badge: "Asset Sale",
-    description:
-      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards. Full Front Patio for Dining.",
-    longDescription: [
-      "Ixlb Dim Sum Eats Chinese “Pick Up” Kitchen. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards.",
-      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Full Front Patio for Dining.",
-      "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
-      "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
-    ],
-    sections: [
-      {
-        heading: "Kitchen & Equipment",
-        body: "A Fully Equipped dim sum Chinese kitchen, Newly Built to High Standards.",
-        bullets: [
-          "Top Cook-Line",
-          "Large Hoods for cooking dim sum Chinese dishes",
-          "Newly Built to High Standards",
-          "Full Front Patio for Dining",
-        ],
-      },
-      {
-        heading: "Location",
-        body: "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
-      },
-      {
-        heading: "Deal Structure",
-        body: "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
-      },
-    ],
-    features: [
-      "Asset Sale",
-      "Listed For Sale $305,000",
-      "Chinese “Pick Up” Kitchen",
-      "Top Cook-Line",
-      "Large Hoods for cooking dim sum Chinese dishes",
-      "Newly Built to High Standards",
-      "Full Front Patio for Dining",
-      "Heart of Westwood Village, next to UCLA",
-    ],
-    images: [ixlbDimSumWestwood1],
   },
 ];
 
