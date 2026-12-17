@@ -93,8 +93,7 @@ export const agents = [
     name: "Jeremie Campbell",
     title: "Business Agent",
     dre: "DRE #02223132",
-    bio: "Licensed Business Agent supporting restaurant sales, commercial sales, seller and buyer representation across Los Angeles County.",
-    focus: ["restaurant sales", "commercial sales", "seller and buyer representation"],
+    bio: "Licensed Business Agent supporting Restaurant Alcohol Licensing, Sales & Acquisitions throughout Los Angeles County.",
   },
 ];
 
