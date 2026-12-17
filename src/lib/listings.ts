@@ -13,6 +13,7 @@ import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import ixlbDimSumWestwood2 from "@/assets/ixlb-dim-sum-westwood-2.jpeg";
 import ixlbDimSumWestwood3 from "@/assets/ixlb-dim-sum-westwood-3.jpg";
 import ixlbDimSumWestwood4 from "@/assets/ixlb-dim-sum-westwood-4.jpg";
+import ixlbDimSumWestwood5 from "@/assets/ixlb-dim-sum-westwood-5.jpeg";
 
 export type SaleType =
   | "Business Sale"
@@ -100,7 +101,7 @@ export const listings: Listing[] = [
       "Full Front Patio for Dining",
       "Heart of Westwood Village, next to UCLA",
     ],
-    images: [ixlbDimSumWestwood2, ixlbDimSumWestwood3, ixlbDimSumWestwood4],
+    images: [ixlbDimSumWestwood2, ixlbDimSumWestwood3, ixlbDimSumWestwood4, ixlbDimSumWestwood5],
   },
   {
     id: "R-006",
