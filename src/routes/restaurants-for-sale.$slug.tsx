@@ -150,7 +150,7 @@ function ListingDetail() {
                 "(max-width: 1279px) calc(100vw - 40px), 1200px",
               )}
               alt={`${l.title} ${active + 1}`}
-              className="w-full h-[280px] md:h-[560px] object-cover"
+              className="w-full h-[280px] md:h-[560px] object-contain"
             />
           </div>
           {l.images.length > 1 && (
