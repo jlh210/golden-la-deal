@@ -88,13 +88,6 @@ function AboutPage() {
               </span>
             </p>
             <p className="space-y-2">
-              <span className="block font-bold">
-                <span className="block">Richard and Roschard at this point became outraged.</span>
-                <span className="block">
-                  We understood from this point forward that the New Tenant (a previous Bar Owner) was
-                  obviously negligent for not verifying the CUB Permit activity prior to lease signing.
-                </span>
-              </span>
               <span className="block">
                 Our big question now? Did the Real Estate Agent and Property Owner purposely not
                 disclose information about the expired Permit to play the new Tenant for stupid,
