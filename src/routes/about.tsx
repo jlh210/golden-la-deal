@@ -49,10 +49,8 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p className="space-y-2">
               <span className="block">
-                Our purpose and direction became clearly relevant that we at Penthouse Advisors INC.,
-                need to help Restaurant, Food Market and Bar Owners out of jams after the 2 below
-                examples called for Assistance. Read what the restaurant and bar owners go through
-                behind the scenes to stay Open.
+                The below behind the scenes examples, helped Penthouse Advisors INC., develop our
+                purpose and direction.
               </span>
             </p>
             <p className="space-y-2">
