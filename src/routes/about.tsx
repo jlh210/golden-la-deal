@@ -120,8 +120,9 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 <strong>
-                  <span className="italic">Example 2.</span> Vacant, Second Generation Restaurant,
-                  “Key Money” Scam. Charging for the Left behind Furniture/Fixtures/Equipment.
+                  <span className="italic">Example 2.</span> New Tenant Renovation prior to
+                  contacting the Health Department and getting hit with buying left behind
+                  equipment. STORY ABOUT A REAL RESTAURANT OWNER GOING NUTS TO OPEN FOR BUSINESS.
                 </strong>
               </span>
               <span className="block">
