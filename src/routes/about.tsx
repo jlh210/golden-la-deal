@@ -56,8 +56,8 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 <strong>
-                  <span className="italic">Example 1.</span> New Tenant Non Disclosures-Prior To
-                  Lease Signing.
+                  <span className="italic">Example 1.</span> REAL ESTATE AGENT NON DISCLOSURE PRIOR
+                  TO LEASE SIGNING. STORY ABOUT A REAL BAR OWNER GOING NUTS TO OPEN FOR BUSINESS.
                 </strong>
               </span>
               <span className="block">
