@@ -179,7 +179,7 @@ function AboutPage() {
               </span>
               <span className="block">
                 Under the provision, “Key Money” charged to New Tenants for Vacant, Second Generation
-                Restaurants, cannot be a condition to the Lease, (lease signing) a deal was concluded
+                Restaurants, cannot be a condition to the Lease, (lease signing) a deal was agreed to
                 with the Property Owner, Done.
               </span>
             </p>
