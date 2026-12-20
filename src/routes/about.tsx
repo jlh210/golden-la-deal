@@ -49,8 +49,8 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p className="space-y-2">
               <span className="block">
-                The below behind the scenes examples, helped Penthouse Advisors INC., develop our
-                purpose and direction.
+                The 2 below stories, Restaurant and Bar Owners going nuts to open for business,
+                contributed to our Corporate direction, to date.
               </span>
             </p>
             <p className="space-y-2">
