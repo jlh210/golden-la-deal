@@ -126,17 +126,18 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                A new tenant was instructed by the
-                Property Owner’s Real Estate Agent to pay “Key Money” for the existing left behind
-                Restaurant Furniture, Fixtures, and Equipment, (FF&amp;E) to lease a fully equipped,
-                second generation, vacant Restaurant in Los Angeles County.
+                A new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
+                existing left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Second
+                Generation Restaurant for lease in Los Angeles County.
               </span>
               <span className="block">
-                The New Tenant paid the Key Money amount of $65k to the Property Owner.
+                The New Tenant paid $65k to the Property Owner. Called “Key Money” understood as Money
+                for Keys.
               </span>
               <span className="block">
                 The Real Estate Agent set up lease signing with deposits, distributed keys for COP
-                (change of possession) and received their commission from the Property Owner.
+                (change of possession) received their commission from the Property Owner and
+                disappeared.
               </span>
               <span className="block">
                 After remodeling gas equipment under the Hood (cook line), moving walls, and bringing
