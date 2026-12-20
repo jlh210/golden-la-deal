@@ -61,11 +61,12 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                A Bar Owner called, saying he lost his bar due to a property sale and was left
-                holding the Type 48 bar liquor license valued at approximately $175,000 (at the
-                time) and found a bar in San Fernando Valley “For Lease”, a fixture in the
-                community, operating over 40 years that closed for business due to the Covid
-                shutdown.
+                A Bar Owner called Penthouse Advisors INC., FOR HELP. Lost his old bar due to the
+                property being sold and was left holding his Type 48 bar liquor license valued at
+                approximately $175,000 (at the time). As his story continued, a San Fernando Valley
+                bar “For Lease” went out of Business due to the Covid shutdown. He knew this was a
+                fixture in the community, operating over 40 years, figuring the Bar Reputation and
+                location would work.
               </span>
               <span className="block">
                 The Real-Estate Agent representing the Property Owner quickly set up tenant
