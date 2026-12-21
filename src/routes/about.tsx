@@ -49,8 +49,10 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p className="space-y-2">
               <span className="block">
-                The 2 below stories, Restaurant and Bar Owners going nuts to open for business,
-                contributed to our Corporate direction, to date.
+                The below stories about real, Restaurant and Bar Owners desperately operating their
+                Businesses without Penthouse Advisors INC., consultation definitely contributed to
+                our Corporate decision to Help Correct and Advise Restaurant, Food Market and Bar
+                Owners, throughout Los Angeles County.
               </span>
             </p>
             <p className="space-y-2">
