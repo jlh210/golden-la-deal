@@ -120,9 +120,10 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 <strong>
-                  <span className="italic">Example 2.</span> New Tenant Renovation prior to
-                  contacting the Health Department and getting hit with buying left behind
-                  equipment. STORY ABOUT A REAL RESTAURANT OWNER GOING NUTS TO OPEN FOR BUSINESS.
+                  <span className="italic">Example 2.</span> New Restaurant Tenant gets scammed by
+                  Landlord to purchase all the left behind equipment, then Renovates the Restaurant
+                  prior to contacting the Health Department. THIS IS A STORY ABOUT A REAL RESTAURANT
+                  OWNER GOING NUTS TO OPEN FOR BUSINESS.
                 </strong>
               </span>
               <span className="block">
