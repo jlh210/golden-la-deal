@@ -106,7 +106,7 @@ const recentPermits = [
   },
   {
     addr: "Melrose Ave, Hollywood",
-    status: "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE",
+    status: "Supervising the buildout of a Small “Grab and Go” Food Stop - Pending",
   },
   { addr: "Riverside Dr., Burbank, Restaurant", status: "Restaurant Remodel Pending" },
   { addr: "Woodland Hills, Meat Market", status: '"Change of Use" & Health Dept Permit, Pending' },
@@ -172,7 +172,7 @@ const statusStyle: Record<string, string> = {
     "bg-foreground/10 text-foreground/85 border-border",
   "Change of Use, followed by ABC 41 Licensing, Pending":
     "bg-foreground/10 text-foreground/85 border-border",
-  "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE":
+  "Supervising the buildout of a Small “Grab and Go” Food Stop - Pending":
     "bg-foreground/10 text-foreground/85 border-border",
   "Change of Use Pending, followed by Alcohol Licensing":
     "bg-foreground/10 text-foreground/85 border-border",
