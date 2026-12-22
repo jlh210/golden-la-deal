@@ -241,6 +241,42 @@ function PermittingPage() {
         </div>
       </section>
 
+      {/* Recent permits */}
+      <section className="border-t border-border bg-card">
+        <div className="container-x py-16 md:py-20">
+          <p className="text-xs font-semibold uppercase tracking-widest text-gold">
+            Selected Permit Work
+          </p>
+          <h2 className="mt-2 text-3xl md:text-4xl font-display font-bold">
+            Files we've shepherded through.
+          </h2>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            Examples retained from our published service history. Status labels describe the
+            recorded project stage and are not a live agency feed. Addresses are abbreviated,
+            and brands are not disclosed to customers.
+          </p>
+          <div className="mt-8 grid gap-3 md:grid-cols-2">
+            {recentPermits.map((r, i) => (
+              <div
+                key={i}
+                className={`flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-lg border p-4 ${
+                  /pending/i.test(r.status)
+                    ? "border-green-500/30 bg-green-500/10"
+                    : "border-gray-500/30 bg-gray-500/10"
+                }`}
+              >
+                <div className="font-semibold text-sm">{r.addr}</div>
+                <span
+                  className={`max-w-full rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
+                >
+                  {r.status}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="container-x py-16 md:py-20 grid gap-6 lg:grid-cols-2">
         {scope.map((c) => (
           <div
@@ -281,42 +317,6 @@ function PermittingPage() {
               and remove the red tags, followed by clearance.
             </li>
           </ol>
-        </div>
-      </section>
-
-      {/* Recent permits */}
-      <section className="border-t border-border bg-card">
-        <div className="container-x py-16 md:py-20">
-          <p className="text-xs font-semibold uppercase tracking-widest text-gold">
-            Selected Permit Work
-          </p>
-          <h2 className="mt-2 text-3xl md:text-4xl font-display font-bold">
-            Files we've shepherded through.
-          </h2>
-          <p className="mt-3 max-w-2xl text-muted-foreground">
-            Examples retained from our published service history. Status labels describe the
-            recorded project stage and are not a live agency feed. Addresses are abbreviated,
-            and brands are not disclosed to customers.
-          </p>
-          <div className="mt-8 grid gap-3 md:grid-cols-2">
-            {recentPermits.map((r, i) => (
-              <div
-                key={i}
-                className={`flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-lg border p-4 ${
-                  /pending/i.test(r.status)
-                    ? "border-green-500/30 bg-green-500/10"
-                    : "border-gray-500/30 bg-gray-500/10"
-                }`}
-              >
-                <div className="font-semibold text-sm">{r.addr}</div>
-                <span
-                  className={`max-w-full rounded-full border px-3 py-1 text-xs font-semibold ${statusStyle[r.status]}`}
-                >
-                  {r.status}
-                </span>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
