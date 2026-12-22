@@ -119,7 +119,7 @@ const recentPermits = [
   },
   { addr: "Rosecrans Ave., Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
   {
-    addr: "La Cienega, Japanese Restaurant",
+    addr: "La Cienega, Los Angeles, Japanese Restaurant",
     status: "Change of Use, followed by ABC 41 Licensing, Pending",
   },
   {
