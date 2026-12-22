@@ -101,6 +101,10 @@ const scope = [
 
 const recentPermits = [
   {
+    addr: "Ventura Blvd, Chatsworth, Indian Restaurant",
+    status: '"Change of Ownership" & Health Dept Permit, Pending',
+  },
+  {
     addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
     status: "Supervising the buildout of a large “Grab and Go” Food Stop - Pending",
   },
@@ -155,6 +159,8 @@ const statusStyle: Record<string, string> = {
   "Equipment Review Completed 11/24/26": "bg-gold/15 text-gold border-gold/40",
   "Red Tag Removed, Health Dept Permit Issued": "bg-gold/15 text-gold border-gold/40",
   '"Change of Use" & Health Dept Permit, Pending':
+    "bg-foreground/10 text-foreground/85 border-border",
+  '"Change of Ownership" & Health Dept Permit, Pending':
     "bg-foreground/10 text-foreground/85 border-border",
   "Red Tag Removed, Health Dept Permit Issuance Complete": "bg-gold/15 text-gold border-gold/40",
   "Red Tagged, Work Completed, Restaurant Open": "bg-gold/15 text-gold border-gold/40",
