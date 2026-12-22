@@ -87,11 +87,6 @@ const recent = [
     status: "Issuance Pending",
   },
   {
-    addr: "1831 S La Cienega",
-    type: "Type 41",
-    status: "Change of Use Pending, followed by Alcohol Licensing",
-  },
-  {
     addr: "14120 Ventura Blvd. Unit E, Sherman Oaks",
     type: "Type 41",
     status: "Issuance Pending",
