@@ -181,6 +181,7 @@ export const listings: Listing[] = [
         body: "The Restaurant is Open, Fully Equipped and Permitted, Dine-In. The Restaurant Cooks and Bakes for the Coffee Cafe on Wilshire Blvd., in West Los Angeles.",
         bullets: [
           "Open, Fully Equipped and Permitted",
+          "Red Tag Removed, Health Dept Permit Issued",
           "Dine-In",
           "Large Walk-In fridge",
           "18 foot hood",
@@ -204,6 +205,7 @@ export const listings: Listing[] = [
       "Two Restaurants Price of One, Sold together",
       "Restaurant and Coffee Cafe combined for sale",
       "Santa Monica Restaurant: Open, Fully Equipped and Permitted, Dine-In",
+      "Santa Monica Restaurant: Red Tag Removed, Health Dept Permit Issued",
       "Santa Monica Restaurant: Large Walk-In fridge, 18 foot hood",
       "Santa Monica Restaurant: Shopping Center Parking Lot",
       "Santa Monica Restaurant: Rent approximately $6,500",
