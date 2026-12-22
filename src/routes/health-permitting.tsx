@@ -117,7 +117,7 @@ const recentPermits = [
     addr: "Ventura Blvd., Woodland Hills, Meat Market",
     status: '"Change of Use" & Health Dept Permit, Pending',
   },
-  { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
+  { addr: "Rosecrans Ave., Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
   {
     addr: "La Cienega, Japanese Restaurant",
     status: "Change of Use, followed by ABC 41 Licensing, Pending",
