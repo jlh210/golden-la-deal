@@ -100,6 +100,14 @@ const scope = [
 ];
 
 const recentPermits = [
+  {
+    addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
+    status: "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE",
+  },
+  {
+    addr: "Melrose Ave, Hollywood",
+    status: "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE",
+  },
   { addr: "Riverside Dr., Burbank, Restaurant", status: "Restaurant Remodel Pending" },
   { addr: "Woodland Hills, Meat Market", status: '"Change of Use" & Health Dept Permit, Pending' },
   { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
@@ -137,14 +145,6 @@ const recentPermits = [
     status: "Brought to Code Compliance, Change of Ownership, Permit Issuance",
   },
   { addr: "Mar Vista, Los Angeles, Restaurant", status: "Health Dept Inspection Approval" },
-  {
-    addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
-    status: "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE",
-  },
-  {
-    addr: "Melrose Ave, Hollywood",
-    status: "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE",
-  },
 ];
 
 const statusStyle: Record<string, string> = {
