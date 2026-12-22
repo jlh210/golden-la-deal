@@ -113,7 +113,10 @@ const recentPermits = [
     status: "Supervising the buildout of a Small “Grab and Go” Food Stop - Pending",
   },
   { addr: "Riverside Dr., Burbank, Restaurant", status: "Restaurant Remodel Pending" },
-  { addr: "Woodland Hills, Meat Market", status: '"Change of Use" & Health Dept Permit, Pending' },
+  {
+    addr: "Ventura Blvd., Woodland Hills, Meat Market",
+    status: '"Change of Use" & Health Dept Permit, Pending',
+  },
   { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
   {
     addr: "La Cienega, Japanese Restaurant",
