@@ -102,7 +102,7 @@ const scope = [
 const recentPermits = [
   {
     addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
-    status: "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE",
+    status: "Supervising the buildout of a large “Grab and Go” Food Stop - Pending",
   },
   {
     addr: "Melrose Ave, Hollywood",
@@ -166,7 +166,7 @@ const statusStyle: Record<string, string> = {
     "bg-gold/15 text-gold border-gold/40",
   "Health Dept Inspection Pending": "bg-foreground/10 text-foreground/85 border-border",
   "Restaurant Remodel Pending": "bg-foreground/10 text-foreground/85 border-border",
-  "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE":
+  "Supervising the buildout of a large “Grab and Go” Food Stop - Pending":
     "bg-foreground/10 text-foreground/85 border-border",
   "Change of Use Pending, followed by ABC 41 Licensing":
     "bg-foreground/10 text-foreground/85 border-border",
