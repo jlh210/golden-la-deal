@@ -117,7 +117,7 @@ const recentPermits = [
   },
   {
     addr: "Hollywood Blvd, Breakfast Restaurant",
-    status: "Change of Use Pending, followed by ABC 41 Licensing",
+    status: "Change of Use, followed by ABC 41 Licensing, Pending",
   },
   { addr: "Sunset Blvd, Silver Lake", status: "Permit Approved Open" },
   { addr: "Pico Blvd, West LA", status: "Red Tag Corrected" },
