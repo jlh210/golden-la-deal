@@ -119,6 +119,10 @@ const recentPermits = [
   { addr: "Main St, Santa Monica", status: "Red Tag Corrected" },
   { addr: "Echo Park, Coffee Shop", status: "Equipment Review Completed 11/24/26" },
   { addr: "Santa Monica, Restaurant", status: "Red Tag Removed, Health Dept Permit Issued" },
+  {
+    addr: "Broadway, Santa Monica, Restaurant",
+    status: "Red Tags Removed, Building/Safety Approval, Health Dept Plan Check Approved",
+  },
   { addr: "West Los Angeles, Restaurant", status: "Red Tag Removed, Health Dept Permit Issuance Complete" },
   {
     addr: "Wilshire Blvd., West Los Angeles, Restaurant",
@@ -158,6 +162,8 @@ const statusStyle: Record<string, string> = {
   "Brought to Code Compliance, Change of Ownership, Permit Issuance":
     "bg-gold/15 text-gold border-gold/40",
   "Health Dept Inspection Approval": "bg-gold/15 text-gold border-gold/40",
+  "Red Tags Removed, Building/Safety Approval, Health Dept Plan Check Approved":
+    "bg-gold/15 text-gold border-gold/40",
   "Health Dept Inspection Pending": "bg-foreground/10 text-foreground/85 border-border",
   "Restaurant Remodel Pending": "bg-foreground/10 text-foreground/85 border-border",
   "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE":
