@@ -113,7 +113,7 @@ const recentPermits = [
   { addr: "Manhattan Beach, Pizza Restaurant", status: "Equipment Review Pending" },
   {
     addr: "La Cienega, Japanese Restaurant",
-    status: "Change of Use Pending, followed by ABC 41 Licensing",
+    status: "Change of Use, followed by ABC 41 Licensing, Pending",
   },
   {
     addr: "Hollywood Blvd, Breakfast Restaurant",
@@ -169,6 +169,8 @@ const statusStyle: Record<string, string> = {
   "Supervising the buildout of a large “Grab and Go” Food Stop - ACTIVE":
     "bg-foreground/10 text-foreground/85 border-border",
   "Change of Use Pending, followed by ABC 41 Licensing":
+    "bg-foreground/10 text-foreground/85 border-border",
+  "Change of Use, followed by ABC 41 Licensing, Pending":
     "bg-foreground/10 text-foreground/85 border-border",
   "Supervising the buildout of a Small “Grab and Go” Food Stop - ACTIVE":
     "bg-foreground/10 text-foreground/85 border-border",
