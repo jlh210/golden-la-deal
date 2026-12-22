@@ -111,10 +111,6 @@ const recentPermits = [
     addr: "Hollywood Blvd, Breakfast Restaurant",
     status: "Change of Use Pending, followed by ABC 41 Licensing",
   },
-  {
-    addr: "1831 S La Cienega",
-    status: "Change of Use Pending, followed by Alcohol Licensing",
-  },
   { addr: "Sunset Blvd, Silver Lake", status: "Permit Approved Open" },
   { addr: "Pico Blvd, West LA", status: "Red Tag Corrected" },
   { addr: "Ventura Blvd, Sherman Oaks", status: "Permit Approved Open" },
