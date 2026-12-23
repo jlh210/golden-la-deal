@@ -123,7 +123,7 @@ const recentPermits = [
     status: "Change of Use, followed by ABC 41 Licensing, Pending",
   },
   {
-    addr: "Hollywood Blvd, Breakfast Restaurant",
+    addr: "Hollywood Blvd, Hollywood, Breakfast Restaurant",
     status: "Change of Use, followed by ABC 41 Licensing, Pending",
   },
   { addr: "Sunset Blvd, Silver Lake", status: "Permit Approved Open" },
