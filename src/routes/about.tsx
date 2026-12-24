@@ -131,8 +131,8 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                A new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
-                existing left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Vacant,
+                The new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
+                existing, left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Vacant,
                 Second Generation Restaurant, advertised “for lease” in Los Angeles County.
               </span>
               <span className="block">
