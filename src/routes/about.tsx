@@ -142,7 +142,8 @@ function AboutPage() {
               <span className="block">
                 The Real Estate Agent set up lease signing with deposits, distributed keys for COP
                 (change of possession) received their commission from the Property Owner and
-                disappeared.
+                disappeared without adding additional disclosure on Restaurant remodeling and
+                permitting compliance.
               </span>
               <span className="block">
                 After remodeling gas equipment under the Hood (cook line), moving walls, and bringing
