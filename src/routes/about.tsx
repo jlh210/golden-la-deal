@@ -132,8 +132,8 @@ function AboutPage() {
               </span>
               <span className="block">
                 A new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
-                existing left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Second
-                Generation Restaurant for lease in Los Angeles County.
+                existing left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Vacant,
+                Second Generation Restaurant, advertised “for lease” in Los Angeles County.
               </span>
               <span className="block">
                 The New Tenant paid $65k to the Property Owner. Called “Key Money” understood as Money
