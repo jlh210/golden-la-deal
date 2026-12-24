@@ -100,11 +100,13 @@ function AboutPage() {
               <span className="block">(As fraud was now detected).</span>
             </p>
             <p className="space-y-2">
-              <span className="block">In any event, we took the job.</span>
-              <span className="block">Penthouse Advisors INC., services were quickly retained.</span>
               <span className="block">
-                We immediately ventured to the Los Angeles County, “Building and Safety” Plan Check
-                Supervisor.
+                We took the project helping this Bar Owner undo the mess he got into from lack of
+                non disclosure by the Real Estate Agent.
+              </span>
+              <span className="block">
+                Upon Penthouse Advisors INC., services retained under contract we immediately
+                ventured to the Los Angeles County, “Building and Safety” Plan Check Supervisor.
               </span>
               <span className="block">
                 During our investigation, we picked up a letter signed by the then Governor, stating
