@@ -49,9 +49,9 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
             <p className="space-y-2">
               <span className="block">
-                The below true stories contributed to shaping our Corporate direction in helping,
-                advising, correcting with fast resolutions Restaurant Owners and Bar Owners that got
-                themselves into big jams while doing Business, throughout Los Angeles County.
+                The 2 below stories of a Restaurant and Bar located in Los Angeles County contributed
+                to Penthouse Advisors INC., immediately helping, advising and correcting resolutions,
+                fast.
               </span>
             </p>
             <p className="space-y-2">
