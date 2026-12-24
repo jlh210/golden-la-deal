@@ -113,7 +113,7 @@ function AboutPage() {
                 any Restaurant, Food Market, and Bar closed over the 12 month period, whereby a
                 Health Department Permit and or CUB (Conditional Use Beverage) Permit had expired due
                 to the Covid Shut down, that License or Permit in question is to be reactivated by
-                this Letter.
+                this Letter, at $0 dollars.
               </span>
               <span className="block">
                 Penthouse Advisors INC., sent a copy of that Letter to the correct State “ABC” office
