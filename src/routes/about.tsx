@@ -39,12 +39,12 @@ function AboutPage() {
       <PageHero eyebrow="About Us" title="Penthouse Advisors Inc" hideHeadingCta>
         <div className="max-w-3xl space-y-5 text-foreground leading-relaxed">
           <p>
-            Penthouse Advisors Inc., a California Corporation and Family Business located in Santa
-            Monica, was created by Richard Stein, Roschard Paticchio-Stein and Rosanna Paticchio,
-            focusing on Restaurant, Food Market, Bar, Health Department Permitting, Alcohol
-            Licensing, Code Compliant remodeling, Acquisitions and Sales entirely throughout Los
-            Angeles County. The Entity was officially filed on June 29, 2021 and maintains an active
-            filing status.
+            Penthouse Advisors Inc., a California Corporation, located in Santa Monica, created by
+            Richard Stein, Roschard Paticchio-Stein and Rosanna Paticchio, as a Family Business,
+            focusing on “Restaurant, Food Market, Bar”, Health Department Permit compliance, Alcohol
+            Licensing, Equipment Review, Restaurant Remodel, Acquisitions and Sales entirely
+            throughout Los Angeles County. The Entity was officially filed on June 29, 2021 and
+            maintains an active filing status.
           </p>
           <div className="space-y-4 pt-8">
             <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
