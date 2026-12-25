@@ -120,6 +120,9 @@ function AboutPage() {
                 and had the Type 48 Liquor License transferred into the new Bar location allowing for
                 the new tenant to finally and quickly open for business.
               </span>
+              <span className="block">
+                <strong>Our Client Saved approximately $85,000.</strong>
+              </span>
             </p>
             <p className="space-y-2">
               <span className="block">
