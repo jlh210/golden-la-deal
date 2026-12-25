@@ -57,7 +57,7 @@ export const listings: Listing[] = [
     price: "$305,000",
     offerPrice: 305000,
     priceNote: "Asset Sale · Listed For Sale",
-    leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
+    leaseType: "Kitchen · Fully equipped",
     badge: "Asset Sale",
     description:
       "“Pick Up” Kitchen, Fully Equipped kitchen in the heart of Westwood Village. Full Front Patio for Dining.",
@@ -86,7 +86,7 @@ export const listings: Listing[] = [
       "Listed For Sale $305,000",
       "Chinese “Pick Up” Kitchen",
       "Top Cook-Line",
-      "Large Hoods for cooking dim sum Chinese dishes",
+      "Large Hoods for cooking",
       "Newly Built to High Standards",
       "Full Front Patio for Dining",
       "Heart of Westwood Village, next to UCLA",
