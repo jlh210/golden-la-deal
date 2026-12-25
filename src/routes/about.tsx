@@ -50,9 +50,10 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">OUR CORPORATE STORY:</h2>
             <p className="space-y-2">
               <span className="block">
-                The below stories about the Owners of a Restaurant and Bar located in Los Angeles
-                County contributed to Penthouse Advisors INC., development and specialization in
-                licensing and permit corrections with fast resolutions.
+                The below 2 stories about a Bar Owner and Restaurant Owner within Los Angeles County
+                desperately trying to Open up for Business made it transparent our Restaurant
+                Business Consultation Services on Leasing, Key Money, Buying, Selling, Alcohol
+                Licensing and Health Department Permit Compliance was in serious demand for Help.
               </span>
             </p>
             <p className="space-y-2">
