@@ -61,31 +61,25 @@ export const listings: Listing[] = [
     leaseType: "Dim Sum Chinese Kitchen · Fully equipped",
     badge: "Asset Sale",
     description:
-      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards. Full Front Patio for Dining.",
+      "“Pick Up” Kitchen, Fully Equipped kitchen in the heart of Westwood Village. Full Front Patio for Dining.",
     longDescription: [
-      "“Pick Up” Kitchen. Top Cook-Line, Large Hoods for cooking dim sum Chinese dishes. Newly Built to High Standards.",
-      "A Fully Equipped dim sum Chinese kitchen in the heart of Westwood Village, ready for your vision. Full Front Patio for Dining.",
-      "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
-      "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
+      "“Pick Up” Kitchen, Fully Equipped kitchen in the heart of Westwood Village. Full Front Patio for Dining.",
+      "Westwood Village sits right next to UCLA.",
+      "Asset sale of a Top Cook Line and fully equipped kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. That means you’ll be close to students, faculty, and the surrounding local communities.",
+      "Lively area where people are always looking for quick, satisfying food they can grab and go.",
     ],
     sections: [
       {
         heading: "Kitchen & Equipment",
-        body: "A Fully Equipped dim sum Chinese kitchen, Newly Built to High Standards.",
-        bullets: [
-          "Top Cook-Line",
-          "Large Hoods for cooking dim sum Chinese dishes",
-          "Newly Built to High Standards",
-          "Full Front Patio for Dining",
-        ],
+        body: "“Pick Up” Kitchen, Fully Equipped kitchen in the heart of Westwood Village. Full Front Patio for Dining.",
       },
       {
         heading: "Location",
-        body: "Westwood Village sits right next to UCLA. That means you’ll be close to students, faculty, and the surrounding local communities. It’s a lively area where people are always looking for quick, satisfying food they can grab and go.",
+        body: "Westwood Village sits right next to UCLA. Lively area where people are always looking for quick, satisfying food they can grab and go.",
       },
       {
         heading: "Deal Structure",
-        body: "This is an asset sale of a Top Cook Line and fully equipped dim sum Chinese kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
+        body: "Asset sale of a Top Cook Line and fully equipped kitchen and related assets built for a pick-up concept to new standards. The operating business is not for sale, so you’ll be starting fresh with your own brand, menu, and approach. Listed For Sale $305,000.",
       },
     ],
     features: [
