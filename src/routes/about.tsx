@@ -51,9 +51,10 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 The below 2 stories about a Bar Owner and Restaurant Owner within Los Angeles County
-                desperately trying to Open up for Business made it transparent our Restaurant
-                Business Consultation Services on Leasing, Key Money, Buying, Selling, Alcohol
-                Licensing and Health Department Permit Compliance was in serious demand for Help.
+                desperately trying to Open Up for Business made it transparent our Restaurant
+                Business Consultation Services and execution with fast resolutions on Leasing, Key
+                Money, Buying, Selling, Alcohol Licensing and Health Department Permit Compliance
+                was in serious demand for Help.
               </span>
             </p>
             <p className="space-y-2">
