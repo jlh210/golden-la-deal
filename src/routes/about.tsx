@@ -50,7 +50,7 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">OUR CORPORATE STORY:</h2>
             <p className="space-y-2">
               <span className="block">
-                The below 2 stories about a Bar Owner and Restaurant Owner within Los Angeles County
+                The below 2 stories about a Bar Owner and Restaurant Owner within Los Angeles County,
                 desperately trying to Open Up for Business made it transparent our Restaurant,
                 Business Consultation Services and fast execution on Leasing, Key Money Tricks,
                 Sales, Acquisitions, Alcohol Licensing and Health Department Permit Code Compliance
