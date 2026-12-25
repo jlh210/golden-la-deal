@@ -191,6 +191,9 @@ function AboutPage() {
                 Restaurants, cannot be a condition to the Lease, (lease signing) a deal was agreed to
                 with the Property Owner, Done.
               </span>
+              <span className="block">
+                <strong>Our Client Saved approximately $65,000.</strong>
+              </span>
             </p>
             <div>
               <div
