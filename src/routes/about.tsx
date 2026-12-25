@@ -47,7 +47,7 @@ function AboutPage() {
             maintains an active filing status.
           </p>
           <div className="space-y-4 pt-8">
-            <h2 className="font-display text-[26px] font-bold italic leading-tight">Corporate Story:</h2>
+            <h2 className="font-display text-[26px] font-bold italic leading-tight">OUR CORPORATE STORY:</h2>
             <p className="space-y-2">
               <span className="block">
                 The below stories about the Owners of a Restaurant and Bar located in Los Angeles
