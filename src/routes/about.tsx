@@ -69,12 +69,12 @@ function AboutPage() {
                 <strong>Our Client Saved approximately $85,000.</strong>
               </span>
               <span className="block">
-                A Bar Owner called Penthouse Advisors INC., FOR HELP. Lost his old bar due to the
-                property being sold and was left holding his Type 48 bar liquor license valued at
-                approximately $175,000 (at the time). As the story continued, a Downtown Los Angeles
-                Bar “For Lease” went out of Business due to the Covid shutdown. He knew this was a
-                fixture in the community, operating over 40 years, figuring the Bar Reputation and
-                location would work.
+                A Bar Owner called Penthouse Advisors INC., FOR HELP. As the story continued, this
+                Bar Owner lost his old bar due to the property being sold and was left holding a
+                Type 48 bar liquor license, valued at approximately $175,000 (at the time). He later
+                found in Downtown Los Angeles a Popular Bar “For Lease” that went out of Business due
+                to the Covid shutdown. This Operator figured the previous Bar Reputation, its
+                Location and cheep rent, would work as a start up.
               </span>
               <span className="block">
                 The Real-Estate Agent representing the Property Owner quickly set up tenant
