@@ -129,10 +129,10 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 <strong>
-                  <span className="italic">EXAMPLE 2.</span> NEW RESTAURANT TENANT GETS SCAMMED BY
+                  <span className="italic">EXAMPLE 2.</span> THIS IS A STORY ABOUT A REAL RESTAURANT
+                  OWNER GOING NUTS TO OPEN FOR BUSINESS. A NEW RESTAURANT TENANT GETS SCAMMED BY
                   LANDLORD TO PURCHASE ALL THE LEFT BEHIND EQUIPMENT, THEN RENOVATES THE RESTAURANT
-                  PRIOR TO CONTACTING THE HEALTH DEPARTMENT. THIS IS A STORY ABOUT A REAL RESTAURANT
-                  OWNER GOING NUTS TO OPEN FOR BUSINESS.
+                  PRIOR TO CONTACTING THE HEALTH DEPARTMENT.
                 </strong>
               </span>
               <span className="block">
