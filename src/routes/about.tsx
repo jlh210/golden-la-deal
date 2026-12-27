@@ -61,8 +61,8 @@ function AboutPage() {
               <span className="block">
                 <strong>
                   <span className="italic">EXAMPLE 1.</span> THIS IS A TRUE STORY ABOUT A NEW TENANT
-                  LEASING A BAR AND NOT GIVEN THE NECESSARY “DISCLOSURES” BY THE REAL ESTATE AGENT,
-                  PRIOR TO LEASE SIGNING.
+                  LEASING A BAR AND NOT GIVEN THE NECESSARY “DISCLOSURES” BY THE REAL ESTATE AGENT
+                  UNDER THE LANDLORDS DIRECTION, PRIOR TO LEASE SIGNING.
                 </strong>
               </span>
               <span className="block">
