@@ -140,6 +140,9 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
+                <strong>Our Client Saved approximately $65,000.</strong>
+              </span>
+              <span className="block">
                 The new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
                 existing, left behind Furniture, Fixtures, and Equipment, (FF&amp;E) in the Vacant,
                 Second Generation Restaurant, advertised “for lease” in Los Angeles County.
@@ -196,9 +199,6 @@ function AboutPage() {
                 Under the provision, “Key Money” charged to New Tenants for Vacant, Second Generation
                 Restaurants, cannot be a condition to the Lease, (lease signing) a deal was agreed to
                 with the Property Owner, Done.
-              </span>
-              <span className="block">
-                <strong>Our Client Saved approximately $65,000.</strong>
               </span>
             </p>
             <div>
