@@ -66,6 +66,9 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
+                <strong>Our Client Saved approximately $85,000.</strong>
+              </span>
+              <span className="block">
                 A Bar Owner called Penthouse Advisors INC., FOR HELP. Lost his old bar due to the
                 property being sold and was left holding his Type 48 bar liquor license valued at
                 approximately $175,000 (at the time). As his story continued, a San Fernando Valley
