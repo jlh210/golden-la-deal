@@ -286,9 +286,6 @@ function Footer() {
             <h2 className="pa-footer-subhead">Additional Expertise</h2>
             <ul>
               <li>
-                <Link to="/commercial-property-management">Commercial Property Management</Link>
-              </li>
-              <li>
                 <Link to="/e2-visa-europe">International Restaurant Buyers</Link>
               </li>
             </ul>
