@@ -8,7 +8,6 @@ import {
   Lock,
   Search,
   Plane,
-  Building2,
   Home,
   FileSearch,
   Handshake,
@@ -118,13 +117,6 @@ export const services: Service[] = [
     title: "Buyer / Tenant Resolutions",
     short: "Stuck mid-deal? We resolve landlord, lease, escrow and permit issues.",
     icon: Handshake,
-  },
-  {
-    slug: "commercial-property-management",
-    to: "/commercial-property-management",
-    title: "Commercial Property Management",
-    short: "Management for LA landlords and investors.",
-    icon: Building2,
   },
 ];
 
