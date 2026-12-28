@@ -50,10 +50,9 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">OUR CORPORATE STORY:</h2>
             <p className="space-y-2">
               <span className="block">
-                Penthouse Advisors INC., Restaurant, Health Department Code Compliance “Do It Now”
-                Service and Bar, Alcohol Licensing with the State of CA., quickly responded to a Bar
-                Owner and Restaurant Owner calls for Help to desperately Open for Business within Los
-                Angeles County.
+                Penthouse Advisors INC., acted quickly when a Bar Owner and Restaurant Owner called us
+                for Help to Open for Business. We service Los Angeles County with “Do It Now” Health
+                Department Code Compliance and Bar, Alcohol Licensing services.
               </span>
             </p>
             <p className="space-y-2">
