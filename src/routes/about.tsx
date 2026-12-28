@@ -137,7 +137,7 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                <strong>Our Client Saved approximately $65,000.</strong>
+                <strong>We saved our Customer approximately $65,000.</strong>
               </span>
               <span className="block">
                 The new tenant was instructed by the Property Owner’s Real Estate Agent to pay for the
