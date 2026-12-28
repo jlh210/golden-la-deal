@@ -65,7 +65,7 @@ function AboutPage() {
                 </strong>
               </span>
               <span className="block">
-                <strong>Our Client Saved approximately $85,000.</strong>
+                <strong>We saved our Customer approximately $85,000.</strong>
               </span>
               <span className="block">
                 A Bar Owner called Penthouse Advisors INC., FOR HELP. As the story continued, this
