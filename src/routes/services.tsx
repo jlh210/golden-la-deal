@@ -41,12 +41,12 @@ function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="Penthouse Advisors Inc."
-        subtitle={
-          <strong className="text-foreground">Our services at a glance:</strong>
-        }
       />
 
       <section className="container-x py-16 md:py-20">
+        <h2 className="mb-8 text-2xl md:text-3xl font-display font-bold text-foreground">
+          Our services at a glance:
+        </h2>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s, i) => (
             <Link
