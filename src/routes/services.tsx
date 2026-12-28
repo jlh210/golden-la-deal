@@ -98,42 +98,6 @@ function ServicesPage() {
         </div>
 
         <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
-          <h2 className="text-xl font-display font-bold">
-            Door Knocking for Film Locations
-          </h2>
-          <p className="mt-1 text-sm font-semibold text-gold">$2,990 per script, valid for one year</p>
-          <h3 className="mt-4 text-base font-display font-bold">Research the Location</h3>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
-            <li>
-              Understand each location's role in the film, then negotiate a location fee with the
-              Retail Owner or Landlord covering set dressing, wardrobe, rehearsals, shoot days,
-              breakdown and clean up.
-            </li>
-            <li>
-              Review the site's filming history.
-            </li>
-            <li>
-              Knock at appropriate times, avoiding early mornings and late evenings.
-            </li>
-            <li>
-              Answer the owner's questions about the project.
-            </li>
-            <li>
-              Check local filming regulations.
-            </li>
-            <li>
-              Set up a Location Tour for the Director and Producer.
-            </li>
-          </ul>
-          <Link
-            to="/contact"
-            className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-gold"
-          >
-            Inquire <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </div>
-
-        <div className="mt-12 rounded-xl border border-border bg-card p-7 shadow-elegant">
           <h2 className="text-xl font-display font-bold">Restaurant Remodel Supervision</h2>
           <p className="mt-1 text-sm font-semibold text-gold">$2,990</p>
           <Link
