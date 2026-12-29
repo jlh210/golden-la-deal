@@ -50,12 +50,13 @@ function AboutPage() {
             <h2 className="font-display text-[26px] font-bold italic leading-tight">OUR CORPORATE STORY:</h2>
             <p className="space-y-2">
               <span className="block">
-                After receiving calls by the below, Bar Owner and Restaurant Owner for help in Opening
-                for Business, our investigations found both parties did not receive the proper
-                “Real-estate Disclosure” prior to lease signing, and was responsible for the prevention
-                of opening for Business. Upon Penthouse Advisors INC., being retained, fast resolutions
-                were exercised with successful actions implemented by our “Do It Now” Health Department
-                Code Compliance and Alcohol Licensing services.
+                After receiving calls from the below, Bar Owner and Restaurant Owner requesting help to
+                Open for Business prior to Penthouse Advisors INC., retained for advise, with resolutions
+                followed by exercising successful actions implemented by our “Do It Now” Health
+                Department Code Compliance and Alcohol Licensing services our investigations found both
+                parties did not receive the proper “Real-Estate Disclosure” prior to lease signing, and
+                were equally responsible for the prevention of our Customers ability to open for
+                Business.
               </span>
             </p>
             <p className="space-y-2">
