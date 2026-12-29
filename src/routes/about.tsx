@@ -132,7 +132,7 @@ function AboutPage() {
             <p className="space-y-2">
               <span className="block">
                 <strong>
-                  <span className="italic">EXAMPLE 2.</span> THIS IS A TRUE STORY ABOUT A NEW TENANT,
+                  <span className="italic">RESTAURANT OWNER:</span> THIS IS A TRUE STORY ABOUT A NEW TENANT,
                   LEASING A VACANT, FULLY EQUIPPED, SECOND GENERATION RESTAURANT THAT GOT SCAMMED BY
                   REAL ESTATE AGENT UNDER THE LANDLORDS DIRECTION TO PURCHASE ALL THE LEFT BEHIND,
                   EQUIPMENT AND FAILURE TO DISCLOSE RESTAURANT REMODELING, HEALTH DEPARTMENT CODE
