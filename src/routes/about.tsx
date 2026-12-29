@@ -53,8 +53,8 @@ function AboutPage() {
                 After receiving calls by the below, Bar Owner and Restaurant Owner for help in Opening
                 for Business, our investigations found both parties did not receive the proper
                 “Real-estate Disclosure” prior to lease signing, and was responsible for the prevention
-                of conducting Business. Upon Penthouse Advisors INC., being retained, fast resolutions
-                with exercised successful action was implemented by our “Do It Now” Health Department
+                of opening for Business. Upon Penthouse Advisors INC., being retained, fast resolutions
+                were exercised with successful actions implemented by our “Do It Now” Health Department
                 Code Compliance and Alcohol Licensing services.
               </span>
             </p>
