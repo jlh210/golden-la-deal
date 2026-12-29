@@ -55,7 +55,7 @@ function AboutPage() {
                 “Real-estate Disclosure” prior to lease signing, and was responsible for the prevention
                 of conducting Business. Upon Penthouse Advisors INC., being retained, fast resolutions
                 with exercised successful action was implemented by our “Do It Now” Health Department
-                Code Compliance and Bar, Alcohol Licensing services.
+                Code Compliance and Alcohol Licensing services.
               </span>
             </p>
             <p className="space-y-2">
