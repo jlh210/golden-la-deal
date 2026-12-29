@@ -180,10 +180,7 @@ function AboutPage() {
               </span>
               <span className="block">
                 Penthouse Advisors INC., then had the Blueprints Stamped, performed a Pre-Health
-                Department code compliant inspection of the premises.
-              </span>
-              <span className="block">
-                Upon our approval we set up a “final inspection” with the assigned inspector and
+                Department code compliant inspection of the premises. Upon our approval we set up a “final inspection” with the assigned inspector and
                 received Health Department Permit Issuance, allowing the new tenant to open for
                 business.
               </span>
