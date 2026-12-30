@@ -204,10 +204,28 @@ function TopBar() {
     <div className="pa-topbar">
       <div className="pa-shell pa-topbar-inner">
         <p>
-          <Link to="/contact">
-            Have Questions?{" "}
-            <strong>Book a Consultation Now</strong>
-          </Link>
+          <strong>Need Business Advise &amp; Solutions, Fast?</strong>{" "}
+          <strong>
+            <em>
+              Click &ldquo;<Link to="/contact">Have Questions</Link>&rdquo; to Book a 30-Minute $35
+              mobile-to-mobile consultation for real answers on restaurants, properties, and city
+              matters.
+            </em>
+          </strong>
+        </p>
+        <p>
+          <a href={PHONE_HREF}>Other Matters: Call or Text:</a>{" "}
+          <strong>
+            <a href={PHONE_HREF}>Richard Stein COO · Roschard Paticchio-Stein CEO</a>
+          </strong>{" "}
+          Mobile: <a href={PHONE_HREF}>{PHONE}</a>
+        </p>
+        <p>
+          <a href={EMAIL_HREF}>{EMAIL}</a>
+        </p>
+        <p>{HOURS}</p>
+        <p>
+          <strong>Thank you,</strong>
         </p>
       </div>
     </div>
