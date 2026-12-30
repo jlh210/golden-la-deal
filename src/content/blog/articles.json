@@ -1,5 +1,277 @@
 [
   {
+    "slug": "restaurant-buyer-liabilities-california",
+    "title": "What Liabilities Should You Check Before Buying a California Restaurant?",
+    "seoTitle": "California Restaurant Buyer Liabilities: What to Check",
+    "description": "Before buying a Los Angeles restaurant, find out which debts, liens, contracts and employment claims could affect your price, terms or decision to close.",
+    "answer": "Before buying a California restaurant, identify what you are agreeing to take on and what could affect you even if the purchase agreement excludes it. For a Los Angeles deal, review seller debts and claims, CDTFA tax clearance, equipment ownership and liens, contracts and customer credits, and employment exposure. For each issue, record who will verify it, what evidence will resolve it, and whether it should change the price, the terms or your decision to close.",
+    "keywords": [
+      "California restaurant buyer liabilities",
+      "Los Angeles restaurant purchase due diligence",
+      "restaurant asset purchase liabilities",
+      "CDTFA tax clearance restaurant purchase",
+      "restaurant equipment lien search"
+    ],
+    "categoryLabel": "Buyer due diligence",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "readMinutes": 8,
+    "keyTakeaways": [
+      "Use the purchase agreement to list what you assume and what the seller retains. Ask counsel to review separately any exposure that the agreement alone may not resolve.",
+      "Track CDTFA clearance and equipment releases separately. A tax clearance does not establish that the seller owns the equipment free of a lender’s claim.",
+      "Reconcile gift cards, catering deposits and other customer credits with the seller’s records and the obligations you expect to honor after closing.",
+      "Use price to account for a verified cost. If you still need a consent, release or other proof, decide whether to make it a closing condition rather than guessing at a discount."
+    ],
+    "sections": [
+      {
+        "type": "h2",
+        "text": "Assumed obligations and existing claims",
+        "id": "section-1"
+      },
+      {
+        "type": "p",
+        "text": "An asset purchase agreement allocates obligations between buyer and seller, but it does not necessarily prevent a third party from asserting a claim. In an ownership-interest purchase, the acquired entity keeps its existing liabilities, including obligations that may not be obvious from its balance sheet. If you are buying assets, compare the schedules of assumed and excluded liabilities with the assets and contracts you expect to receive. Ask your attorney to identify any exposure that needs review apart from what the agreement says you will assume."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evidence to request: The draft purchase agreement and disclosure schedules, a current balance sheet, an unpaid-bills report showing how long invoices have been outstanding, debt and guaranty agreements, and a list of pending or threatened claims, judgments and settlements. For a significant claim, ask for the underlying documents and any insurer’s coverage response.",
+          "Who reviews it: Your transaction attorney checks who owes what and who might still assert a claim. Your accountant reconciles the amounts against the books. Your broker coordinates record requests and tracks gaps.",
+          "What can change the deal: Name each obligation you agree to assume and specify the cutoff date. For a seller obligation that matters to the deal, ask whether it needs to be paid or resolved before closing. If the seller promises to reimburse you for a later loss, ask how you would collect if the seller has already distributed the sale proceeds."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "California Department of Real Estate: Business Opportunities, form of sale and buyer evaluation",
+            "href": "https://www.dre.ca.gov/files/pdf/refbook/ref24.pdf"
+          },
+          {
+            "title": "CDTFA: Sales and Use Tax Regulation 1702, Successor’s Liability",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "CDTFA tax and fee clearance",
+        "id": "section-2"
+      },
+      {
+        "type": "p",
+        "text": "Under Sales and Use Tax Regulation 1702(a), a buyer who contracts to purchase a business or stock of goods for money, property or an assumption of liabilities must withhold enough of the purchase price to cover the seller’s covered sales and use tax liability, to the extent of that consideration and subject to the regulation’s exclusions. Calling the deal an asset sale does not determine whether the rule applies. Under Revenue and Taxation Code section 6812, failing to withhold as required can make the buyer personally liable for the amount that should have been withheld, capped at the purchase price expressed in money. A CDTFA Certificate of Payment stating that no covered amounts are due releases the applicable withholding obligation. It does not clear payroll tax issues, vendor debts or private liens."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evidence to request: The seller’s relevant CDTFA account information, filings, notices and audit or payment-plan correspondence. Ask for the clearance request, any CDTFA response and the certificate when available. Verify that the request identifies the correct seller and all locations you are acquiring.",
+          "Who reviews it: Your accountant reviews tax records and flags gaps. Your attorney assesses whether withholding applies and what documentation addresses it. Confirm who will request clearance and how the escrow holder will document any agency-directed withholding or payment.",
+          "What can change the deal: If clearance is pending or CDTFA identifies an amount due, have counsel and escrow confirm what must be withheld, what may be paid out, and what evidence permits release. A pending request or the seller’s own payment confirmation is not the same as a CDTFA-issued receipt showing that the covered amount was paid, which section 6811 recognizes for sales and use tax. Under Regulation 1702(c), the buyer is released from further withholding if CDTFA neither issues the certificate nor mails notice of the amount due within 60 days after the latest of three dates: CDTFA receives the buyer’s written request for the certificate, the sale takes place, or the seller’s records are made available for audit. Have counsel and escrow verify those conditions before disbursing on that basis."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "CDTFA Publication 74: Successor’s Liability and Tax and Fee Clearance",
+            "href": "https://cdtfa.ca.gov/formspubs/pub74/notifying-cdtfa.htm"
+          },
+          {
+            "title": "CDTFA: Sales and Use Tax Regulation 1702, Successor’s Liability",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html"
+          },
+          {
+            "title": "California Revenue and Taxation Code section 6811: Withholding by Purchaser",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6811.html"
+          },
+          {
+            "title": "California Revenue and Taxation Code section 6812: Liability of Purchaser and Release",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6812.html"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Equipment ownership, financing and liens",
+        "id": "section-3"
+      },
+      {
+        "type": "p",
+        "text": "Verify that the seller owns the equipment you are paying for and can deliver it on the agreed terms. An oven or walk-in may be on site but leased, financed or owned by the landlord. Under California Commercial Code section 9315, a security interest generally continues after a sale unless the secured party authorizes a sale free of that interest or an exception applies. A bill of sale is not a substitute for resolving a lender’s claim."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evidence to request: An equipment schedule with serial numbers where available, invoices, equipment leases and financing agreements. Ask for lien search results, lender payoff letters and written release terms. Match the collateral description to the equipment schedule, including any filing that describes collateral broadly rather than item by item.",
+          "Who reviews it: Have your broker help match the schedule to what is on site. Ask your attorney to direct the scope of Uniform Commercial Code (UCC) and other lien searches, interpret the results and confirm what release documents or filings are needed. Have escrow coordinate payoff and delivery under written instructions.",
+          "What can change the deal: Require a documented payoff and release, negotiate an approved equipment lease assignment, or exclude and reprice equipment the seller cannot deliver. If replacing an essential item would delay opening, weigh that cost and delay before agreeing to close."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "California Commercial Code section 9315",
+            "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=COM&sectionNum=9315."
+          },
+          {
+            "title": "California Department of Real Estate: Business Opportunities, escrow and lien searches",
+            "href": "https://www.dre.ca.gov/files/pdf/refbook/ref24.pdf"
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Contracts, lease balances and customer credits",
+        "id": "section-4"
+      },
+      {
+        "type": "p",
+        "text": "Verify which contracts can transfer, and separately determine who owes each pre-closing balance or customer commitment, including arrears, outstanding credits and refunds. Review the signed lease for transfer restrictions under California Civil Code section 1995.210, and review key supplier, equipment-service, point-of-sale, delivery and franchise agreements where applicable. Check assignment or change-of-control terms, required consents, outstanding defaults, personal guaranties and cancellation costs. Ask counsel which California gift-certificate rules apply and, separately, who must honor outstanding gift cards after the sale. Check catering deposits and other credits against their own terms. Reconciling the balances tells you how much is outstanding, not who owes it."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evidence to request: Signed agreements and amendments, current landlord and vendor statements, default notices and written consent terms. For customer commitments, request gift card and house-credit balances, catering and event bookings, deposit records, and any open refunds or chargebacks.",
+          "Who reviews it: Your attorney checks transfer terms and who may owe each balance or performance obligation. Your accountant reconciles outstanding credits and deposits against processor reports and the books. Your broker helps identify agreements you would need in place to operate.",
+          "What can change the deal: Condition closing on critical written consents and document who pays arrears or other amounts needed to resolve defaults. If you will honor prepaid bookings or credits, agree on the cutoff balance, who keeps deposits already collected, who handles refunds and whether the purchase price should reflect those commitments."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "California Civil Code section 1995.210: Lease Transfer Restrictions",
+            "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1995.210."
+          },
+          {
+            "title": "California Civil Code section 1749.5: Gift Certificates",
+            "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1749.5."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Employment claims and staffing decisions",
+        "id": "section-5"
+      },
+      {
+        "type": "p",
+        "text": "Under California Labor Code section 200.3, a qualifying successor is liable for covered wages, damages and penalties owed to the judgment debtor’s former workforce under a final judgment once the appeal period has expired and no appeal is pending. Any one of four tests can establish successorship: using substantially the same facilities or workforce to provide substantially the same services; having substantially the same owners or managers who control labor relations; employing as a managing agent someone who directly controlled the affected workers’ wages, hours or working conditions; or operating in the same industry with an owner, partner, officer or director who is an immediate family member of someone in one of those roles at the judgment debtor. The first test does not apply to employers that retain the workforce under Labor Code Chapter 4.5, beginning with section 1060. Ask employment counsel to check for judgments covered by this rule and, separately, to review pending claims and other possible bases for successor liability. Review the seller’s employment history separately from your plan to retain or hire staff. Do not assume that keeping staff automatically makes you liable or that hiring through a new entity removes the risk."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Evidence to request: An appropriately redacted employee roster, payroll and time records, tip and leave balances, wage complaints, judgments and settlements, workers’ compensation claim information, and any union or individual employment agreements. Use a secure process for sensitive records.",
+          "Who reviews it: Employment counsel assesses potential wage and successor claims and reviews the proposed staffing transition. Your accountant helps reconcile recorded amounts. Ask counsel to identify who will handle seller-side final pay and any accrued amounts, and whether retention, notice or bargaining questions apply to the specific operation.",
+          "What can change the deal: Document who handles identified amounts and what proof of resolution you need. If a material claim remains unresolved, ask counsel whether a targeted holdback or other protection fits the risk. If you cannot estimate the exposure or verify the evidence, consider extending diligence or declining to close."
+        ]
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "California Labor Code section 200.3",
+            "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=200.3."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which liabilities should change the price, the terms or whether you close?",
+        "id": "section-6"
+      },
+      {
+        "type": "p",
+        "text": "A verified liability you agree to assume can change the price, but unresolved tax withholding, equipment liens or lease defaults can change the terms or whether you close. Ask counsel and escrow to specify what evidence the deal requires before closing or releasing funds. For general guidance on weighing diligence findings, see Restaurant Due Diligence Findings: Proceed, Renegotiate or Pause?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Liability finding",
+          "Evidence to confirm before closing or disbursement"
+        ],
+        "rows": [
+          [
+            "CDTFA withholding is unresolved",
+            "Before releasing funds subject to withholding, have counsel and escrow verify the applicable CDTFA certificate, an agency-issued receipt for the covered sales and use tax amount, or evidence that the written-request release conditions have been met."
+          ],
+          [
+            "A secured party claims equipment included in the sale",
+            "Match the payoff and release documents, or the secured party’s written authorization to sell free of its interest, to the equipment you are buying. If release depends on payoff at closing, have escrow follow the agreed payoff instructions."
+          ],
+          [
+            "The lease shows arrears or a default",
+            "Obtain the landlord’s written statement of what must be paid or corrected, confirmation that the issue is resolved or will be resolved through escrow, and any required transfer consent."
+          ],
+          [
+            "You agree to honor prepaid bookings or customer credits",
+            "Reconcile the cutoff balance and document who keeps the deposits, fulfills the bookings or credits, and handles refunds. Specify any agreed price adjustment in the purchase agreement."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask your attorney to align the purchase agreement and escrow instructions with the evidence you require and when you need it. A tax clearance does not resolve a lien, and a landlord’s consent does not by itself confirm who pays arrears. A completed liability review shows what was verified and what risk you chose to accept. It is not a guarantee that no other claims exist."
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "title": "CDTFA: Sales and Use Tax Regulation 1702, Successor’s Liability",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html"
+          },
+          {
+            "title": "California Revenue and Taxation Code section 6811: Withholding by Purchaser",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutl/6811.html"
+          },
+          {
+            "title": "California Commercial Code section 9315",
+            "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=COM&sectionNum=9315."
+          },
+          {
+            "title": "Penthouse Advisors: Restaurant Due Diligence Findings: Proceed, Renegotiate or Pause?",
+            "href": "https://www.penthouseadvisors.com/blog/restaurant-buyer-due-diligence-checklist"
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I rely on the seller’s promise to pay all old bills?",
+        "a": "Do not rely on the seller’s promise alone. Ask your attorney which material obligations need independent evidence of payment or release and whether you could realistically collect from the seller if a claim comes up later."
+      },
+      {
+        "q": "Is a lien search enough to confirm that I will own the equipment?",
+        "a": "No. Pair the lien search with evidence of who owns each item, copies of leases and financing agreements, and any needed lender or lessor documents. Have counsel match the search results and release terms to the actual equipment being purchased."
+      },
+      {
+        "q": "Can a price credit substitute for a lender’s release?",
+        "a": "No. A price credit reduces what you pay the seller; it does not release the lender’s security interest. If the deal calls for equipment free of that interest, have counsel verify the lender’s release or written authorization covering the equipment, and have escrow coordinate any required payoff."
+      }
+    ],
+    "commercialParent": {
+      "title": "Buy a Restaurant in Los Angeles County",
+      "to": "/buy-a-restaurant"
+    },
+    "related": [
+      {
+        "title": "Restaurant Due Diligence Checklist",
+        "to": "/help/buying-a-restaurant/restaurant-due-diligence-checklist"
+      },
+      {
+        "title": "Restaurant Due Diligence Findings: Proceed, Renegotiate or Pause?",
+        "to": "/blog/restaurant-buyer-due-diligence-checklist"
+      },
+      {
+        "title": "How to Evaluate a Los Angeles Restaurant Lease as a Buyer",
+        "to": "/blog/evaluate-restaurant-lease-los-angeles-buyer-guide"
+      }
+    ],
+    "automationSlot": "2026-12-30"
+  },
+  {
     "slug": "assess-restaurant-reputation-customers-staff-before-buying",
     "title": "How to Assess Reputation, Regulars and Key Staff Before Buying a Los Angeles Restaurant",
     "seoTitle": "Buying an LA Restaurant? Assess Goodwill and Key Staff",
