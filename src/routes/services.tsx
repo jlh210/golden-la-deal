@@ -41,6 +41,7 @@ function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="Penthouse Advisors Inc."
+        showContactLines
       />
 
       <section className="container-x py-16 md:py-20">

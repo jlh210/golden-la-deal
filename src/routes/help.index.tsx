@@ -5,6 +5,7 @@ import { categories } from "@/content/help";
 import { knowledgeClusters } from "@/content/knowledge-clusters";
 import { breadcrumbScript, collectionScript, SITE_URL } from "@/lib/seo";
 import { HeadingCTA } from "@/components/site/HeadingCTA";
+import { ContactLines } from "@/components/site/ContactLines";
 export const Route = createFileRoute("/help/")({
   head: () => ({
     meta: [
@@ -45,6 +46,7 @@ function HelpHubPage() {
     <SiteLayout>
       <div className="pa-shell pa-knowledge">
         <header className="pa-knowledge-header">
+          <ContactLines />
           <p className="pa-kicker">Penthouse Advisors · Help Center</p>
           <h1>
             Restaurant Transaction

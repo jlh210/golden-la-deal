@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { HeadingCTA } from "@/components/site/HeadingCTA";
+import { ContactLines } from "@/components/site/ContactLines";
 import { ServiceHeroAside, useServiceHero } from "@/components/site/ServiceHeroAside";
 
 export function PageHero({
@@ -10,8 +11,10 @@ export function PageHero({
   subtitle,
   children,
   hideHeadingCta = false,
+  showContactLines = false,
 }: {
   hideHeadingCta?: boolean;
+  showContactLines?: boolean;
   eyebrow: string;
   lead?: string;
   title: string;
@@ -24,6 +27,7 @@ export function PageHero({
     <section className="bg-hero border-b border-border">
       <div className={`container-x py-14 md:py-20${hero ? " ph-svc-grid" : ""}`}>
         <div>
+          {showContactLines && <ContactLines />}
           <p className="text-xs font-semibold uppercase tracking-widest text-gold">{eyebrow}</p>
           <h1 className="mt-3 text-4xl md:text-6xl font-display font-extrabold leading-[1.05]">
             {lead && (
