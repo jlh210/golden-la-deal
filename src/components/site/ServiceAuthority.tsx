@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { CONSULTATION_LABEL } from "@/lib/consultation";
 import { HeadingCTA } from "@/components/site/HeadingCTA";
+import { ContactLines } from "@/components/site/ContactLines";
 import { ServiceHeroAside, useServiceHero } from "@/components/site/ServiceHeroAside";
 
 export interface ServiceAuthorityContent {
@@ -36,6 +37,7 @@ export function ServiceAuthorityHero({
             <span aria-hidden="true">/</span>
             <Link to="/services">Services</Link>
           </nav>
+          <ContactLines />
           <p className="pa-kicker">Penthouse Advisors · Los Angeles County</p>
           <h1>{content.title}</h1>
           <HeadingCTA />
