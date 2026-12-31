@@ -49,6 +49,55 @@ export type Listing = {
 
 export const listings: Listing[] = [
   {
+    id: "R-011",
+    slug: "open-permitted-restaurant-3-hoods-2300-sqft",
+    type: "Asset Sale",
+    title: "Open, Working, Permitted Restaurant, Clean Condition — 3 Hoods",
+    location: "Los Angeles, CA",
+    price: "$95,000",
+    offerPrice: 95000,
+    priceNote: "Asking $95,000 · Rent approximately $8,000 / month",
+    sqft: "Roughly 2,300 sq ft",
+    leaseType: "Restaurant · Open, Working & Permitted",
+    badge: "New",
+    description:
+      "Restaurant Open, Working, Permitted Restaurant, Clean Condition. 3 Hoods, different sizes. Roughly 2,300 sq ft. Rent approximately $8,000. 4 years remaining on the lease. Asking $95,000.",
+    longDescription: [
+      "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
+      "3 Hoods, different sizes.",
+      "Size: Roughly 2,300 sq ft.",
+      "Rent: Approximately $8,000. Lease Term Remaining: 4 Years.",
+      "Asking $95,000.",
+    ],
+    sections: [
+      {
+        heading: "Kitchen & Equipment",
+        body: "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
+        bullets: ["Open & Working Restaurant", "Permitted Restaurant", "Clean Condition", "3 Hoods, different sizes"],
+      },
+      {
+        heading: "Lease Terms",
+        body: "Rent approximately $8,000. 4 years remaining on the lease.",
+        bullets: [
+          "Rent: Approximately $8,000",
+          "Size: Roughly 2,300 sq ft",
+          "Lease Term Remaining: 4 Years",
+          "Asking $95,000",
+        ],
+      },
+    ],
+    features: [
+      "Open & Working Restaurant",
+      "Permitted Restaurant",
+      "Clean Condition",
+      "3 Hoods, different sizes",
+      "Size: Roughly 2,300 sq ft",
+      "Rent: Approximately $8,000",
+      "Lease Term Remaining: 4 Years",
+      "Asking $95,000",
+    ],
+  },
+  {
     id: "R-010",
     slug: "restaurant-equipped-with-wok-sunset-la-brea",
     type: "Asset Sale",
