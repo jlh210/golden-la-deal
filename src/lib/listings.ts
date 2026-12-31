@@ -8,6 +8,7 @@ import glendaleMediterranean1 from "@/assets/glendale-mediterranean-1.jpeg";
 import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
+import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
 
 export type SaleType =
   | "Business Sale"
@@ -89,6 +90,7 @@ export const listings: Listing[] = [
       "Full Front Patio for Dining",
       "Heart of Westwood Village, next to UCLA",
     ],
+    images: [pickUpKitchenWestwood1],
   },
   {
     id: "R-006",
