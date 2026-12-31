@@ -54,7 +54,7 @@ export const listings: Listing[] = [
     slug: "open-permitted-restaurant-3-hoods-2300-sqft",
     type: "Asset Sale",
     title: "Open, Working, Permitted Restaurant, Clean Condition — 3 Hoods",
-    location: "Los Angeles, CA",
+    location: "7140 De Soto Ave, Canoga Park, CA 91313",
     price: "$95,000",
     offerPrice: 95000,
     priceNote: "Asking $95,000 · Rent approximately $8,000 / month",
