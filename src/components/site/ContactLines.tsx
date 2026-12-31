@@ -19,9 +19,6 @@ export function ContactLines({ tone = "light" }: { tone?: "light" | "dark" }) {
         <a href={EMAIL_HREF}>{EMAIL}</a>
       </p>
       <p>{HOURS}</p>
-      <p>
-        <strong>Thank you,</strong>
-      </p>
     </div>
   );
 }
