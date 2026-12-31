@@ -9,6 +9,7 @@ import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
+import sunsetLaBreaRestaurant1 from "@/assets/sunset-la-brea-restaurant-1.jpg";
 
 export type SaleType =
   | "Business Sale"
@@ -51,19 +52,20 @@ export const listings: Listing[] = [
     id: "R-010",
     slug: "restaurant-equipped-with-wok-sunset-la-brea",
     type: "Asset Sale",
-    title: "Restaurant Equipped with Wok, Clean Condition",
+    title: "Open, Working, Permitted Restaurant, Clean Condition",
     location: "Corner of Sunset Blvd & La Brea Ave, Los Angeles, CA",
     coords: [34.0981, -118.3443],
     price: "$95,000",
     offerPrice: 95000,
     priceNote: "Asking $95,000 · Rent approximately $8,000 / month",
     sqft: "Roughly 1,300 sq ft",
-    leaseType: "Restaurant · Equipped with Wok",
+    leaseType: "Restaurant · Open, Working & Permitted",
     badge: "Available Now",
+    images: [sunsetLaBreaRestaurant1],
     description:
-      "Restaurant Equipped with Wok, Clean Condition. Corner of Sunset Blvd and La Brea. Hood Size: 15-20 ft. Roughly 1,300 sq ft. Rent approximately $8,000. 4 years remaining on the lease. Asking $95,000.",
+      "Restaurant Open, Working, Permitted Restaurant, Clean Condition. Corner of Sunset Blvd and La Brea. Hood Size: 15-20 ft. Roughly 1,300 sq ft. Rent approximately $8,000. 4 years remaining on the lease. Asking $95,000.",
     longDescription: [
-      "Restaurant Equipped with Wok, Clean Condition.",
+      "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
       "Corner of Sunset Blvd and La Brea.",
       "Hood Size: 15-20 ft. Size: Roughly 1,300 sq ft.",
       "Rent: Approximately $8,000. Lease Term Remaining: 4 Years.",
@@ -72,8 +74,8 @@ export const listings: Listing[] = [
     sections: [
       {
         heading: "Kitchen & Equipment",
-        body: "Restaurant Equipped with Wok, Clean Condition.",
-        bullets: ["Equipped with Wok", "Clean Condition", "Hood Size: 15-20 ft"],
+        body: "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
+        bullets: ["Open & Working Restaurant", "Permitted Restaurant", "Clean Condition", "Hood Size: 15-20 ft"],
       },
       {
         heading: "Location",
@@ -91,7 +93,8 @@ export const listings: Listing[] = [
       },
     ],
     features: [
-      "Equipped with Wok",
+      "Open & Working Restaurant",
+      "Permitted Restaurant",
       "Clean Condition",
       "Corner of Sunset Blvd and La Brea",
       "Hood Size: 15-20 ft",
