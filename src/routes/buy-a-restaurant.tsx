@@ -117,7 +117,7 @@ function BuyARestaurantPage() {
       ctaTitle="Ready to buy your next restaurant?"
       ctaBody="Tell us what you're looking for and we'll come back with real opportunities."
       topSection={
-        <section className="container-x pt-12 md:pt-16">
+        <section className="container-x py-8 md:py-10">
           <Link
             to="/restaurants-for-sale"
             className="group block rounded-2xl border border-gold/40 bg-card p-8 md:p-10 shadow-elegant hover:border-gold transition"
