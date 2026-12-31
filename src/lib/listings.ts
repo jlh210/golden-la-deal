@@ -4,8 +4,6 @@ import restaurantFullyEquipped1 from "@/assets/restaurant-fully-equipped-1.jpeg"
 import restaurantFullyEquipped2 from "@/assets/restaurant-fully-equipped-2.jpeg";
 import restaurantFullyEquipped3 from "@/assets/restaurant-fully-equipped-3.jpeg";
 import restaurantFullyEquipped4 from "@/assets/restaurant-fully-equipped-4.jpeg";
-import coffeeShopAssetSale1 from "@/assets/coffee-shop-asset-sale-1.webp";
-import coffeeCafeRestaurantCombined1 from "@/assets/coffee-cafe-restaurant-combined-1.webp";
 import glendaleMediterranean1 from "@/assets/glendale-mediterranean-1.jpeg";
 import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
@@ -150,63 +148,45 @@ export const listings: Listing[] = [
     id: "R-007",
     slug: "coffee-cafe-and-restaurant-combined-sale",
     type: "Asset Sale",
-    title: "Two Restaurants Price of One, Sold Together",
-    location:
-      "1612 Santa Monica Blvd, Santa Monica, CA 90404 & 12200 Wilshire Blvd, Los Angeles, CA 90025",
+    title: "Restaurant, Open, Fully Equipped, Permitted",
+    location: "1612 Santa Monica Blvd, Santa Monica, CA 90404",
     coords: [34.0257669, -118.4834686],
-    price: "$585,000",
-    offerPrice: 585000,
-    priceNote: "Two Restaurants, Price of One — sold together",
-    leaseType: "Restaurant + Coffee Cafe · Combined sale",
-    badge: "2 Locations",
+    priceNote: "Lease Assignment · Rent approximately $6,500 / month",
+    leaseType: "Restaurant · Lease Assignment",
+    badge: "Lease Assignment",
     description:
-      "Two Restaurants Price of One, Sold together. Restaurant and Coffee Cafe combined for sale. Beautiful Coffee on Wilshire Blvd in West Los Angeles and a Restaurant on Santa Monica Blvd. in Santa Monica CA. For Sale Combined.",
+      "Restaurant, Open, Fully Equipped, Permitted, Dine-In, Large Walk-In fridge, 18 foot hood, Shopping Center Parking Lot. Rent approximately $6,500. Lease Assignment.",
     longDescription: [
-      "Two Restaurants Price of One, Sold together.",
-      "Restaurant and Coffee Cafe combined for sale.",
-      "Beautiful Coffee on Wilshire Blvd in West Los Angeles and a Restaurant on Santa Monica Blvd. in Santa Monica CA. For Sale Combined.",
-      "The Restaurant Cooks and Bakes for the Coffee Cafe on Wilshire Blvd., in West Los Angeles.",
+      "Restaurant, Open, Fully Equipped, Permitted, Dine-In.",
+      "Large Walk-In fridge, 18 foot hood, Shopping Center Parking Lot.",
+      "Rent approximately $6,500.",
+      "Lease Assignment.",
     ],
     sections: [
       {
         heading: "Restaurant — 1612 Santa Monica Blvd, Santa Monica",
-        body: "The Restaurant is Open, Fully Equipped and Permitted, Dine-In. The Restaurant Cooks and Bakes for the Coffee Cafe on Wilshire Blvd., in West Los Angeles.",
+        body: "Restaurant, Open, Fully Equipped, Permitted, Dine-In. Rent approximately $6,500. Lease Assignment.",
         bullets: [
-          "Open, Fully Equipped and Permitted",
-          "Red Tag Removed, Health Dept Permit Issued",
+          "Open, Fully Equipped, Permitted",
           "Dine-In",
           "Large Walk-In fridge",
           "18 foot hood",
           "Shopping Center Parking Lot",
           "Rent approximately $6,500",
-        ],
-      },
-      {
-        heading: "Coffee Cafe — 12200 Wilshire Blvd, West Los Angeles, CA 90025",
-        body: "Beautiful Coffee Cafe on Wilshire Blvd in West Los Angeles. Turn Key. Open Permitted & ready.",
-        bullets: [
-          "Large walk-in refrigerator and Freezer",
-          "No Hood",
-          "Turn Key",
-          "Open Permitted & ready",
-          "Rent approximately $7,600",
+          "Lease Assignment",
         ],
       },
     ],
     features: [
-      "Two Restaurants Price of One, Sold together",
-      "Restaurant and Coffee Cafe combined for sale",
-      "Santa Monica Restaurant: Open, Fully Equipped and Permitted, Dine-In",
-      "Santa Monica Restaurant: Red Tag Removed, Health Dept Permit Issued",
-      "Santa Monica Restaurant: Large Walk-In fridge, 18 foot hood",
-      "Santa Monica Restaurant: Shopping Center Parking Lot",
-      "Santa Monica Restaurant: Rent approximately $6,500",
-      "Restaurant Cooks and Bakes for the Coffee Cafe",
-      "Wilshire Coffee Cafe: Turn Key, Open Permitted & ready",
-      "Wilshire Coffee Cafe: Large walk-in refrigerator and Freezer",
-      "Wilshire Coffee Cafe: No Hood, Rent approximately $7,600",
+      "Restaurant, Open, Fully Equipped, Permitted",
+      "Dine-In",
+      "Large Walk-In fridge",
+      "18 foot hood",
+      "Shopping Center Parking Lot",
+      "Rent approximately $6,500",
+      "Lease Assignment",
     ],
-    images: [santaMonica1, coffeeShopAssetSale1, santaMonica2, coffeeCafeRestaurantCombined1],
+    images: [santaMonica1, santaMonica2],
   },
   {
     id: "R-008",
