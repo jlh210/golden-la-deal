@@ -36,7 +36,7 @@ export const Route = createFileRoute("/about")({
 function AboutPage() {
   return (
     <SiteLayout>
-      <PageHero eyebrow="About Us" title="Penthouse Advisors Inc" hideHeadingCta>
+      <PageHero eyebrow="About Us" title="Penthouse Advisors Inc" hideHeadingCta showContactLines>
         <div className="max-w-3xl space-y-5 text-foreground leading-relaxed">
           <p>
             Penthouse Advisors Inc., a California Corporation, located in Santa Monica, created by
