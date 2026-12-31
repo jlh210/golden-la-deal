@@ -207,6 +207,8 @@ export const listings: Listing[] = [
     title: "Restaurant, Open, Fully Equipped, Permitted",
     location: "1612 Santa Monica Blvd, Santa Monica, CA 90404",
     coords: [34.0257669, -118.4834686],
+    price: "$97,000",
+    offerPrice: 97000,
     priceNote: "Lease Assignment · Rent approximately $6,500 / month",
     leaseType: "Restaurant · Lease Assignment",
     badge: "Lease Assignment",
