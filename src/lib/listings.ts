@@ -10,7 +10,7 @@ import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
 import sunsetLaBreaRestaurant1 from "@/assets/sunset-la-brea-restaurant-1.jpg";
-import openPermittedRestaurant3Hoods1 from "@/assets/open-permitted-restaurant-3-hoods-1.jpg";
+import openPermittedRestaurant3Hoods2 from "@/assets/open-permitted-restaurant-3-hoods-2.jpg";
 
 export type SaleType =
   | "Business Sale"
@@ -61,7 +61,7 @@ export const listings: Listing[] = [
     sqft: "Roughly 2,300 sq ft",
     leaseType: "Restaurant · Open, Working & Permitted",
     badge: "New",
-    images: [openPermittedRestaurant3Hoods1],
+    images: [openPermittedRestaurant3Hoods2],
     description:
       "Restaurant Open, Working, Permitted Restaurant, Clean Condition. 3 Hoods, different sizes. Roughly 2,300 sq ft. Rent approximately $8,000. 4 years remaining on the lease. Asking $95,000.",
     longDescription: [
