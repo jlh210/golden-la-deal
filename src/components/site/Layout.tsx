@@ -199,38 +199,6 @@ function Header() {
     </header>
   );
 }
-function TopBar() {
-  return (
-    <div className="pa-topbar">
-      <div className="pa-shell pa-topbar-inner">
-        <p>
-          <strong>Need Business Advise &amp; Solutions, Fast?</strong>{" "}
-          <strong>
-            <em>
-              Click &ldquo;<Link to="/contact">Have Questions</Link>&rdquo; to Book a 30-Minute $35
-              mobile-to-mobile consultation for real answers on restaurants, properties, and city
-              matters.
-            </em>
-          </strong>
-        </p>
-        <p>
-          <a href={PHONE_HREF}>Other Matters: Call or Text:</a>{" "}
-          <strong>
-            <a href={PHONE_HREF}>Richard Stein COO · Roschard Paticchio-Stein CEO</a>
-          </strong>{" "}
-          Mobile: <a href={PHONE_HREF}>{PHONE}</a>
-        </p>
-        <p>
-          <a href={EMAIL_HREF}>{EMAIL}</a>
-        </p>
-        <p>{HOURS}</p>
-        <p>
-          <strong>Thank you,</strong>
-        </p>
-      </div>
-    </div>
-  );
-}
 function Footer() {
   return (
     <footer className="pa-footer">
@@ -328,7 +296,6 @@ export function SiteLayout({ children }: { children: ReactNode; transparentHeade
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
-      <TopBar />
       <Header />
       <main id="main-content" tabIndex={-1} className="flex-1">
         {children}
