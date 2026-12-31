@@ -80,6 +80,8 @@ export function ServiceLanding(props: ServiceLandingProps) {
 
   return (
     <SiteLayout>
+      {props.topSection}
+
       {props.authority ? (
         <ServiceAuthorityHero
           content={props.authority}
@@ -88,8 +90,6 @@ export function ServiceLanding(props: ServiceLandingProps) {
       ) : (
         <PageHero eyebrow={eyebrow} title={h1} subtitle={subtitle} />
       )}
-
-      {props.topSection}
 
       {relatedAtTop && <section className="container-x py-12 md:py-16">{relatedLinks}</section>}
 
