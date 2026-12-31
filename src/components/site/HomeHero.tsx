@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { HomeIntake } from "./HomeIntake";
+import { ContactLines } from "./ContactLines";
 
 /**
  * Layered Los Angeles skyline hero. On wide screens the stage pins briefly
@@ -151,6 +152,7 @@ export function HomeHero() {
         <div className="pa-shell ph-hero-inner">
           <div className="ph-hero-fit">
             <div className="ph-hero-copy">
+              <ContactLines tone="dark" />
               <p className="ph-hero-eyebrow">
                 “Full Service” Premier Restaurant Business Advisory Firm &amp; Brokerage
               </p>

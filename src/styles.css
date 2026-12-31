@@ -351,6 +351,33 @@ summary:focus-visible {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+.pa-contact-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.pa-contact-lines a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.pa-contact-lines-light {
+  color: #3a3d38;
+}
+.pa-contact-lines-light a,
+.pa-contact-lines-light strong {
+  color: #202320;
+}
+.pa-contact-lines-dark {
+  color: #e4dccb;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+.pa-contact-lines-dark a,
+.pa-contact-lines-dark strong {
+  color: #fff;
+}
 .pa-header {
   position: sticky;
   top: 0;
