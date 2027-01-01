@@ -160,7 +160,7 @@ export const listings: Listing[] = [
     slug: "restaurant-equipped-with-wok-sunset-la-brea",
     type: "Asset Sale",
     title: "Open, Working, Permitted Restaurant, Clean Condition",
-    location: "Sunset Blvd. Hollywood CA",
+    location: "Sunset Blvd., East Hollywood CA",
     coords: [34.0981, -118.3443],
     price: "$95,000",
     offerPrice: 95000,
