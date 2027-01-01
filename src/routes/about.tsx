@@ -117,51 +117,43 @@ function AboutPage() {
             <ul className="space-y-5 border-l-2 border-primary/40 pl-5 italic">
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant, Alcohol Licensing.
-                </h3>
-              </li>
-              <li>
-                <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant, Health Department code compliance resolutions.
-                </h3>
-                <p>
-                  Perform Health Department code compliant Restaurant pre-inspections resolving any
-                  and all Permitting issues, which involves the preparation of all required
-                  documentation, including Drafting Hand Drawn Blueprints i.e., Floor Plan
-                  “existing and proposed” with equipment schedules and scope of work for Health
-                  Dept. Plan-Check review and permit issuance.
-                </p>
-                <p className="pt-2">
-                  <Link to="/alcohol-licensing" className="pa-text-link">
-                    Restaurant Alcohol Licensing in Los Angeles
-                    <ArrowUpRight size={17} aria-hidden="true" />
+                  <Link to="/alcohol-licensing" className="hover:underline">
+                    Restaurant Alcohol Licensing. Throughout Los Angeles County
                   </Link>
+                </h3>
+              </li>
+              <li>
+                <h3 className="font-display text-lg font-semibold italic leading-snug">
+                  Restaurant Alcohol Licensing. Covered throughout Los Angeles County Restaurant,
+                  Health Department code compliance.
+                </h3>
+                <p>Fast resolutions.</p>
+              </li>
+              <li>
+                <h3 className="font-display text-lg font-semibold italic leading-snug">
+                  Restaurant Business For Sale Valuations.
+                </h3>
+                <p>
+                  Firstly we must understand the Monthly Net Net Returns after subtracting the
+                  monthly expenses. The rent all-in, payroll, gas, power, insurance, food cost, dry
+                  storage, lease. Then we investigate the lease, options, annual increases, age and
+                  condition of the attached and non-attached Furniture, Fixtures, Equipment
+                  (FF&amp;E) and existing buildout. The Health Department Permit Status, registered
+                  USE, certificate of occupancy, alcohol license and permit, location, parking,
+                  Cooks and Servers cleanliness behavior, dress and attitudes, location and parking
+                  variance.
                 </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Business Sale Valuations
+                  Restaurant Asset Sales valuations.
                 </h3>
                 <p>
-                  When selling a Restaurant Business, we perform valuations based off the Gross
-                  Monthly Net Returns, all past due debt, monthly rent all in, lease, options,
-                  increases, condition of the existing buildout, age and condition of the
-                  attached and non-attached Furniture, Fixtures, Equipment (FF&amp;E), Health
-                  Department Permit Status, registered USE, required certificate of occupancy,
-                  alcohol license, location, parking, Menu, Cooks and Servers dress and
-                  attitudes, cleanliness, shifts, location and parking.
-                </p>
-              </li>
-              <li>
-                <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Asset Sale Valuations
-                </h3>
-                <p>
-                  Restaurant Asset Sales valuations are created upon the age and condition of
-                  the existing buildout, attached and non-attached Furniture, Fixtures,
-                  Equipment (FF&amp;E). Health Department Permit Status, registered USE with the
-                  Building Department, ADA compliance, Grandfather Protections, certificate of
-                  occupancy, the location and parking.
+                  The age and condition of the existing buildout, attached and non-attached
+                  Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit Status Open or
+                  Closed within a 90 day period. The registered USE with the Building Department,
+                  Restroom and Front entrance ADA compliance, Grandfather Code Protections,
+                  certificate of occupancy, the location and parking.
                 </p>
               </li>
               <li>
