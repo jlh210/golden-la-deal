@@ -11,6 +11,7 @@ import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
 import sunsetLaBreaRestaurant1 from "@/assets/sunset-la-brea-restaurant-1.jpg";
 import openPermittedRestaurant3Hoods2 from "@/assets/open-permitted-restaurant-3-hoods-2.jpg";
+import sunsetHollywoodRestaurant1 from "@/assets/sunset-hollywood-restaurant-1.jpg";
 
 export type SaleType =
   | "Business Sale"
@@ -49,6 +50,70 @@ export type Listing = {
 };
 
 export const listings: Listing[] = [
+  {
+    id: "R-012",
+    slug: "open-working-permitted-restaurant-sunset-blvd-hollywood",
+    type: "Asset Sale",
+    title: "Open, Working, Permitted Restaurant",
+    location: "Sunset Blvd, Hollywood, CA",
+    price: "$225,000",
+    offerPrice: 225000,
+    priceNote: "Asking $225,000 · Rent approximately $5,792 / month",
+    sqft: "Roughly 950 sq ft",
+    leaseType: "Restaurant · Open, Working & Permitted",
+    badge: "New",
+    images: [sunsetHollywoodRestaurant1],
+    description:
+      "Open, Working, Permitted Restaurant on Sunset Blvd, Hollywood CA. Hood Size: 12 ft. Roughly 950 sq ft. Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option. Asking $225,000.",
+    longDescription: [
+      "Open, Working, Permitted Restaurant.",
+      "Sunset Blvd, Hollywood CA.",
+      "Hood Size: 12 ft. Size: Roughly 950 sq ft.",
+      "Rent: Approximately $5,792. Lease Term Remaining: 3 Years, plus 1 five year Option.",
+      "Hours: Lunch 11:30AM-3:00PM. Dinner 5:00PM-9:00PM. Happy Hours 5:00PM-7:00PM.",
+      "Asking $225,000.",
+    ],
+    sections: [
+      {
+        heading: "Kitchen & Equipment",
+        body: "Open, Working, Permitted Restaurant.",
+        bullets: ["Open & Working Restaurant", "Permitted Restaurant", "Hood Size: 12 ft"],
+      },
+      {
+        heading: "Location",
+        body: "Sunset Blvd, Hollywood CA.",
+      },
+      {
+        heading: "Hours of Operation",
+        body: "Lunch and dinner service with happy hours.",
+        bullets: ["Lunch: 11:30AM-3:00PM", "Dinner: 5:00PM-9:00PM", "Happy Hours: 5:00PM-7:00PM"],
+      },
+      {
+        heading: "Lease Terms",
+        body: "Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option.",
+        bullets: [
+          "Rent: Approximately $5,792",
+          "Size: Roughly 950 sq ft",
+          "Lease Term Remaining: 3 Years",
+          "Option: 1 five year Option",
+          "Asking $225,000",
+        ],
+      },
+    ],
+    features: [
+      "Open & Working Restaurant",
+      "Permitted Restaurant",
+      "Sunset Blvd, Hollywood CA",
+      "Hood Size: 12 ft",
+      "Size: Roughly 950 sq ft",
+      "Rent: Approximately $5,792",
+      "Lease Term Remaining: 3 Years",
+      "1 five year Option",
+      "Lunch 11:30AM-3:00PM · Dinner 5:00PM-9:00PM",
+      "Happy Hours 5:00PM-7:00PM",
+      "Asking $225,000",
+    ],
+  },
   {
     id: "R-011",
     slug: "open-permitted-restaurant-3-hoods-2300-sqft",
