@@ -129,9 +129,12 @@ function AboutPage() {
                 </h3>
                 <p>
                   When selling a Restaurant Business, we perform valuations based off the Gross
-                  Monthly Net Returns, condition of the attached and non-attached equipment,
-                  Health Department Permit pre-inspections for non-compliance, Menu, Cooks and
-                  Servers dress and attitudes, shifts, location and parking.
+                  Monthly Net Returns, all past due debt, monthly rent all in, lease, options,
+                  increases, condition of the existing buildout, age and condition of the
+                  attached and non-attached Furniture, Fixtures, Equipment (FF&amp;E), Health
+                  Department Permit Status, registered USE, required certificate of occupancy,
+                  alcohol license, location, parking, Menu, Cooks and Servers dress and
+                  attitudes, cleanliness, shifts, location and parking.
                 </p>
               </li>
               <li>
