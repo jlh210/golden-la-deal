@@ -36,7 +36,25 @@ export const Route = createFileRoute("/about")({
 function AboutPage() {
   return (
     <SiteLayout>
-      <PageHero eyebrow="About Us" title="Penthouse Advisors Inc" hideHeadingCta showContactLines>
+      <PageHero
+        eyebrow="About Us"
+        title="Penthouse Advisors Inc"
+        hideHeadingCta
+        afterEyebrow={
+          <div className="pa-contact-lines pa-contact-lines-light">
+            <p>
+              <a href="tel:+13106633521">Call or Text:</a> <a href="tel:3106633521">310-663-3521</a>
+            </p>
+            <p>
+              <a href="mailto:PenthouseAdvisors@gmail.com">PenthouseAdvisors@gmail.com</a>{" "}
+              <strong>
+                <a href="tel:+13106633521">Richard Stein COO · Roschard Paticchio-Stein CEO</a>
+              </strong>
+            </p>
+            <p>8:00am – 7:00pm · Mon–Sun</p>
+          </div>
+        }
+      >
         <div className="max-w-3xl space-y-5 text-foreground leading-relaxed">
           <p>
             Penthouse Advisors Inc., a California Corporation created by Richard Stein, Roschard
