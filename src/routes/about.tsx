@@ -41,8 +41,9 @@ function AboutPage() {
           <p>
             Penthouse Advisors Inc., a California Corporation created by Richard Stein, Roschard
             Paticchio-Stein and Rosanna Paticchio as a Family Business focuses in
-            “Restaurant” Health Department, code compliance issues with resolutions, equipment review. Alcohol Licensing. Restaurant Acquisitions,
-            Sales and Leasing, entirely throughout Los Angeles County. The Entity was officially filed on June 29, 2021 and
+            “Restaurant” Health Department, code compliance resolutions, equipment review, Alcohol
+            Licensing, Restaurant Acquisitions, Sales and Leasing entirely throughout Los Angeles
+            County. The Entity was officially filed on June 29, 2021 and
             maintains an active filing status.
           </p>
           <div className="space-y-4 pt-8">
