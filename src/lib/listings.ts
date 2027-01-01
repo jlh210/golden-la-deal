@@ -304,7 +304,7 @@ export const listings: Listing[] = [
     slug: "open-mediterranean-restaurant-asset-sale",
     type: "Asset Sale",
     title: "Open Mediterranean Restaurant Asset Sale",
-    location: "1500 Canada Blvd, Glendale, CA 91028 — near Glendale Community College",
+    location: "Glendale, CA — near Glendale Community College",
     price: "$150,000",
     offerPrice: 150000,
     priceNote: "Asset Sale · Total Rent $6,924.12 / month",
