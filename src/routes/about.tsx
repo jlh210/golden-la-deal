@@ -117,16 +117,12 @@ function AboutPage() {
             <ul className="space-y-5 border-l-2 border-primary/40 pl-5 italic">
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Brokerage &amp; Off-Market Search
+                  Restaurant, Alcohol Licensing.
                 </h3>
-                <p>
-                  Buy and Sell Restaurants under exclusive listing agreements. Search by door
-                  knocking Off Market Restaurants and Food Establishments for sale.
-                </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Health Department Compliance &amp; Permitting
+                  Restaurant, Health Department code compliance resolutions.
                 </h3>
                 <p>
                   Perform Health Department code compliant Restaurant pre-inspections resolving any
