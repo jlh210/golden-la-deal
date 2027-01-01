@@ -142,10 +142,11 @@ function AboutPage() {
                   Restaurant Asset Sale Valuations
                 </h3>
                 <p>
-                  When selling a Restaurant Asset Sale, our valuation is created upon the
-                  condition of the existing buildout, attached and non-attached Furniture,
-                  Fixtures, Equipment (FF&amp;E), Health Department Permit Status, registered USE,
-                  active certificate of occupancy, location and parking.
+                  Restaurant Asset Sales valuations are created upon the age and condition of
+                  the existing buildout, attached and non-attached Furniture, Fixtures,
+                  Equipment (FF&amp;E). Health Department Permit Status, registered USE with the
+                  Building Department, ADA compliance, Grandfather Protections, certificate of
+                  occupancy, the location and parking.
                 </p>
               </li>
               <li>
