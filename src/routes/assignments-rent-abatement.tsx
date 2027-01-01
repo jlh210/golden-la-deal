@@ -59,6 +59,10 @@ function AssignmentsPage() {
             <ShieldCheck className="h-6 w-6" />
           </div>
           <h2 className="mt-5 text-2xl font-display font-bold">Rent Abatement</h2>
+          <p className="mt-4 text-foreground font-semibold leading-relaxed">
+            We aggressively negotiate new retail leases, rent abatement allowances, the
+            monthly rent, terms, conditions, and options.
+          </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             Rent doesn't have to start the day you sign. We tie abatement to real
             milestones - Health permit issuance, ABC license activation, or the day the
