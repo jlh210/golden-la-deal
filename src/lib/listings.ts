@@ -10,7 +10,7 @@ import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
 import openPermittedRestaurant3Hoods2 from "@/assets/open-permitted-restaurant-3-hoods-2.jpg";
-import sunsetHollywoodRestaurant1 from "@/assets/sunset-hollywood-restaurant-1.jpg";
+import sunsetHollywoodRestaurant2 from "@/assets/sunset-hollywood-restaurant-2.jpg";
 
 export type SaleType =
   | "Business Sale"
@@ -61,7 +61,7 @@ export const listings: Listing[] = [
     sqft: "Roughly 950 sq ft",
     leaseType: "Restaurant · Open, Working & Permitted",
     badge: "New",
-    images: [sunsetHollywoodRestaurant1],
+    images: [sunsetHollywoodRestaurant2],
     description:
       "Hood Size: 12 ft. Roughly 950 sq ft. Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option. Asking $225,000.",
     longDescription: [
