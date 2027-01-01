@@ -1,5 +1,6 @@
 // Exact public production URLs; no inferred dates.
 export const blogPaths = [
+  "/blog/restaurant-ownership-transition-staff-customers-los-angeles",
   "/blog/restaurant-buyer-liabilities-california",
   "/blog/assess-restaurant-reputation-customers-staff-before-buying",
   "/blog/los-angeles-restaurant-alcohol-authorization-buyer-due-diligence",
