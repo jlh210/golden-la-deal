@@ -162,8 +162,8 @@ function AboutPage() {
                   Retail Lease &amp; Assignment Negotiations
                 </h3>
                 <p>
-                  We are strong negotiators with Retail Leases and Assignments: the monthly Rent,
-                  terms and conditions, Options, Annual increases, and Rent Abatement allowances.
+                  We are aggressive Retail Lease negotiators on the monthly Rent. Lease terms,
+                  conditions and Options. New Lease, Rent Abatement allowances.
                 </p>
               </li>
               <li>
