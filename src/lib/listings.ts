@@ -64,24 +64,17 @@ export const listings: Listing[] = [
     badge: "New",
     images: [sunsetHollywoodRestaurant1],
     description:
-      "Open, Working, Permitted Restaurant on Sunset Blvd, Hollywood CA. Hood Size: 12 ft. Roughly 950 sq ft. Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option. Asking $225,000.",
+      "Hood Size: 12 ft. Roughly 950 sq ft. Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option. Asking $225,000.",
     longDescription: [
-      "Open, Working, Permitted Restaurant.",
-      "Sunset Blvd, Hollywood CA.",
-      "Hood Size: 12 ft. Size: Roughly 950 sq ft.",
-      "Rent: Approximately $5,792. Lease Term Remaining: 3 Years, plus 1 five year Option.",
+      "Hood Size: 12 ft. Roughly 950 sq ft. Rent approximately $5,792.",
+      "Lease Term Remaining: 3 Years, plus 1 five year Option.",
       "Hours: Lunch 11:30AM-3:00PM. Dinner 5:00PM-9:00PM. Happy Hours 5:00PM-7:00PM.",
       "Asking $225,000.",
     ],
     sections: [
       {
         heading: "Kitchen & Equipment",
-        body: "Open, Working, Permitted Restaurant.",
-        bullets: ["Open & Working Restaurant", "Permitted Restaurant", "Hood Size: 12 ft"],
-      },
-      {
-        heading: "Location",
-        body: "Sunset Blvd, Hollywood CA.",
+        body: "Hood Size: 12 ft.",
       },
       {
         heading: "Hours of Operation",
@@ -92,7 +85,6 @@ export const listings: Listing[] = [
         heading: "Lease Terms",
         body: "Rent approximately $5,792. 3 years remaining on the lease, 1 five year Option.",
         bullets: [
-          "Rent: Approximately $5,792",
           "Size: Roughly 950 sq ft",
           "Lease Term Remaining: 3 Years",
           "Option: 1 five year Option",
@@ -101,9 +93,6 @@ export const listings: Listing[] = [
       },
     ],
     features: [
-      "Open & Working Restaurant",
-      "Permitted Restaurant",
-      "Sunset Blvd, Hollywood CA",
       "Hood Size: 12 ft",
       "Size: Roughly 950 sq ft",
       "Rent: Approximately $5,792",
