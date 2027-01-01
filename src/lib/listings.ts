@@ -190,7 +190,7 @@ export const listings: Listing[] = [
     features: [
       "Asset Sale",
       "Listed For Sale $305,000",
-      "Chinese “Pick Up” Kitchen",
+      "“Pick Up” Kitchen",
       "Top Cook-Line",
       "Large Hoods for cooking",
       "Newly Built to High Standards",
