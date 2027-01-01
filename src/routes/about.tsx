@@ -153,9 +153,8 @@ function AboutPage() {
                   Buyer Protection - Second Generation Restaurants
                 </h3>
                 <p>
-                  When our services are retained, we protect Buyers looking into leasing Second
-                  Generation Restaurants, equipped and vacant, if and when Landlords or Property
-                  Management try charging “Key Money” illegally as a condition to lease signing.
+                  Upon retaining our services, we will protect Buyers from paying “Key Money”
+                  when considering leasing, Second Generation, vacant, fully equipped Restaurants.
                 </p>
               </li>
               <li>
