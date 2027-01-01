@@ -9,7 +9,6 @@ import glendaleMediterranean2 from "@/assets/glendale-mediterranean-2.jpeg";
 import glendaleMediterranean3 from "@/assets/glendale-mediterranean-3.jpeg";
 import glendaleMediterranean4 from "@/assets/glendale-mediterranean-4.jpeg";
 import pickUpKitchenWestwood1 from "@/assets/pick-up-kitchen-westwood-1.jpg";
-import sunsetLaBreaRestaurant1 from "@/assets/sunset-la-brea-restaurant-1.jpg";
 import openPermittedRestaurant3Hoods2 from "@/assets/open-permitted-restaurant-3-hoods-2.jpg";
 import sunsetHollywoodRestaurant1 from "@/assets/sunset-hollywood-restaurant-1.jpg";
 
@@ -153,62 +152,6 @@ export const listings: Listing[] = [
       "Lease Term Remaining: 4 Years",
       "Asking $130,000",
       "Deposit $75,000, seller will carry",
-    ],
-  },
-  {
-    id: "R-010",
-    slug: "restaurant-equipped-with-wok-sunset-la-brea",
-    type: "Asset Sale",
-    title: "Open, Working, Permitted Restaurant, Clean Condition",
-    location: "Sunset Blvd., East Hollywood CA",
-    coords: [34.0981, -118.3443],
-    price: "$95,000",
-    offerPrice: 95000,
-    priceNote: "Asking $95,000 · Rent approximately $8,000 / month",
-    sqft: "Roughly 1,300 sq ft",
-    leaseType: "Restaurant · Open, Working & Permitted",
-    badge: "Available Now",
-    images: [sunsetLaBreaRestaurant1],
-    description:
-      "Restaurant Open, Working, Permitted Restaurant, Clean Condition. Corner of Sunset Blvd and La Brea. Hood Size: 15-20 ft. Roughly 1,300 sq ft. Rent approximately $8,000. 4 years remaining on the lease. Asking $95,000.",
-    longDescription: [
-      "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
-      "Corner of Sunset Blvd and La Brea.",
-      "Hood Size: 15-20 ft. Size: Roughly 1,300 sq ft.",
-      "Rent: Approximately $8,000. Lease Term Remaining: 4 Years.",
-      "Asking $95,000.",
-    ],
-    sections: [
-      {
-        heading: "Kitchen & Equipment",
-        body: "Restaurant Open, Working, Permitted Restaurant, Clean Condition.",
-        bullets: ["Open & Working Restaurant", "Permitted Restaurant", "Clean Condition", "Hood Size: 15-20 ft"],
-      },
-      {
-        heading: "Location",
-        body: "Corner of Sunset Blvd and La Brea.",
-      },
-      {
-        heading: "Lease Terms",
-        body: "Rent approximately $8,000. 4 years remaining on the lease.",
-        bullets: [
-          "Rent: Approximately $8,000",
-          "Size: Roughly 1,300 sq ft",
-          "Lease Term Remaining: 4 Years",
-          "Asking $95,000",
-        ],
-      },
-    ],
-    features: [
-      "Open & Working Restaurant",
-      "Permitted Restaurant",
-      "Clean Condition",
-      "Corner of Sunset Blvd and La Brea",
-      "Hood Size: 15-20 ft",
-      "Size: Roughly 1,300 sq ft",
-      "Rent: Approximately $8,000",
-      "Lease Term Remaining: 4 Years",
-      "Asking $95,000",
     ],
   },
   {
