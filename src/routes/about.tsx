@@ -41,7 +41,7 @@ function AboutPage() {
         title="Penthouse Advisors Inc"
         hideHeadingCta
         afterEyebrow={
-          <div className="pa-contact-lines pa-contact-lines-light">
+          <div className="pa-contact-lines pa-contact-lines-light font-bold">
             <p>
               <a href="tel:+13106633521">Call or Text:</a> <a href="tel:3106633521">310-663-3521</a>
             </p>
