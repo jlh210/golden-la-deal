@@ -102,7 +102,7 @@ const scope = [
 const recentPermits = [
   {
     addr: "Ventura Blvd, Chatsworth, Indian Restaurant",
-    status: '"Change of Ownership" & Health Dept Permit, Pending',
+    status: '"Change of Ownership" Health Dept Permit Approved',
   },
   {
     addr: "6th Street, Downtown Los Angeles, Pick Up Restaurant",
