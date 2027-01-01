@@ -139,10 +139,10 @@ function AboutPage() {
                   Restaurant Asset Sale Valuations
                 </h3>
                 <p>
-                  The valuation is created upon the condition of the attached equipment and Non
-                  Attached Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit
-                  compliance, the location and parking. The previous funds for the existing
-                  Buildout and Decorations are exempt from the valuation.
+                  When selling a Restaurant Asset Sale, our valuation is created upon the
+                  condition of the existing buildout, attached and non-attached Furniture,
+                  Fixtures, Equipment (FF&amp;E), Health Department Permit Status, registered USE,
+                  location and parking.
                 </p>
               </li>
               <li>
