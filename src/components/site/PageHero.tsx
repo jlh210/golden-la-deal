@@ -12,9 +12,12 @@ export function PageHero({
   children,
   hideHeadingCta = false,
   showContactLines = false,
+  afterEyebrow,
 }: {
   hideHeadingCta?: boolean;
   showContactLines?: boolean;
+  /** Optional content rendered directly under the eyebrow, above the title. */
+  afterEyebrow?: ReactNode;
   eyebrow: string;
   lead?: string;
   title: string;
@@ -29,6 +32,7 @@ export function PageHero({
         <div>
           {showContactLines && <ContactLines />}
           <p className="text-xs font-semibold uppercase tracking-widest text-gold">{eyebrow}</p>
+          {afterEyebrow && <div className="mt-3">{afterEyebrow}</div>}
           <h1 className="mt-3 text-4xl md:text-6xl font-display font-extrabold leading-[1.05]">
             {lead && (
               <span className="block mb-3 text-xl md:text-3xl uppercase tracking-[0.12em] leading-snug text-gold">
