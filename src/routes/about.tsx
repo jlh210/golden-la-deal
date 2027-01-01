@@ -118,30 +118,27 @@ function AboutPage() {
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
                   <Link to="/alcohol-licensing" className="hover:underline">
-                    Restaurant Alcohol Licensing. Throughout Los Angeles County
+                    Restaurant Alcohol Licensing.
                   </Link>
                 </h3>
+                <p>
+                  Specializing in fast ABC Alcohol licensing throughout Los Angeles County.
+                </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Alcohol Licensing. Covered throughout Los Angeles County Restaurant,
-                  Health Department code compliance.
-                </h3>
-                <p>Fast resolutions.</p>
-              </li>
-              <li>
-                <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Business For Sale Valuations.
+                  Restaurant, Health Department Code Compliance.
                 </h3>
                 <p>
-                  Firstly we must understand the Monthly Net Net Returns after subtracting the
-                  monthly expenses. The rent all-in, payroll, gas, power, insurance, food cost, dry
-                  storage, lease. Then we investigate the lease, options, annual increases, age and
-                  condition of the attached and non-attached Furniture, Fixtures, Equipment
-                  (FF&amp;E) and existing buildout. The Health Department Permit Status, registered
-                  USE, certificate of occupancy, alcohol license and permit, location, parking,
-                  Cooks and Servers cleanliness behavior, dress and attitudes, location and parking
-                  variance.
+                  Fast resolutions to continue Operations.
+                </p>
+              </li>
+              <li>
+                <h3 className="font-display text-lg font-semibold italic leading-snug">
+                  Restaurant “Business For Sale” Valuations.
+                </h3>
+                <p>
+                  Firstly we must understand the Monthly, Net Net Returns after subtracting the monthly expenses. Example, The rent all-in, payroll, gas bill, power bill, liability insurance, food cost, dry storage cost, POS charges, exterminating charges, subtracted sales tax. Then we investigate the lease, options, annual increases, age and condition of the existing buildout, HVAC and return air units on the roof, attached and non-attached kitchen Equipment, Health Department permit balance, all past due debit, Building Department retail USE showing “Restaurant”, current certificate of occupancy, alcohol license, active, conditional USE Beverage permit, location, parking, management of the chefs, cooks and servers cleanliness, behavior, attitudes and presentations. The location and parking variance.
                 </p>
               </li>
               <li>
@@ -149,36 +146,32 @@ function AboutPage() {
                   Restaurant Asset Sales valuations.
                 </h3>
                 <p>
-                  The age and condition of the existing buildout, attached and non-attached
-                  Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit Status Open or
-                  Closed within a 90 day period. The registered USE with the Building Department,
-                  Restroom and Front entrance ADA compliance, Grandfather Code Protections,
-                  certificate of occupancy, the location and parking.
+                  The age and condition of the existing buildout, attached and non-attached Furniture, Fixtures, Equipment (FF&amp;E), Health Department Permit Status “Open” or if Closed under a 90 day period. The retail USE registered as Restaurant with the Building Department, restroom and front entrance ADA compliance if not under Grandfather Code Protection, certificate of occupancy, the location and parking.
                 </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Buyer Protection - Second Generation Restaurants
+                  Second Generation Restaurants.
                 </h3>
                 <p>
-                  Upon retaining our services, we will protect Buyers from paying “Key Money”
-                  when considering leasing, Second Generation, vacant, fully equipped Restaurants.
+                  We help protect Buyers from paying “Key Money” as a condition to lease signing.
                 </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Retail Lease &amp; Assignment Negotiations
+                  Retail Lease negotiators.
                 </h3>
                 <p>
-                  We are aggressive Retail Lease negotiators on the monthly Rent. Lease terms,
-                  conditions and Options. New Lease, Rent Abatement allowances.
+                  Strong negotiators with all Landlords and their Property Managers on New Lease monthly Rents with Rent Abatement allowances.
                 </p>
               </li>
               <li>
                 <h3 className="font-display text-lg font-semibold italic leading-snug">
-                  Restaurant Business Advisors
+                  Restaurant Business Advisors.
                 </h3>
-                <p>Giving fast, workable solutions.</p>
+                <p>
+                  Our goal is to promote, “DO IT NOW”.
+                </p>
               </li>
             </ul>
             <p className="text-sm italic text-muted-foreground">We don’t give legal advice.</p>
