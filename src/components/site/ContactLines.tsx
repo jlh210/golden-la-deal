@@ -9,16 +9,24 @@ export function ContactLines({ tone = "light" }: { tone?: "light" | "dark" }) {
   return (
     <div className={`pa-contact-lines pa-contact-lines-${tone}`}>
       <p>
-        All <a href={PHONE_HREF}>Other Matters: Call or Text:</a>{" "}
         <strong>
-          <a href={PHONE_HREF}>Richard Stein COO · Roschard Paticchio-Stein CEO</a>
+          <a href={PHONE_HREF}>Call or Text:</a>
         </strong>{" "}
-        Mobile: <a href={PHONE_HREF}>{PHONE}</a>
+        <strong>
+          <a href={PHONE_HREF}>{PHONE}</a>
+        </strong>
       </p>
       <p>
-        <a href={EMAIL_HREF}>{EMAIL}</a>
+        <strong>
+          <a href={EMAIL_HREF}>{EMAIL}</a>
+        </strong>{" "}
+        <strong>
+          <a href={PHONE_HREF}>Richard Stein COO · Roschard Paticchio-Stein CEO</a>
+        </strong>
       </p>
-      <p>{HOURS}</p>
+      <p>
+        <strong>{HOURS}</strong>
+      </p>
     </div>
   );
 }
