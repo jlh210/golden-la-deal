@@ -187,7 +187,7 @@ function AboutPage() {
           <p className="pa-kicker" id="ownership-title">Ownership</p>
           <div className="pa-ownership-card">
             <span className="pa-ownership-mark" aria-hidden="true">
-              RP
+              RPS
             </span>
             <div>
               <h3 className="font-display text-[26px] font-medium leading-tight">Roschard Paticchio-Stein</h3>
