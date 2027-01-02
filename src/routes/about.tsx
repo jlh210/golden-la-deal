@@ -220,6 +220,19 @@ function AboutPage() {
               </p>
             </div>
           </div>
+          <div className="pa-ownership-card">
+            <span className="pa-ownership-mark" aria-hidden="true">
+              RP
+            </span>
+            <div>
+              <h3 className="font-display text-[26px] font-medium leading-tight">Rosanna Paticchio</h3>
+              <p className="pa-ownership-role">
+                Owner · Head of the Brokerage Division
+                <br />
+                BRE #2332697
+              </p>
+            </div>
+          </div>
         </div>
         <div className="pa-authority-links">
           <Link to="/agents" className="pa-text-link">
