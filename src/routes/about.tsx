@@ -170,7 +170,10 @@ function AboutPage() {
                   Restaurant Business Advisors.
                 </h3>
                 <p>
-                  Our goal is to promote, “DO IT NOW” behavior using “X-Type Thought”. This refers to a specific category of cognitive processing that is often characterized by a focus on external factors and a more rigid, structured way of thinking. These thoughts are typically associated with a traditional, autocratic approach to problem-solving and decision-making, where individuals may rely heavily on established rules and guidelines rather than personal intuition or emotional insight.
+                  Our goal is to promote, “DO IT NOW” Business Consultations creating a{" "}
+                  <strong><em>paradigm shift</em></strong> [=a major change in which the usual way of thinking about or doing something is replaced by a new and different way]. Our goal, avoid{" "}
+                  <strong><em>“X-Type Thought”.</em></strong> This refers to a specific category of cognitive processing that is often characterized by a focus on external factors and a more rigid, structured way of thinking. These thoughts are typically associated with a traditional, autocratic approach to problem-solving and decision-making, where individuals may rely heavily on established rules and guidelines{" "}
+                  <strong><em>rather than personal intuition or emotional insight.</em></strong>
                 </p>
               </li>
             </ul>
