@@ -125,8 +125,8 @@ function ConsultingPage() {
             </h2>
             <p className="mt-5 text-base md:text-lg text-muted-foreground leading-relaxed">
               Our goal is to create a <strong className="text-foreground">paradigm shift</strong>{" "}
-              &mdash; a major change in which the usual way of thinking about or doing something,
-              example &ldquo;NO PROCRASTINATION,&rdquo; is replaced by a new and different way.
+              &mdash; a major change in which the usual way of thinking about or doing something is
+              replaced by a new and different way. Example: &ldquo;STOP ALL PROCRASTINATION.&rdquo;
             </p>
             <p className="mt-4 text-base md:text-lg text-muted-foreground leading-relaxed">
               Our goal is to avoid{" "}
