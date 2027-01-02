@@ -102,6 +102,10 @@ const scope = [
 const recentPermits = [
   {
     addr: "Ventura Blvd, Chatsworth, Indian Restaurant",
+    status: '"Change of Ownership" Permit Approved Open',
+  },
+  {
+    addr: "Ventura Blvd, Chatsworth, Indian Restaurant",
     status: '"Equipment Review" Pending',
   },
   {
@@ -156,6 +160,7 @@ const recentPermits = [
 
 const statusStyle: Record<string, string> = {
   "Permit Approved Open": "bg-gold/15 text-gold border-gold/40",
+  '"Change of Ownership" Permit Approved Open': "bg-gold/15 text-gold border-gold/40",
   "Red Tag Corrected": "bg-foreground/10 text-foreground/85 border-border",
   "Plan Check Review Completed": "bg-gold/15 text-gold border-gold/40",
   "Equipment Review Pending": "bg-foreground/10 text-foreground/85 border-border",
