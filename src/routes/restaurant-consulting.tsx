@@ -114,6 +114,32 @@ function ConsultingPage() {
       serviceNeeded="Something else"
       ctaTitle="Need an advisor in your corner?"
       ctaBody="One conversation. We'll tell you straight what the play is."
+      topSection={
+        <section className="container-x py-8 md:py-10">
+          <div className="rounded-2xl border border-gold/40 bg-card p-8 md:p-10 shadow-elegant">
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold">
+              Restaurant Business Advisors
+            </p>
+            <h2 className="mt-2 text-2xl md:text-4xl font-display font-bold leading-tight">
+              &ldquo;DO IT NOW&rdquo; Business Consultations
+            </h2>
+            <p className="mt-5 text-base md:text-lg text-muted-foreground leading-relaxed">
+              Our goal is to create a <strong className="text-foreground">paradigm shift</strong>{" "}
+              &mdash; a major change in which the usual way of thinking about or doing something,
+              &ldquo;PROCRASTINATION,&rdquo; is replaced by a new and different way.
+            </p>
+            <p className="mt-4 text-base md:text-lg text-muted-foreground leading-relaxed">
+              Our goal is to avoid{" "}
+              <strong className="text-foreground">&ldquo;X-Type Thought.&rdquo;</strong> This refers
+              to a specific category of cognitive processing that is often characterized by a focus
+              on external factors and a more rigid, structured way of thinking. These thoughts are
+              typically associated with a traditional, autocratic approach to problem-solving and
+              decision-making, where individuals may rely heavily on established rules and
+              guidelines <em>rather than personal intuition or emotional insight.</em>
+            </p>
+          </div>
+        </section>
+      }
     />
   );
 }
