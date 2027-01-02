@@ -170,7 +170,7 @@ function AboutPage() {
                   Restaurant Business Advisors.
                 </h3>
                 <p>
-                  Our goal is to promote, “DO IT NOW”.
+                  Our goal is to promote, “DO IT NOW” behavior using “X-Type Thought”. This refers to a specific category of cognitive processing that is often characterized by a focus on external factors and a more rigid, structured way of thinking. These thoughts are typically associated with a traditional, autocratic approach to problem-solving and decision-making, where individuals may rely heavily on established rules and guidelines rather than personal intuition or emotional insight.
                 </p>
               </li>
             </ul>
